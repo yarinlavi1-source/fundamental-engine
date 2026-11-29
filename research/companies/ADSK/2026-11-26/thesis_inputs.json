@@ -1,0 +1,157 @@
+{
+ "company": "Autodesk",
+ "price_time_utc": "2026-11-25 21:00 UTC, regular-session close",
+ "price_source": "IBKR snapshot flagged is_close (read 27.11.2026); daily bar 246.78",
+ "currency": "USD",
+ "scenarios": {
+  "bear": "AI מקטין את מספר המשתמשים המשלמים בתוכנות התכנון: צמיחה 8.5% בשנה הבאה ואחר כך 4%-5.5%, רווח אחרי תגמול במניות יורד לכ-28%, מכפיל 14",
+  "base": "FY28 ‏+10.2% ואחר כך האטה ל-8.4%, רווח אחרי תגמול במניות עולה מ-29.8% ל-33.7% (יעד החברה של 41% לפני תגמול ב-FY29), מכפיל 25",
+  "bull": "ממשיכה לעקוף את התחזיות ו-AI נמכר כצריכה נוספת: צמיחה 12.5%-13% וירידה ל-10%, רווח אחרי תגמול במניות 37%, מכפיל 32"
+ },
+ "verdict": {
+  "code": null,
+  "draft": false,
+  "text_he": "קנייה בגודל קטן ובשלבים: שתי העדשות כ-14%-15% בשנה, אבל המרווח לא רחב (צמיחה נמוכה ב-2 נקודות בשנה מפילה את מבחן הקנייה), הסימנים המוקדמים מאטים, ולפי המכפילים של היום המניה במחיר הוגן עד זול מעט"
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "kind": "add",
+   "metric": "price",
+   "op": "<",
+   "threshold": 271.3,
+   "by_date": null,
+   "text_he": "המחיר מתחת לכ-271$ (מבחן הקנייה עובר)",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  },
+  {
+   "id": "c2",
+   "kind": "add",
+   "metric": "fy28_revenue_guide_b",
+   "op": ">=",
+   "threshold": 9.2,
+   "by_date": "2027-03-05",
+   "text_he": "תחזית ראשונה ל-FY28 של 9.2 מיליארד $ ומעלה (דוח רבעון 4, סוף פברואר 2027): החלק השני של הקנייה",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  },
+  {
+   "id": "c3",
+   "kind": "trim",
+   "metric": "price",
+   "op": ">",
+   "threshold": 310.2,
+   "by_date": null,
+   "text_he": "המחיר מעל כ-310$ (בעדשה השנייה התשואה הצפויה יורדת לרמת המדד, 9.1%)",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  }
+ ],
+ "falsifiers": [
+  {
+   "id": "f1",
+   "kind": "exit",
+   "metric": "fy28_revenue_guide_b",
+   "op": "<",
+   "threshold": 9.0,
+   "by_date": "2027-03-05",
+   "text_he": "תחזית ראשונה ל-FY28 מתחת ל-9.0 מיליארד $ (‎+7.5%‎; הקונצנזוס 9.26)",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  },
+  {
+   "id": "f2",
+   "kind": "exit",
+   "metric": "organic_cc_growth_pct",
+   "op": "<",
+   "threshold": 8,
+   "by_date": null,
+   "text_he": "צמיחה בנטרול מטבע ובלי MaintainX מתחת ל-8% בשני רבעונים ברצף (כ-12% ברבעון 3)",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  },
+  {
+   "id": "f3",
+   "kind": "exit",
+   "metric": "autocad_cc_growth_pct",
+   "op": "<",
+   "threshold": 4,
+   "by_date": null,
+   "text_he": "צמיחת AutoCAD ו-AutoCAD LT בנטרול מטבע מתחת ל-4% בשני רבעונים ברצף (‎+9%‎ ברבעון 3): המקום הראשון שבו תיראה ירידה במשתמשים",
+   "state": "open",
+   "note": "typed 29.11.2026"
+  },
+  {
+   "id": "f4",
+   "kind": "exit",
+   "metric": null,
+   "op": null,
+   "threshold": null,
+   "by_date": null,
+   "text_he": "שימור ההכנסות מלקוחות קיימים יורד מתחת לחצי העליון של טווח 100%-110% (בדוח השנתי במרץ 2027 או בדוח רבעוני)",
+   "state": "open",
+   "note": "text only"
+  },
+  {
+   "id": "f5",
+   "kind": "exit",
+   "metric": null,
+   "op": null,
+   "threshold": null,
+   "by_date": null,
+   "text_he": "תחזית רווח תפעולי מתואם ל-FY28 של 39.3% ומטה, או ביטול יעד ה-41% ל-FY29",
+   "state": "open",
+   "note": "text only"
+  },
+  {
+   "id": "f6",
+   "kind": "exit",
+   "metric": null,
+   "op": null,
+   "threshold": null,
+   "by_date": null,
+   "text_he": "עוד רכישה במימון חוב מעל 2 מיליארד $ לפני שהחוב נטו חוזר מתחת לפי 1 מהרווח התפעולי לפני פחת",
+   "state": "open",
+   "note": "text only"
+  }
+ ],
+ "next_report": {
+  "date": null,
+  "window": {
+   "from": "2027-02-24",
+   "to": "2027-03-03"
+  },
+  "confirmed": false,
+  "text": "~25.2.2027 (Q4 FY27 with the first FY28 guide; not announced)",
+  "check_he": "תחזית FY28, צמיחה בלי MaintainX, AutoCAD, שימור לקוחות, הזמנות לשנה הקרובה (cRPO)"
+ },
+ "last_fresh_pull": {
+  "date": "2026-11-27",
+  "note": "8-K exhibit 99.1 of 24.11.2026, 10-Q for 31.10.2026, Form 4s; call read in a third-party transcript (company remarks returned HTTP 403)"
+ },
+ "historical_multiple": {
+  "label_he": "שווי לפי המכפיל ההיסטורי",
+  "company_type": "grower_growth_changed",
+  "basis": "forward P/E on next-year non-GAAP EPS (consensus 14.25 for the year ending 31.1.2028)",
+  "next_year_figure": 14.25,
+  "median": 28.45,
+  "p25": 26.29,
+  "p75": 30.76,
+  "months": 60,
+  "value": 405,
+  "low": 375,
+  "high": 438,
+  "source": "research/companies/ADSK/2026-11-26/lean_params.json notes (own 5-year history from company guide midpoints; consensus from Yahoo, vendor)",
+  "note": "the 5-year median belonged to 10-15% guided growth before the AI seat question; at today's regime: own last-12-month median 18.75x = 267, direct-peer median 20.4x = 291, with Trimble 19.1x = 272, with Trimble and Adobe 17.3x = 247: fair to slightly cheap"
+ },
+ "notes_he": [
+  "רבעון 3 FY27 (דווח 24.11.2026): הכנסות 2.16 מיליארד $ (‎+17%‎, ‏+14% בנטרול מטבע, כ-12% בלי הרכישה), תזרים חופשי 505 מיליון $ (‎+17%‎), רווח למניה מתואם 3.20$; התחזית לשנה הועלתה ל-8.36-8.375 מיליארד $",
+  "סימנים מוקדמים מאטים: צמיחת ההזמנות לשנה הקרובה (cRPO) ירדה ב-4 רבעונים מ-23% ל-10%, והתחזית לרבעון 4 מגלמת צמיחה של 6.6%-8.3% בגבייה",
+  "המניה ירדה בגלל ירידת מכפיל בכל ענף התוכנה (חשש ש-AI יקטין משתמשים), רכישת MaintainX ב-3.54 מיליארד $ במימון חוב, וצמיחה איטית בהזמנות; ארבעה מנהלים ודירקטורים קנו מניות ב-189-231$ במאי-יוני 2026",
+  "הסתברויות (שיקול דעת, 27.11.2026): דובי 33% / בסיסי 52% / שורי 15%, אחרי בדיקת כיול: תקדימים היסטוריים, שוק האופציות, תחזיות התעשייה והטעויות הקבועות של המודל",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-260$, טווח של חצי מהמקרים 205-315$, טווח של 80% מהמקרים 165-390$; בעוד שנתיים חציון כ-285$, 210-370$, 160-480$; בעוד 5 שנים חציון כ-400$, 270-575$, 190-770$",
+  "סיכון בדרך: כ-40% סיכוי שהמניה תרד ל-185$ או מתחת בתוך שנה, וכ-35%-40% שתיגע בכ-165$ בתוך שנתיים, גם אם העסק יתפתח לפי הבסיס",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ]
+}

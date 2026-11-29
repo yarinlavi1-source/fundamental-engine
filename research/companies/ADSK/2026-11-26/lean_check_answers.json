@@ -1,0 +1,52 @@
+{
+ "L11": {
+  "answer": "None to remove: 97% of revenue is recurring (10-Q). The +16% of the base year holds about 70 of MaintainX revenue (half a year; the full year is in FY28 growth) and about 1.5 points from the new transaction model, which is a lasting gross-up with the partner commission moved to cost, not a one-off. Receivables 939 against deferred revenue 4,231 (31.10.2026): cash is collected ahead of revenue, not after it.",
+  "confirmed": true,
+  "evidence": [
+   "runs/tickers/ADSK_2026-11-26/reading/10q_2026-11-25.txt",
+   "https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm"
+  ]
+ },
+ "L12": {
+  "answer": "No converts, capped calls, puts, warrants or preferred. Debt is plain senior notes 3,500 and commercial paper 1,000, both in net cash at principal. Operating leases 234 are not deducted (rent stays in operating cost). Legal: the securities class action was dismissed with prejudice on 26.1.2026 and is on appeal, no accrual; the SEC and US Attorney closed their matters in 8.2025: no charge.",
+  "confirmed": true,
+  "evidence": [
+   "runs/tickers/ADSK_2026-11-26/reading/10q_2026-11-25.txt (notes 11, 14)",
+   "runs/tickers/ADSK_2026-11-26/reading/10k_full.txt"
+  ]
+ },
+ "L15": "Yes: revenue beat the quarterly guide midpoint in 7 of 7 quarters Q1 FY26-Q3 FY27 by 1.3-2.7% (average 2.1%); FY26 ended 4.0% above its first guide midpoint; non-GAAP EPS beat its quarterly midpoint by 4-8% in the last four quarters. The bull takes FY28 at +12.5% against the consensus +10.7%.",
+ "L16": {
+  "answer": "Yes: AI cuts the number of paid design seats and price cannot make it up: growth 8.5% in FY28 then 5.5 / 4.5 / 4 / 4 / 4% (CAGR 5.3%), margin after stock compensation falling to 28.3%, cash conversion 0.94-0.96, one more restructuring of 175 after tax in FY29, exit multiple 14 (11x non-GAAP, between Adobe 8.7x and Dassault 15.5x today).",
+  "confirmed": true,
+  "evidence": [
+   "runs/tickers/ADSK_2026-11-26/lean_params.json"
+  ]
+ },
+ "L18": {
+  "answer": "Buy verification ran on 27.11.2026: every number that appears in the buy answer was read in the company's own documents (8-K exhibit 99.1 of 24.11.2026, 10-Q for 31.10.2026, Form 4s of May-June 2026) and matches; beta recomputed by the locked rule (0.83). No input changed. Two wording corrections were taken into the thesis (net revenue retention stepped down to about the top of 100-110%; about 1.0B of the revolver available). Call statements (transaction-model effect, MaintainX revenue, FY28 margin comment, 1.5B buyback) are attributed to the full third-party transcript, because the company's own prepared remarks returned HTTP 403; consensus, peer multiples and targets are labelled vendor numbers; from-memory items were dropped from the answer.",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/769397/000076939726000071/adsk-20261031.htm",
+   "research/companies/ADSK/2026-11-26/lean_params_pre_review.json",
+   "research/companies/ADSK/2026-11-26/lean_params.json"
+  ]
+ },
+ "L19": "No. The own 5-year median of 28.45x (non-GAAP, NTM) belonged to 10-15% guided growth with a rising margin and no AI seat question; yearly medians 29.6 / 28.1 / 31.1 / 28.4 and 18.5 in 2026. Direct peers at today's growth: PTC 21.7, Bentley 29.3, Dassault 15.5, Nemetschek 19.1 -> median 20.4x. Base exit 25 on the model's EPS = 19.3x non-GAAP.",
+ "L25": "Yes: seven falsifiers with numbers and dates are in notes.falsifiers (first check: the FY28 guide in the late-February 2027 report). Sell line on 26.11.2026: a price above about 434 (second lens) to 454 (ours), the base at 3% a year.",
+ "L27": {
+  "answer": "Yes: IBKR contract ADSK, AUTODESK INC, primary exchange NASDAQ, US listing (the Mexican listing was not used); last 248.00 stamped 2026-11-25 21:12 UTC, prior close 255.70.",
+  "confirmed": true,
+  "evidence": [
+   "Interactive Brokers search_contracts and get_price_snapshot, 26.11.2026"
+  ]
+ },
+ "S04": {
+  "answer": "No capex plan: capital expenditure is about 70 a year (guide). The one announced deal, MaintainX (3,538 net of cash, closed 3.8.2026), is paid and sits in net debt; its financing (commercial paper 1,000, new notes 1,000) is in the debt balance. The FY27 buyback of 1.5B is in the year-end net debt. No acquisition is pending.",
+  "confirmed": true,
+  "evidence": [
+   "runs/tickers/ADSK_2026-11-26/reading/10q_2026-11-25.txt (notes 7, 11)"
+  ]
+ }
+}

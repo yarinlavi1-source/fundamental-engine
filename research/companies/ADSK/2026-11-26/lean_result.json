@@ -1,0 +1,993 @@
+{
+ "scenarios": {
+  "bear": {
+   "revenue_m": {
+    "2027": 8368,
+    "2028": 9079,
+    "2029": 9579,
+    "2030": 10010,
+    "2031": 10410,
+    "2032": 10826,
+    "2033": 11260
+   },
+   "op_margin": {
+    "2028": 0.29,
+    "2029": 0.284,
+    "2030": 0.279,
+    "2031": 0.28,
+    "2032": 0.28,
+    "2033": 0.28
+   },
+   "eps_operating": {
+    "2028": 10.36,
+    "2029": 10.7,
+    "2030": 10.98,
+    "2031": 11.46,
+    "2032": 11.92,
+    "2033": 12.4
+   },
+   "eps_with_interest": {
+    "2028": 10.03,
+    "2029": 10.71,
+    "2030": 11.25,
+    "2031": 12.03,
+    "2032": 12.81,
+    "2033": 13.63
+   },
+   "dcf_today": 188.15,
+   "multiple_today": 142.62,
+   "value_today": 165.38,
+   "year_end_values": {
+    "2028": 182.37,
+    "2029": 197.85,
+    "2030": 214.29,
+    "2031": 231.72,
+    "2032": 250.18
+   },
+   "annual_return_pct": 0.3,
+   "ke0_pct": 8.43
+  },
+  "base": {
+   "revenue_m": {
+    "2027": 8368,
+    "2028": 9222,
+    "2029": 10162,
+    "2030": 11158,
+    "2031": 12196,
+    "2032": 13281,
+    "2033": 14397
+   },
+   "op_margin": {
+    "2028": 0.298,
+    "2029": 0.314,
+    "2030": 0.322,
+    "2031": 0.328,
+    "2032": 0.333,
+    "2033": 0.337
+   },
+   "eps_operating": {
+    "2028": 10.81,
+    "2029": 12.55,
+    "2030": 14.13,
+    "2031": 15.73,
+    "2032": 17.39,
+    "2033": 19.08
+   },
+   "eps_with_interest": {
+    "2028": 10.49,
+    "2029": 12.58,
+    "2030": 14.5,
+    "2031": 16.5,
+    "2032": 18.61,
+    "2033": 20.8
+   },
+   "dcf_today": 317.72,
+   "multiple_today": 352.54,
+   "value_today": 335.13,
+   "year_end_values": {
+    "2028": 369.14,
+    "2029": 400.45,
+    "2030": 434.06,
+    "2031": 470.1,
+    "2032": 508.68
+   },
+   "annual_return_pct": 15.0,
+   "ke0_pct": 8.43
+  },
+  "bull": {
+   "revenue_m": {
+    "2027": 8368,
+    "2028": 9414,
+    "2029": 10638,
+    "2030": 11968,
+    "2031": 13404,
+    "2032": 14878,
+    "2033": 16366
+   },
+   "op_margin": {
+    "2028": 0.306,
+    "2029": 0.327,
+    "2030": 0.342,
+    "2031": 0.355,
+    "2032": 0.363,
+    "2033": 0.369
+   },
+   "eps_operating": {
+    "2028": 11.33,
+    "2029": 13.68,
+    "2030": 16.1,
+    "2031": 18.71,
+    "2032": 21.24,
+    "2033": 23.75
+   },
+   "eps_with_interest": {
+    "2028": 11.01,
+    "2029": 13.73,
+    "2030": 16.53,
+    "2031": 19.61,
+    "2032": 22.69,
+    "2033": 25.84
+   },
+   "dcf_today": 410.49,
+   "multiple_today": 546.23,
+   "value_today": 478.36,
+   "year_end_values": {
+    "2028": 526.72,
+    "2029": 571.38,
+    "2030": 619.51,
+    "2031": 671.31,
+    "2032": 726.95
+   },
+   "annual_return_pct": 23.2,
+   "ke0_pct": 8.43
+  }
+ },
+ "weighted_value_today": 300.6,
+ "weighted_end_value": 456.12,
+ "weighted_return_pct": 12.6,
+ "index_return_pct": 9.1,
+ "buy_price": 282.81,
+ "index_parity_price": 323.36,
+ "market_implied_growth_pct": [
+  10.2,
+  4.0,
+  3.8,
+  3.6,
+  3.5,
+  3.3
+ ],
+ "market_implied_end_revenue_m": 10675,
+ "sensitivity_base": {
+  "beta 0.53": 353.92,
+  "beta 1.13": 317.52,
+  "exit P/E 20": [
+   303.97,
+   12.8
+  ],
+  "exit P/E 30": [
+   366.3,
+   17.0
+  ]
+ },
+ "two_lens": {
+  "ours": {
+   "value_today": 335.13,
+   "annual_return_pct": 15.0,
+   "band": "buy",
+   "pe_exit": 25
+  },
+  "calibrated": {
+   "pe_today": 22.8,
+   "pe_used": 22.8,
+   "pe_overridden": false,
+   "margin_used": [
+    0.298,
+    0.314,
+    0.322,
+    0.328,
+    0.333,
+    0.337
+   ],
+   "margin_overridden": false,
+   "why": "",
+   "value_today": 321.6,
+   "year_end_values": {
+    "2028": 354.25,
+    "2029": 384.3,
+    "2030": 416.53,
+    "2031": 451.05,
+    "2032": 487.98
+   },
+   "annual_return_pct": 14.1,
+   "band": "buy"
+  },
+  "agree": true,
+  "rule": "both lenses in the same band: act on it"
+ },
+ "price_ladder": {
+  "method": "price today = year-end value at the horizon / (1 + return) ^ years_to_horizon; one return per rung",
+  "horizon_year": 2032,
+  "years_to_horizon": 5.18,
+  "price": 246.79,
+  "end_value": {
+   "ours": 508.68,
+   "calibrated": 487.98
+  },
+  "rungs": {
+   "margin_of_safety_13": {
+    "label": "margin of safety: fixed 13% a year for every company",
+    "return_pct": 13.0,
+    "ours": 270.08,
+    "calibrated": 259.09,
+    "meaning": "the base case alone at 13% a year",
+    "note": "not the margin-of-safety price: that is buy_test.margin_of_safety_price (all four buy-test legs with the base at 13%), never above the buy-test price"
+   },
+   "buy_test": {
+    "label": "buy test: base return 12% a year",
+    "return_pct": 12.0,
+    "ours": 282.81,
+    "calibrated": 271.3
+   },
+   "margin_of_safety": {
+    "label": "entry with a margin of safety: buy_return 12% a year",
+    "return_pct": 12.0,
+    "ours": 282.81,
+    "calibrated": 271.3,
+    "same_as": "buy_price",
+    "meaning": "company hurdle (buy_return): 12% a year",
+    "note": "not the fixed margin of safety: that is the margin_of_safety_13 rung"
+   },
+   "index": {
+    "label": "index return (rf + erp) 9.14% a year",
+    "return_pct": 9.14,
+    "ours": 323.36,
+    "calibrated": 310.2,
+    "same_as": "index_parity_price"
+   },
+   "hold_floor": {
+    "label": "hold floor: 6% a year",
+    "return_pct": 6.0,
+    "ours": 376.15,
+    "calibrated": 360.84
+   },
+   "sell_line": {
+    "label": "sell line: 3% a year",
+    "return_pct": 3.0,
+    "ours": 436.46,
+    "calibrated": 418.7
+   }
+  },
+  "calibrated_note": "the calibrated rungs hold the multiple of today's price (or calibrated.pe) to the horizon; after a price move a rerun holds the new multiple (see buy_test.rerun)"
+ },
+ "buy_test": {
+  "rule": "base >= 12% a year in both lenses, bull >= 17%, bear >= -10% (yearly returns from today's price to the horizon year-end)",
+  "price": 246.79,
+  "legs": {
+   "base_ours": {
+    "return_pct": 15.0,
+    "threshold_pct": 12.0,
+    "pass": true,
+    "max_price": 282.81
+   },
+   "base_calibrated": {
+    "return_pct": 14.1,
+    "threshold_pct": 12.0,
+    "pass": true,
+    "max_price": 271.3
+   },
+   "bull": {
+    "return_pct": 23.2,
+    "threshold_pct": 17.0,
+    "pass": true,
+    "max_price": 322.33
+   },
+   "bear": {
+    "return_pct": 0.3,
+    "threshold_pct": -10.0,
+    "pass": true,
+    "max_price": 431.79
+   }
+  },
+  "complete": true,
+  "pass": true,
+  "binding_leg": "base_calibrated",
+  "max_price_passing": 271.3,
+  "max_price_vs_price_pct": 9.9,
+  "rerun": {
+   "calibrated_max_price": 294.91,
+   "max_price_passing": 282.81,
+   "binding_leg": "base_ours",
+   "lower_than_stated": false,
+   "note": "the calibrated leg with the multiple of its own price held, which is what a rerun at that price shows; calibrated_max_price null = holding the price's own multiple the lens never crosses the hurdle, so the leg is left out"
+  },
+  "margin_of_safety_rule": "the buy test with the base at 13% a year in both lenses (bull >= 17%, bear >= -10%): the highest price at which all four legs pass; the rerun price when a rerun at that price holds a lower multiple",
+  "margin_of_safety_price": 259.09,
+  "margin_of_safety_binding_leg": "base_calibrated",
+  "margin_of_safety_stated_price": 259.09,
+  "margin_of_safety_rerun": {
+   "calibrated_max_price": 269.94,
+   "max_price_passing": 269.94,
+   "binding_leg": "base_calibrated",
+   "lower_than_stated": false,
+   "used": false
+  }
+ },
+ "ranges": {
+  "today": {
+   "bear": 165.38,
+   "base": 335.13,
+   "bull": 478.36,
+   "base_calibrated": 321.6
+  },
+  "two_year": {
+   "year": 2029,
+   "years_from_today": 2.18,
+   "bear": 197.85,
+   "base": 400.45,
+   "bull": 571.38,
+   "base_calibrated": 384.3,
+   "return_pct": {
+    "bear": -9.6,
+    "base": 24.9,
+    "bull": 47.0,
+    "base_calibrated": 22.5
+   }
+  },
+  "five_year": {
+   "year": 2032,
+   "years_from_today": 5.18,
+   "bear": 250.18,
+   "base": 508.68,
+   "bull": 726.95,
+   "base_calibrated": 487.98,
+   "return_pct": {
+    "bear": 0.3,
+    "base": 15.0,
+    "bull": 23.2,
+    "base_calibrated": 14.1
+   }
+  },
+  "note": "the 1-2 year value is the noisiest number here: over one or two years the price follows the multiple and the news far more than the value; the 5-year value rests on the business path"
+ },
+ "calibrated_diagnostics": {
+  "margin_changed": false,
+  "margin_years_changed": [],
+  "margin_floor_binds": false,
+  "differs_from_base_only_by_multiple": true,
+  "pe_held": 22.83,
+  "pe_base_exit": 25,
+  "pe_held_to_base_exit": 0.91,
+  "first_year_eps_operating": 10.81,
+  "first_year_eps_to_price_pct": 4.38,
+  "inflated_multiple_warning": false,
+  "warning_reasons": [],
+  "gap_to_base": {
+   "value_today": -13.53,
+   "value_today_from_multiple": -13.53,
+   "value_today_from_margin": 0.0,
+   "return_pts": -0.9,
+   "return_pts_from_multiple": -0.9,
+   "return_pts_from_margin": 0.0
+  },
+  "reading": "the margin floor does not bind: the two lenses differ only by the exit multiple"
+ },
+ "funding": {
+  "note": "the model's own path: net cash at face at the base year-end, plus each year's free cash flow and the after-tax interest on the balance; shares are fixed in each scenario",
+  "scenarios": {
+   "bear": {
+    "net_cash_m": {
+     "2027": -1815,
+     "2028": 83,
+     "2029": 1896,
+     "2030": 3990,
+     "2031": 6258,
+     "2032": 8705
+    },
+    "fcf_m": {
+     "2028": 1965,
+     "2029": 1810,
+     "2030": 2038,
+     "2031": 2151,
+     "2032": 2262
+    },
+    "low_point_m": -1815,
+    "low_point_year": 2027,
+    "low_year_nopat_m": 2159,
+    "low_year_nopat_year": 2028,
+    "net_debt_to_nopat_at_low": 0.84,
+    "outside_money_m": 0,
+    "outside_money_to_nopat": null,
+    "shares_m": 208.5,
+    "flag": false,
+    "reasons": []
+   },
+   "base": {
+    "net_cash_m": {
+     "2027": -1815,
+     "2028": 191,
+     "2029": 2604,
+     "2030": 5391,
+     "2031": 8568,
+     "2032": 12158
+    },
+    "fcf_m": {
+     "2028": 2073,
+     "2029": 2407,
+     "2030": 2710,
+     "2031": 3018,
+     "2032": 3336
+    },
+    "low_point_m": -1815,
+    "low_point_year": 2027,
+    "low_year_nopat_m": 2253,
+    "low_year_nopat_year": 2028,
+    "net_debt_to_nopat_at_low": 0.81,
+    "outside_money_m": 0,
+    "outside_money_to_nopat": null,
+    "shares_m": 208.5,
+    "flag": false,
+    "reasons": []
+   },
+   "bull": {
+    "net_cash_m": {
+     "2027": -1815,
+     "2028": 362,
+     "2029": 3083,
+     "2030": 6362,
+     "2031": 10256,
+     "2032": 14766
+    },
+    "fcf_m": {
+     "2028": 2244,
+     "2029": 2710,
+     "2030": 3188,
+     "2031": 3707,
+     "2032": 4207
+    },
+    "low_point_m": -1815,
+    "low_point_year": 2027,
+    "low_year_nopat_m": 2362,
+    "low_year_nopat_year": 2028,
+    "net_debt_to_nopat_at_low": 0.77,
+    "outside_money_m": 0,
+    "outside_money_to_nopat": null,
+    "shares_m": 208.5,
+    "flag": false,
+    "reasons": []
+   }
+  }
+ },
+ "sensitivity": {
+  "note": "one input changed at a time on the base case, the others held: this is the model's own arithmetic (what moves the value most), not a forecast and not a probability",
+  "base": {
+   "value_today": 335.13,
+   "annual_return_pct": 15.0
+  },
+  "rows": [
+   {
+    "input": "revenue growth",
+    "change": "+/- 1 point every year",
+    "down": {
+     "value_today": 314.38,
+     "d_value": -20.75,
+     "d_value_pct": -6.2,
+     "annual_return_pct": 13.6,
+     "d_return_pts": -1.42
+    },
+    "up": {
+     "value_today": 357.18,
+     "d_value": 22.05,
+     "d_value_pct": 6.6,
+     "annual_return_pct": 16.4,
+     "d_return_pts": 1.43
+    },
+    "abs_effect_value": 22.05
+   },
+   {
+    "input": "exit P/E",
+    "change": "+/- 2 turns",
+    "down": {
+     "value_today": 322.66,
+     "d_value": -12.47,
+     "d_value_pct": -3.7,
+     "annual_return_pct": 14.1,
+     "d_return_pts": -0.85
+    },
+    "up": {
+     "value_today": 347.6,
+     "d_value": 12.47,
+     "d_value_pct": 3.7,
+     "annual_return_pct": 15.8,
+     "d_return_pts": 0.82
+    },
+    "abs_effect_value": 12.47
+   },
+   {
+    "input": "operating margin",
+    "change": "+/- 1 point every year",
+    "down": {
+     "value_today": 324.85,
+     "d_value": -10.28,
+     "d_value_pct": -3.1,
+     "annual_return_pct": 14.3,
+     "d_return_pts": -0.68
+    },
+    "up": {
+     "value_today": 345.41,
+     "d_value": 10.28,
+     "d_value_pct": 3.1,
+     "annual_return_pct": 15.7,
+     "d_return_pts": 0.67
+    },
+    "abs_effect_value": 10.28
+   },
+   {
+    "input": "beta",
+    "change": "+/- 0.1",
+    "down": {
+     "value_today": 341.26,
+     "d_value": 6.13,
+     "d_value_pct": 1.8,
+     "annual_return_pct": 15.0,
+     "d_return_pts": 0.05
+    },
+    "up": {
+     "value_today": 329.13,
+     "d_value": -6.0,
+     "d_value_pct": -1.8,
+     "annual_return_pct": 14.9,
+     "d_return_pts": -0.05
+    },
+    "abs_effect_value": 6.13
+   },
+   {
+    "input": "free-cash-flow conversion",
+    "change": "+/- 5 points every year",
+    "down": {
+     "value_today": 332.16,
+     "d_value": -2.98,
+     "d_value_pct": -0.9,
+     "annual_return_pct": 14.8,
+     "d_return_pts": -0.18
+    },
+    "up": {
+     "value_today": 338.11,
+     "d_value": 2.98,
+     "d_value_pct": 0.9,
+     "annual_return_pct": 15.2,
+     "d_return_pts": 0.18
+    },
+    "abs_effect_value": 2.98
+   }
+  ],
+  "moves_most": "revenue growth"
+ },
+ "reverse_reading": {
+  "base_growth_pct": [
+   10.2,
+   10.2,
+   9.8,
+   9.3,
+   8.9,
+   8.4
+  ],
+  "base_end_revenue_m": 13281,
+  "base_margin_path": {
+   "growth_pct": [
+    10.2,
+    4.0,
+    3.8,
+    3.6,
+    3.5,
+    3.3
+   ],
+   "end_revenue_m": 10675,
+   "solved": true
+  },
+  "flat_margin": {
+   "margin_held": 0.298,
+   "growth_pct": [
+    10.2,
+    6.4,
+    6.1,
+    5.8,
+    5.5,
+    5.2
+   ],
+   "end_revenue_m": 11621,
+   "solved": true,
+   "value_today_at_base_growth": 297.8
+  },
+  "note": "the first (guided) year is held and the later years are scaled until the value today equals the price; solved false = no scaling between -1x and 4x reaches the price. A reading of the price, not a forecast"
+ },
+ "warnings": [],
+ "inputs": {
+  "as_of": "2026-11-26",
+  "base_year_end": "2027-01-31",
+  "base_year_end_source": "base_year_end",
+  "days_to_base_year_end": 66,
+  "years_to_horizon": 5.18,
+  "dates_derived": true,
+  "horizon_date": "2032-01-31",
+  "entered": {
+   "days_to_base_year_end": 66,
+   "years_to_horizon": 5.18
+  },
+  "warnings": []
+ },
+ "dated_values": {
+  "available": true,
+  "as_of": "2026-11-26",
+  "base_year_end": "2027-01-31",
+  "base_year_end_source": "base_year_end",
+  "price": 246.79,
+  "today": {
+   "date": "2026-11-26",
+   "bear": 165.38,
+   "base": 335.13,
+   "bull": 478.36,
+   "base_calibrated": 321.6
+  },
+  "year_ends": {
+   "2028": {
+    "date": "2028-01-31",
+    "bear": 182.37,
+    "base": 369.14,
+    "bull": 526.72,
+    "base_calibrated": 354.25
+   },
+   "2029": {
+    "date": "2029-01-31",
+    "bear": 197.85,
+    "base": 400.45,
+    "bull": 571.38,
+    "base_calibrated": 384.3
+   },
+   "2030": {
+    "date": "2030-01-31",
+    "bear": 214.29,
+    "base": 434.06,
+    "bull": 619.51,
+    "base_calibrated": 416.53
+   },
+   "2031": {
+    "date": "2031-01-31",
+    "bear": 231.72,
+    "base": 470.1,
+    "bull": 671.31,
+    "base_calibrated": 451.05
+   },
+   "2032": {
+    "date": "2032-01-31",
+    "bear": 250.18,
+    "base": 508.68,
+    "bull": 726.95,
+    "base_calibrated": 487.98
+   }
+  },
+  "at": {
+   "one_year": {
+    "date": "2027-11-26",
+    "years_from_today": 1,
+    "bear": 179.65,
+    "base": 363.71,
+    "bull": 519.0,
+    "base_calibrated": 349.03,
+    "return_pct": {
+     "bear": -27.2,
+     "base": 47.4,
+     "bull": 110.3,
+     "base_calibrated": 41.4
+    }
+   },
+   "two_year": {
+    "date": "2028-11-26",
+    "years_from_today": 2,
+    "bear": 194.96,
+    "base": 394.61,
+    "bull": 563.06,
+    "base_calibrated": 378.7,
+    "return_pct": {
+     "bear": -11.1,
+     "base": 26.5,
+     "bull": 51.0,
+     "base_calibrated": 23.9
+    }
+   },
+   "five_year": {
+    "date": "2031-11-26",
+    "years_from_today": 5,
+    "bear": 246.74,
+    "base": 501.48,
+    "bull": 716.56,
+    "base_calibrated": 481.09,
+    "return_pct": {
+     "bear": 0.0,
+     "base": 15.2,
+     "bull": 23.8,
+     "base_calibrated": 14.3
+    }
+   }
+  },
+  "method": "log-linear (geometric) interpolation between today, the base year-end and the dated year-end values, the same rule as forecast_tracker.value_at; return_pct is the yearly rate from today's price to the value on that date",
+  "note": "conditional values on each path at a calendar date, not price forecasts; a wiped scenario is 0 with a null return; beyond_last_year_end_days = the date is after the last modelled year-end and the last year's rate was carried on. the 1-2 year value is the noisiest number here: over one or two years the price follows the multiple and the news far more than the value; the 5-year value rests on the business path"
+ },
+ "method_gap": {
+  "note": "each method alone, from the same inputs: return = that method's value at the horizon year-end against today's price; dcf_implied_exit_pe = the DCF's value of the business at the horizon (cash taken out) over the next year's after-tax operating profit, to read against the exit P/E. The published value is the plain average of the two; nothing here changes it",
+  "pe_gap_range": [
+   0.8,
+   1.25
+  ],
+  "scenarios": {
+   "bear": {
+    "dcf": {
+     "value_today": 188.15,
+     "end_value": 285.02,
+     "return_pct": 2.8,
+     "band": "sell"
+    },
+    "exit_multiple": {
+     "value_today": 142.62,
+     "end_value": 215.34,
+     "return_pct": -2.6,
+     "band": "sell"
+    },
+    "averaged": {
+     "value_today": 165.38,
+     "end_value": 250.18,
+     "return_pct": 0.3,
+     "band": "sell"
+    },
+    "exit_pe": 14,
+    "dcf_implied_exit_pe": 19.6,
+    "exit_pe_to_dcf_implied": 0.71,
+    "pe_gap_wide": true,
+    "bands_differ": false
+   },
+   "base": {
+    "dcf": {
+     "value_today": 317.72,
+     "end_value": 482.03,
+     "return_pct": 13.8,
+     "band": "buy"
+    },
+    "exit_multiple": {
+     "value_today": 352.54,
+     "end_value": 535.34,
+     "return_pct": 16.1,
+     "band": "buy"
+    },
+    "averaged": {
+     "value_today": 335.13,
+     "end_value": 508.68,
+     "return_pct": 15.0,
+     "band": "buy"
+    },
+    "exit_pe": 25,
+    "dcf_implied_exit_pe": 22.2,
+    "exit_pe_to_dcf_implied": 1.13,
+    "pe_gap_wide": false,
+    "bands_differ": false
+   },
+   "bull": {
+    "dcf": {
+     "value_today": 410.49,
+     "end_value": 623.07,
+     "return_pct": 19.6,
+     "band": "buy"
+    },
+    "exit_multiple": {
+     "value_today": 546.23,
+     "end_value": 830.84,
+     "return_pct": 26.4,
+     "band": "buy"
+    },
+    "averaged": {
+     "value_today": 478.36,
+     "end_value": 726.95,
+     "return_pct": 23.2,
+     "band": "buy"
+    },
+    "exit_pe": 32,
+    "dcf_implied_exit_pe": 23.3,
+    "exit_pe_to_dcf_implied": 1.38,
+    "pe_gap_wide": true,
+    "bands_differ": false
+   },
+   "base_calibrated": {
+    "dcf": {
+     "value_today": 317.72,
+     "end_value": 482.03,
+     "return_pct": 13.8,
+     "band": "buy"
+    },
+    "exit_multiple": {
+     "value_today": 325.49,
+     "end_value": 493.93,
+     "return_pct": 14.3,
+     "band": "buy"
+    },
+    "averaged": {
+     "value_today": 321.6,
+     "end_value": 487.98,
+     "return_pct": 14.1,
+     "band": "buy"
+    },
+    "exit_pe": 22.83,
+    "dcf_implied_exit_pe": 22.2,
+    "exit_pe_to_dcf_implied": 1.03,
+    "pe_gap_wide": false,
+    "bands_differ": false
+   }
+  },
+  "warnings": []
+ },
+ "sensitivity_terminal": {
+  "note": "the terminal inputs, one changed at a time on the base case: model arithmetic, not a forecast; a null side means the input leaves no terminal value (discount rate or ROIC at or below the growth); at_3pct = terminal growth of 3% instead of the risk-free rate",
+  "base": {
+   "value_today": 335.13,
+   "annual_return_pct": 15.0,
+   "beta_mature": 1.0,
+   "roic_terminal": 0.3,
+   "terminal_growth": 0.0494,
+   "mature_cost_of_equity_less_growth": 0.042
+  },
+  "rows": [
+   {
+    "input": "mature beta",
+    "change": "+/- 0.1 (beta_mature)",
+    "down": {
+     "value_today": 351.35,
+     "d_value": 16.22,
+     "d_value_pct": 4.8,
+     "annual_return_pct": 16.0,
+     "d_return_pts": 0.98
+    },
+    "up": {
+     "value_today": 321.74,
+     "d_value": -13.39,
+     "d_value_pct": -4.0,
+     "annual_return_pct": 14.2,
+     "d_return_pts": -0.83
+    },
+    "abs_effect_value": 16.22
+   },
+   {
+    "input": "terminal growth",
+    "change": "+/- 0.5 point (the model uses the risk-free rate)",
+    "down": {
+     "value_today": 324.21,
+     "d_value": -10.92,
+     "d_value_pct": -3.3,
+     "annual_return_pct": 14.2,
+     "d_return_pts": -0.74
+    },
+    "up": {
+     "value_today": 348.97,
+     "d_value": 13.84,
+     "d_value_pct": 4.1,
+     "annual_return_pct": 15.9,
+     "d_return_pts": 0.91
+    },
+    "at_3pct": {
+     "value_today": 302.59,
+     "d_value": -32.54,
+     "d_value_pct": -9.7,
+     "annual_return_pct": 12.7,
+     "d_return_pts": -2.26
+    },
+    "abs_effect_value": 13.84
+   },
+   {
+    "input": "terminal ROIC",
+    "change": "+/- 5 points (roic_terminal)",
+    "down": {
+     "value_today": 329.28,
+     "d_value": -5.85,
+     "d_value_pct": -1.7,
+     "annual_return_pct": 14.6,
+     "d_return_pts": -0.39
+    },
+    "up": {
+     "value_today": 339.31,
+     "d_value": 4.18,
+     "d_value_pct": 1.2,
+     "annual_return_pct": 15.3,
+     "d_return_pts": 0.28
+    },
+    "abs_effect_value": 5.85
+   }
+  ],
+  "moves_most": "mature beta",
+  "moves_most_overall": {
+   "input": "revenue growth",
+   "abs_effect_value": 22.05
+  }
+ },
+ "return_with_distributions": {
+  "note": "a second line, never the headline: the model leaves each year's free cash in the company at the cash yield, while the index it is compared with reinvests its distributions. Here the cash above today's net cash (above zero for a company in net debt, which repays first) is paid out at each year-end and reinvested at the cost of equity to the horizon; return_with_distributions_at_index_pct reinvests it at the index return instead. Changing the headline needs a preregistered test",
+  "reinvestment_rate_pct": [
+   8.43,
+   8.5,
+   8.57,
+   8.64,
+   8.71
+  ],
+  "index_return_pct": 9.14,
+  "scenarios": {
+   "bear": {
+    "end_value": 250.18,
+    "return_pct": 0.3,
+    "end_value_with_distributions": 253.72,
+    "return_with_distributions_pct": 0.5,
+    "d_return_pts": 0.3,
+    "return_with_distributions_at_index_pct": 0.6,
+    "paid_out_m": {
+     "2028": 83,
+     "2029": 1810,
+     "2030": 2038,
+     "2031": 2151,
+     "2032": 2262
+    },
+    "accumulated_cash_share_of_end_value_pct": 16.7,
+    "band": "sell",
+    "band_with_distributions": "sell"
+   },
+   "base": {
+    "end_value": 508.68,
+    "return_pct": 15.0,
+    "end_value_with_distributions": 513.54,
+    "return_with_distributions_pct": 15.2,
+    "d_return_pts": 0.2,
+    "return_with_distributions_at_index_pct": 15.2,
+    "paid_out_m": {
+     "2028": 191,
+     "2029": 2407,
+     "2030": 2710,
+     "2031": 3018,
+     "2032": 3336
+    },
+    "accumulated_cash_share_of_end_value_pct": 11.5,
+    "band": "buy",
+    "band_with_distributions": "buy"
+   },
+   "bull": {
+    "end_value": 726.95,
+    "return_pct": 23.2,
+    "end_value_with_distributions": 732.78,
+    "return_with_distributions_pct": 23.4,
+    "d_return_pts": 0.2,
+    "return_with_distributions_at_index_pct": 23.4,
+    "paid_out_m": {
+     "2028": 362,
+     "2029": 2710,
+     "2030": 3188,
+     "2031": 3707,
+     "2032": 4207
+    },
+    "accumulated_cash_share_of_end_value_pct": 9.7,
+    "band": "buy",
+    "band_with_distributions": "buy"
+   },
+   "base_calibrated": {
+    "end_value": 487.98,
+    "return_pct": 14.1,
+    "end_value_with_distributions": 492.84,
+    "return_with_distributions_pct": 14.3,
+    "d_return_pts": 0.2,
+    "return_with_distributions_at_index_pct": 14.3,
+    "paid_out_m": {
+     "2028": 191,
+     "2029": 2407,
+     "2030": 2710,
+     "2031": 3018,
+     "2032": 3336
+    },
+    "accumulated_cash_share_of_end_value_pct": 11.9,
+    "band": "buy",
+    "band_with_distributions": "buy"
+   }
+  },
+  "band_changes": []
+ }
+}

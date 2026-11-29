@@ -1,0 +1,215 @@
+{
+ "ticker": "ADSK",
+ "as_of": "2026-11-26",
+ "price": 246.79,
+ "price_time_utc": "Nasdaq regular-session close of Wednesday 25.11.2026 = 246.79 (IBKR snapshot read 27.11.2026, flagged is_close; IBKR daily bar 246.78; day range 233.01-253.04). The 248.00 in the original file was an after-hours print at 21:12 UTC, not the close.",
+ "rf": 0.0494,
+ "erp": 0.042,
+ "beta": 0.83,
+ "beta_mature": 1.0,
+ "shares_m": 208.5,
+ "net_cash_m": -1815.0,
+ "rev0_m": 8368.0,
+ "base_year": 2027,
+ "base_year_end": "2027-01-31",
+ "tax": 0.18,
+ "cash_yield": 0.036,
+ "debt_rate": 0.045,
+ "roic_terminal": 0.3,
+ "days_to_base_year_end": 66,
+ "years_to_horizon": 5.18,
+ "buy_return": 0.12,
+ "bands": {
+  "buy": 12.0,
+  "hold": 6.0,
+  "lagging": 3.0
+ },
+ "one_off_revenue_m": 0,
+ "probabilities": {
+  "bear": 0.33,
+  "base": 0.52,
+  "bull": 0.15,
+  "label": "subjective (Claude judgement, calibration pass 27.11.2026)"
+ },
+ "guidance": {
+  "year": 2027,
+  "revenue_low": 8360,
+  "revenue_high": 8375,
+  "margin_low": 0.392,
+  "margin_high": 0.393,
+  "source": "8-K exhibit 99.1 of 24.11.2026 (FY27, year ending 31.1.2027, includes MaintainX): revenue 8,360-8,375, billings 8,600-8,650, non-GAAP operating margin 39.2-39.3% (before stock compensation of about 8.5% of revenue: the model margin is after it), non-GAAP EPS 12.70-12.76, free cash flow 2,725-2,750. https://www.sec.gov/Archives/edgar/data/769397/000076939726000069/q327pressrelease.htm"
+ },
+ "tags": [
+  "software",
+  "subscription",
+  "design_engineering",
+  "acquisition_2026_maintainx",
+  "ai_seat_risk"
+ ],
+ "judgement": {
+  "beta": {
+   "raw": 0.7438,
+   "adjusted": 0.8284,
+   "weeks": 104,
+   "window": {
+    "from": "2024-11-18",
+    "to": "2026-11-16"
+   },
+   "used": 0.83,
+   "reason_if_different": ""
+  },
+  "exit_pe": {
+   "own_median": 28.45,
+   "p25": 26.29,
+   "p75": 30.76,
+   "months": 60,
+   "basis": "forward_pe",
+   "ratio_to_model_eps": 1.295,
+   "used": 25,
+   "reason_if_different": "The own 5-year median (28.45x NTM non-GAAP EPS; about 36x on the model's after-stock-compensation operating EPS) belonged to another regime: 2022-2025 the company guided 10-15% growth with the margin rising 32% -> 38% and no AI seat question; the yearly medians were 29.6 / 28.1 / 31.1 / 28.4 and 18.5 in 2026 (last 12 months 18.75, today 18.1). At the horizon the base grows 8.5-9% with the margin expansion mostly done. Direct peers at today's growth (stockanalysis.com forward P/E, close of 25.11.2026): PTC 21.7 (revenue +6-8%), Bentley 29.3 (+9-12%), Dassault 15.5, Nemetschek 19.1 -> median 20.4x non-GAAP = about 26 on the model's EPS; ADSK itself 17.4x FY28. Used 25 (19.3x non-GAAP): just under the direct-peer median, above today's own multiple. Adobe at 8.7x is the AI-disruption case and anchors the bear, not the base."
+  },
+  "hist_multiple": {
+   "company_type": "grower_growth_changed",
+   "basis": "forward_pe",
+   "next_year_figure": 14.25,
+   "source": "Yahoo Finance analyst consensus read 26.11.2026: non-GAAP EPS for the year ending 31.1.2028 = 14.25 (36 analysts, 13.34-15.64); the company gives FY28 guidance only in February 2027. https://finance.yahoo.com/quote/ADSK/analysis/",
+   "median": 28.45,
+   "p25": 26.29,
+   "p75": 30.76,
+   "months": 60,
+   "net_cash_per_share": 0,
+   "value": 405.41,
+   "low": 374.63,
+   "high": 438.33,
+   "peer_multiple": 20.4,
+   "peer_value": 290.7,
+   "own_last_12m_median": 18.75,
+   "value_at_own_last_12m_median": 267.19
+  },
+  "beta_mature": {
+   "value": 1.0,
+   "source": "convention of the lean path (every saved params file)"
+  },
+  "roic_terminal": {
+   "value": 0.3,
+   "source": "after-tax operating profit after stock compensation on invested capital with acquisitions on the books: about 27% after MaintainX (dossier calc, equity + debt - cash); growth is partly bought (MaintainX 3.54B, Innovyze, PlanGrid), so the terminal years reinvest at 0.30, not at the near-infinite return on tangible capital"
+  },
+  "market": {
+   "rf": 0.0494,
+   "erp": 0.042,
+   "source": "research/market.json",
+   "reason_if_different": ""
+  }
+ },
+ "notes": {
+  "fiscal_years": "Year labels are Autodesk fiscal years: base_year 2027 = fiscal 2027, the year ending 31.1.2027 (the guided year, 66 days away). 2028 = year ending 31.1.2028 ... 'end 2032' = 31.1.2032. Horizon 5.18 years.",
+  "price": "IBKR snapshot (read-only) last 248.00 stamped 2026-11-25 21:12 UTC, frozen; prior close 255.70 (-3.0% on the day after the Q3 report of 24.11); 52-week 185.50-312.62; contract ADSK on NASDAQ. The stage-2 dossier's 246.72 was an intraday read.",
+  "rev0": "FY27 revenue guide 8,360-8,375, midpoint 8,368 (8-K 24.11.2026): 9M actual 6,140 + Q4 guide 2,220-2,235. The guided year sits at the guide; the beat record goes to the bull (7 of 7 quarters Q1 FY26-Q3 FY27 above the revenue guide midpoint by 1.3-2.7%, average 2.1%; FY26 ended 4.0% above its first guide midpoint; FY27 guide ex-MaintainX is 2.0% above the first midpoint 8,135). No one-off revenue in the base year: 97% recurring. What the +16% of FY27 is made of (company disclosures): MaintainX about 70 (33 in Q3, its first quarter from 3.8.2026, about 37 in Q4; the Q2 call said about 60 for the half) = 0.9-1.0 pt; new transaction model about 1.5 pt, all in the first half (Q3 call: no meaningful effect any more; it is a permanent gross-up of revenue with the partner commission moved to cost, not a one-off to remove, but its growth contribution ends); currency about 2 pt (Q2 16% vs 14% cc, Q3 17% vs 14% cc). Organic constant-currency growth = about 11.5-12% (Q3: 14% cc less 1.8 pt MaintainX = 12.2%).",
+  "growth": "Base FY28 +10.7% = Yahoo consensus 9.26B (34 analysts, 9.03-9.89B) and my build: organic cc about 10% (FY27 organic billings guided +9-10%, Q3 billings +13% cc incl. MaintainX; current RPO +10% incl. MaintainX; the sales reorganisation hits billings first and then revenue, per the CFO) + MaintainX full year about +1.2 pt (8-K exhibit of 28.5.2026: ARR above 135M expected for calendar 2026, growing above 50%; 33 of revenue in its first quarter inside Autodesk) - currency about 0.5-1 pt (the dollar rose; hedges delay it); no transaction-model help. Then 10.5 / 10 / 9.5 / 9 / 8.5%: 5-year CAGR 9.9% against 13.7% reported in the last five years (which held the transaction-model gross-up) and 11.1% in ten. Bull: the beat record (+2-4% on the first annual guide) and AI sold as extra consumption (Flex packs, tokens in enterprise agreements): 12.5 / 13 / 12.5 / 12 / 11 / 10%. Bear: AI cuts the number of paid design seats (AutoCAD family = 24% of revenue, +9% cc today) and price cannot make it up: 8.5% in FY28 (57% of it already in current RPO) then 5.5 / 4.5 / 4 / 4 / 4%, CAGR 5.3%.",
+  "margin": "Operating margin AFTER stock compensation and after a 0.4 pt allowance for recurring restructuring and deal costs (restructuring charges FY25 15, FY26 216, FY27 about 36; MaintainX deal costs about 89 in FY27). FY27: non-GAAP 39.25% (guide) - stock compensation 8.5% (guide reconciliation: 3.34-3.41 a share = about 710M; 9M 525 vs 607 a year earlier; 788 = 10.9% in FY26) = 30.75% -> 30.35% after the allowance. Stock compensation is set to rise again, not fall: 4M RSUs and 0.35M PSUs were granted in 9M FY27 (about 1.0B at grant-date prices, MaintainX awards included) against 2.86M units at 265.58 = 760M in all of FY26 (10-K, 10-Qs), so the base takes 9.0% of revenue in FY28, 8.8% in FY29, then down 0.2 pt a year to 8.0%. Base non-GAAP margin: 39.6% in FY28 ('modest improvement' despite a full year of MaintainX, which loses money), 41% in FY29 (the company target, repeated on the 24.11.2026 call), then 41.6 / 42.0 / 42.3 / 42.5 with AI hosting cost weighing on gross margin (CFO) -> after stock compensation and the allowance 30.2 / 31.8 / 32.6 / 33.2 / 33.7 / 34.1%. Bull: non-GAAP to 45%, stock compensation to 7.5%, allowance 0.3. Bear: non-GAAP stuck at 38-39% (price pressure, AI compute), stock compensation 9.2-9.3%, allowance 0.5 pt, plus one more restructuring. Amortisation of purchased intangibles (about 2% of revenue) is left out of the margin because the purchase price itself is in net debt.",
+  "conv": "Free cash flow after stock compensation, after purchases of intangible assets and before interest / after-tax operating profit. FY27: FCF guide 2,737.5 - stock compensation 710 + after-tax net interest about 44 - purchases of intangibles about 115 (96 in 9M) = 1,957 against NOPAT 2,082 = 0.94, after about 45 of deal costs and about 123 of restructuring payments (normalised about 0.99). FY26: (2,409 - 788 + 12 - 33) / 1,578 = 1.01 (with 115 of restructuring cash out and a 160 one-time tax benefit in). Deferred revenue grows more slowly than revenue now (+10% vs +16%): no extra credit. Base 1.00 flat; bull 1.02; bear 0.96 -> 0.94 -> 0.96 (billings fall before revenue). Capex is about 70 a year (0.8% of revenue), below depreciation: no capital-intensity issue. NOT in the base: future acquisitions. SEC companyfacts: business combinations FY19-FY27 = 7.1B (1,040 / 0 / 246 / 1,250 / 96 / 70 / 825 / 0 / 3,584) against free cash flow after stock compensation of 9.4B, and buybacks of 8.0B in the same years took the diluted count only from 222M to 210M. The base path is the path without new deals (organic growth fading from 12% to 8.5%); sensitivity_runs.json shows the base with the FY19-FY26 pace of 440 a year charged as pure leakage.",
+  "net_cash": "31.10.2026 (10-Q): cash 1,677 + marketable securities 36 + 188 = 1,901; debt principal 4,500 = senior notes 3,500 (500 due 6.2027 at 3.5%, 500 due 9.2029 at 5.05%, 500 due 1.2030, 1,000 due 12.2031, 500 due 9.2033 at 5.65%, 500 due 6.2035) + commercial paper 1,000 at 4.30% -> net debt 2,599. MaintainX: 3,538 net of cash acquired, closed 3.8.2026, paid with cash, a 1,000 term loan (repaid in 9.2026 from the new notes) and commercial paper: all of it is inside these balances. To 31.1.2027: + Q4 free cash flow 795 (guide midpoint 2,737.5 less 9M 1,942) - Q4 buyback about 249 (FY27 buyback 1.5B per the call, 1,251 done) - net award taxes about 25 - intangibles and strategic investments about 20 + 286 cash from the sale of the shares received for a strategic investment (10-Q, sold in Q4) = net debt about 1,812; + remaining private strategic investments about 131 carrying at 80% = 105 -> -1,710. Not deducted: operating leases 234 (rent stays in operating cost), deferred compensation 150 (funded by a 148 rabbi trust), long-term taxes payable 196. No converts, capped calls, puts or preferred. Leverage covenant 3.5x; revolver 2,000 undrawn (backs the commercial paper).",
+  "shares": "208M outstanding on 19.11.2026 (10-Q cover; 209 on 21.8, 211 on 21.5) + about 1M dilutive awards (Q3 basic 209, diluted 210) - the rest of the Q4 buyback = 208.5. Flat in every scenario: stock compensation is a cost in the margin and the buyback (6M shares for 1.25B in 9M at 226; 1.23B + 5B authorised) is carried as retained cash, the same value when shares are bought at fair value. Share count fell 215 -> 210 diluted in a year while 4M RSUs were granted in 9M: the buyback more than covers dilution.",
+  "tax": "0.18: the company's stated long-term non-GAAP rate was 19% (FY26 releases); the FY27 guide implies about 17% (non-GAAP EPS 12.73 x 210.5 shares against non-GAAP operating income 3,284 less net interest about 50). The Q3 and Q4 GAAP tax benefits (105 and 163) are one-time and non-cash: not in the model.",
+  "beta": "2-year weekly vs SPY, 104 complete weeks 18.11.2024-16.11.2026: raw 0.7438 -> adjusted 0.8284 -> 0.83 (scripts/locked_rules.py, beta.json). Cost of equity 8.43% fading to 9.14%. The low beta comes from a low correlation (0.35) in a period when the share moved on its own news (AI fear, the acquisition); the sensitivity shows what a beta of 1.0 does.",
+  "rf_erp": "research/market.json entry in force since 4.11.2026: rf 4.94%, ERP 4.2%, index return 9.14%. FRED 10-year yield on 24.11.2026: 4.91%.",
+  "pe": "Exit P/E on next-year operating EPS after stock compensation and before interest, with net debt deducted at face. Own history (deep/multiple_history.py): 60 month-ends 12.2021-11.2026 of price / next-four-quarters non-GAAP EPS at the company's own quarterly guide midpoints (22 SEC exhibits 99.1): median 28.45, middle half 26.29-30.76, last 24 months 24.9, last 12 months 18.75, today 18.07. Non-GAAP EPS is about 1.3x the model's EPS (FY28: consensus 14.25 against the model's 11.00), so the rule would be about 37 on the model's EPS. Used: base 25 (19.3x non-GAAP), bull 32 (25x: under the own lower quartile 26.3), bear 14 (11x: between Adobe today at 8.7x and Dassault at 15.5x). See judgement.exit_pe.",
+  "charge": "Bear: one more restructuring the size of FY26's (216 before tax) in FY29 = 175 after tax. Base and bull: none beyond the 0.4 / 0.3 pt allowance in the margin. Legal: the securities class action over the 2024 free-cash-flow and margin practices was dismissed with prejudice on 26.1.2026 (appeal briefed 5-9.2026); the SEC and the US Attorney closed their matters in 8.2025; no accrual and no charge here.",
+  "calibrated": "Default second lens: holds price / FY28 operating EPS = about 22.5 (17.4x non-GAAP) as the exit multiple. The base margin rises, so the floor does not bind: the two lenses differ only by the multiple (22.5 held against 25). The held multiple is today's depressed one (the lowest year of the five), not an inflated one: here the second lens is the stricter view, 'no re-rating at all'. With net debt of 8.2 a share the default slightly understates today's enterprise multiple (23.3 net of debt).",
+  "insiders": "Form 4s read at SEC (14 filings 1.5-26.11.2026): open-market purchases (code P) by director Stacy Smith 29.5.2026 3,435 sh at 230.48-231.34; CFO Janesh Moorjani 15.6.2026 2,500 at 197.67; CEO Andrew Anagnost 16.6.2026 2,460 at 202.66; director John Cahill 23.6.2026 2,000 at 189.20: about 2.17M in all. No open-market sale by an officer or director in the period (the other 19 lines are awards).",
+  "probabilities": "Subjective (Claude judgement), not engine odds, after the calibration pass of 27.11.2026: bear 33%, base 52%, bull 15% (from 30/50/20). Bull 20 -> 15: it needs growth to re-accelerate to 12.5-13% for three years while current RPO growth fell 23 -> 18 -> 12 -> 10% in four quarters, Q4 billings are guided +6.6% to +8.3% including MaintainX, and the transaction-model tailwind has ended. Bear 30 -> 33: Adobe kept growing 10-13% while its multiple went from ~41x to ~10-11x; in 42 company-years of profitable software growing 9-15%, growth two years later was below 8% in 32% of cases (hand-picked list, small sample); my chance of organic constant-currency growth below 8% in FY29 is 35%. Not lower: net revenue retention still about the top of 100-110% (it stepped down from above the range during FY27), billings +12%, four insiders bought in May-June 2026, and design-engineering software fell to mid single digits in only 2 of 13 cases. The options lane saw no reason to move the odds (risk-neutral P(below 165) 22% by Dec-2027).",
+  "method_gap_bear": "The bear's two methods disagree (DCF alone +3.2% a year, exit multiple alone -2.2%): the multiple side is believed for the price, because a seat-based software company whose seat count is seen to shrink is priced like Adobe today (8.7x non-GAAP while its revenue still grows), not on its cash flows. The published bear is the average (257 at the horizon); on the multiple alone it is about 221.",
+  "calibration_pass": "27.11.2026, labelled judgement, not backtested. (1) Analogs (fetched: SEC companyfacts, Yahoo prices): Adobe FY22-today revenue +10-13% a year with the margin held while the forward multiple went 41x -> 17x -> 32x -> ~10-11x; a buyer at the first low point (275, Sep 2022) was +85% after a year and -15% after 4.2 years. Autodesk's own 2022 de-rating took ~2.5 years to clear; May 2022 to today +3.9% a year. From 17 de-rating points 2012-2023: median +16% after 1 year, +35% after 2, five-year median +79% (7 cases, one loss); all five AI-era points (2024-2025) fell a further 21-49% in the next 12 months. (2) Market: at-the-money implied volatility ~44.5% (Dec-2027) and ~45% (Jan-2029) with a downside skew, against 34-36% realized (frozen 27.11 quotes, IVs backed out from bid/ask midpoints). Risk-neutral Dec-2027: median ~239, 50% 175-344, 80% 127-416. Analysts (vendor): 36, average target ~308-315, range 215-370; after the report Citi 276 -> 260, Mizuho 375 -> 350, DA Davidson 325 -> 310; FY28 EPS consensus 14.26 (+0.4% in the report week). (3) Industry: P(organic cc growth below 8% in FY29) 35% (range 30-40%); central FY29 growth ~8.8% against 10.2% in the base. (4) Our biases: read as a price path the 15% base is more likely too high than too low (+0.09 / +0.13 / +0.24 log at 1 / 2 / 5 years against the medians below). Most-likely price from 246.79 (median; ~50% range; ~80% range): 1 year ~260 (205-315; 165-390); 2 years ~285 (210-370; 160-480); 5 years ~400 (270-575; 190-770). Probability-weighted value today ~301. Path risk: ~40% chance of trading at or below 185 within 12 months and ~35-40% of touching ~165 within two years -> a buy is staged (halves or thirds, by price and by the late-February 2027 report). The odds do not relax the buy test.",
+  "falsifiers": "Measured and dated. (1) FY28 revenue guide in the late-February 2027 report below 9.0B (+7.5%; consensus 9.26B). (2) Constant-currency growth less MaintainX below 8% in two quarters in a row during FY28 (about 12% in Q3 FY27). (3) AutoCAD and AutoCAD LT constant-currency growth below 4% in two quarters in a row (+9% in Q3 FY27): the first place a seat loss would show. (4) Net revenue retention reported below the top half of 100-110% in the FY27 10-K (March 2027) or any FY28 10-Q. (5) FY28 non-GAAP operating margin guide at or below 39.3%, or the 41% target for FY29 withdrawn. (6) Stock compensation above 10% of revenue in FY28. (7) Another debt-funded acquisition above 2B before net debt is back under 1x EBITDA. Sell line on 26.11.2026: a base return under 3% a year in both lenses = a price above about 434 (second lens) to 454 (ours).",
+  "status": "Published 29.11.2026 from the red-team file of 27.11.2026, unchanged except the odds. Buy verification ran 27.11.2026 (runs/tickers/ADSK_2026-11-26/verification.md, private): every reported number matches the 8-K exhibit 99.1 of 24.11.2026 and the 10-Q for 31.10.2026; no input changed. Named gaps: the call was read in a full third-party transcript (company prepared remarks returned HTTP 403); consensus, peer multiples and targets are vendor numbers; the next report date is not announced (~25.2.2027).",
+  "not_verified": "The call was read through transcript pages (Motley Fool, stockanalysis.com) and their extraction, not the company's own prepared-remarks file. FY29 margin target 41% and the '50% of free cash flow to buybacks' goal are from those pages. Peer growth rates and multiples are a vendor's (stockanalysis.com). The split of FY27 growth into currency is my arithmetic from reported against constant-currency growth. MaintainX's own growth after the purchase is not disclosed. Alpha Vantage and FMP estimates were not available today (rate limit, plan).",
+  "redteam": "Red-team copy (27.11.2026) of lean_params.json; the original is unchanged. Five corrections: (1) price 246.79 = the Nasdaq close of 25.11.2026 (IBKR, read 27.11.2026); 248.00 was an after-hours print. (2) Net debt at 31.1.2027 1,815 instead of 1,710: the 105 added for illiquid private strategic investments (392 carried at 31.10.2026 less about 260 for the stake sold for 286 in Q4, at 80%) is not cash; tax on the 286 sale is unknown and not deducted. (3) Allowance for restructuring and deal costs 0.8 pt of revenue instead of 0.4 (base; bull 0.6, bear 0.8): SEC companyfacts and releases show restructuring charges of 78 (FY17), 94 (FY18), 197 plus 19 of impairments (FY26), about 35 (FY27) and acquisition-related costs of about 90 in FY27 and 15-23 a year in FY19-FY21: about 1.1-1.3% of FY17-FY27 revenue. (4) Tuck-in acquisitions are funded: the 10-Q of 25.11.2026 says the company anticipates it will continue to acquire, and the CFO said on the 24.11 call (third-party transcripts) that it intends smaller acquisitions around MaintainX; deals other than Innovyze and MaintainX were 3.5% of revenue in FY20-FY26. Charged at about 2% of revenue with no growth credit: conversion 0.92 base, 0.95 bull, bear lowered by 0.05. (5) Base growth 10.2 / 10.2 / 9.8 / 9.3 / 8.9 / 8.4%: the Q4 FY27 guide implies about 9.5-10% organic constant-currency growth, Q3 billings already carry a 1-point currency headwind while revenue carries a 3-point tailwind, the Q4 billings guide implies +7.5% including MaintainX, current RPO +10% including MaintainX, and the CFO said the softer new and expansion business after the sales reorganisation flows into ratable revenue; the consensus used for +10.7% predates the 24.11 report (its FY27 revenue is 8,325, under the new guide). Not changed: tax 0.18, shares, beta, exit multiples, stock-compensation path, the non-GAAP margin path, bear and bull growth, probabilities.",
+  "verification": "27.11.2026: confirmed on primary documents: Q3 FY27 revenue 2,160 (+17%, +14% cc), billings 2,070 (+12%), RPO 7,592 (+3%), current RPO 5,302 (+10%), GAAP/non-GAAP margin 26%/39%, non-GAAP EPS 3.20, free cash flow 505 (+17%), FY27 guide (revenue 8,360-8,375, billings 8,600-8,650, non-GAAP margin 39.2-39.3%, EPS 12.70-12.76, FCF 2,725-2,750), buyback 6M shares for 1,251M in 9M, MaintainX 3,538 net of cash (closed 3.8.2026), notes 3,500 and commercial paper 1,000 against cash 1,901, the four insider purchases (Form 4), beta 0.83 recomputed. Corrected wording: net revenue retention 'approximated the top end' of 100-110% at 31.7 and 31.10.2026, down from 'above the range' at 31.1.2026; the 2.0B revolver has about 1.0B available while commercial paper is outstanding."
+ },
+ "scenarios": {
+  "bear": {
+   "g": [
+    0.085,
+    0.055,
+    0.045,
+    0.04,
+    0.04,
+    0.04
+   ],
+   "m": [
+    0.29,
+    0.284,
+    0.279,
+    0.28,
+    0.28,
+    0.28
+   ],
+   "conv": [
+    0.91,
+    0.89,
+    0.89,
+    0.9,
+    0.91,
+    0.91
+   ],
+   "pe": 14,
+   "charge": {
+    "1": 175
+   }
+  },
+  "base": {
+   "g": [
+    0.102,
+    0.102,
+    0.098,
+    0.093,
+    0.089,
+    0.084
+   ],
+   "m": [
+    0.298,
+    0.314,
+    0.322,
+    0.328,
+    0.333,
+    0.337
+   ],
+   "conv": [
+    0.92,
+    0.92,
+    0.92,
+    0.92,
+    0.92,
+    0.92
+   ],
+   "pe": 25
+  },
+  "bull": {
+   "g": [
+    0.125,
+    0.13,
+    0.125,
+    0.12,
+    0.11,
+    0.1
+   ],
+   "m": [
+    0.306,
+    0.327,
+    0.342,
+    0.355,
+    0.363,
+    0.369
+   ],
+   "conv": [
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.95
+   ],
+   "pe": 32
+  }
+ }
+}

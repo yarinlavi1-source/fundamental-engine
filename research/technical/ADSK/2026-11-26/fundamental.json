@@ -1,0 +1,437 @@
+{
+ "ticker": "ADSK",
+ "as_of": "2026-11-26",
+ "price": 246.79,
+ "price_time_utc": "2026-11-25 21:00 UTC, regular-session close",
+ "verdict_he": "קנייה בגודל קטן ובשלבים: שתי העדשות כ-14%-15% בשנה, אבל המרווח לא רחב (צמיחה נמוכה ב-2 נקודות בשנה מפילה את מבחן הקנייה), הסימנים המוקדמים מאטים, ולפי המכפילים של היום המניה במחיר הוגן עד זול מעט",
+ "buy_test_price": 271.3,
+ "margin_of_safety_price": 259.09,
+ "values": {
+  "today": {
+   "bear": 165.38,
+   "base": 335.13,
+   "bull": 478.36
+  },
+  "end_2028": {
+   "bear": 182.37,
+   "base": 369.14,
+   "bull": 526.72
+  },
+  "end_2029": {
+   "bear": 197.85,
+   "base": 400.45,
+   "bull": 571.38
+  },
+  "end_2030": {
+   "bear": 214.29,
+   "base": 434.06,
+   "bull": 619.51
+  },
+  "end_2031": {
+   "bear": 231.72,
+   "base": 470.1,
+   "bull": 671.31
+  },
+  "end_2032": {
+   "bear": 250.18,
+   "base": 508.68,
+   "bull": 726.95
+  },
+  "weighted_today_33_52_15": 300.6,
+  "calibrated_today": 321.6
+ },
+ "scenarios": {
+  "bear": {
+   "prob": 0.33,
+   "he": "AI מקטין את מספר המשתמשים המשלמים בתוכנות התכנון: צמיחה 8.5% בשנה הבאה ואחר כך 4%-5.5%, רווח אחרי תגמול במניות יורד לכ-28%, מכפיל 14"
+  },
+  "base": {
+   "prob": 0.52,
+   "he": "FY28 ‏+10.2% ואחר כך האטה ל-8.4%, רווח אחרי תגמול במניות עולה מ-29.8% ל-33.7% (יעד החברה של 41% לפני תגמול ב-FY29), מכפיל 25"
+  },
+  "bull": {
+   "prob": 0.15,
+   "he": "ממשיכה לעקוף את התחזיות ו-AI נמכר כצריכה נוספת: צמיחה 12.5%-13% וירידה ל-10%, רווח אחרי תגמול במניות 37%, מכפיל 32"
+  },
+  "label": "subjective"
+ },
+ "annual_return_pct": {
+  "bear": 0.3,
+  "base": 15.0,
+  "bull": 23.2,
+  "calibrated": 14.1,
+  "weighted": 12.6,
+  "index": 9.1
+ },
+ "conditions": {
+  "add": [
+   "המחיר מתחת לכ-271$ (מבחן הקנייה עובר)",
+   "תחזית ראשונה ל-FY28 של 9.2 מיליארד $ ומעלה (דוח רבעון 4, סוף פברואר 2027): החלק השני של הקנייה"
+  ],
+  "proposed_trim": [
+   "המחיר מעל כ-310$ (בעדשה השנייה התשואה הצפויה יורדת לרמת המדד, 9.1%)"
+  ],
+  "proposed_exit": [
+   "תחזית ראשונה ל-FY28 מתחת ל-9.0 מיליארד $ (‎+7.5%‎; הקונצנזוס 9.26)",
+   "צמיחה בנטרול מטבע ובלי MaintainX מתחת ל-8% בשני רבעונים ברצף (כ-12% ברבעון 3)",
+   "צמיחת AutoCAD ו-AutoCAD LT בנטרול מטבע מתחת ל-4% בשני רבעונים ברצף (‎+9%‎ ברבעון 3): המקום הראשון שבו תיראה ירידה במשתמשים",
+   "שימור ההכנסות מלקוחות קיימים יורד מתחת לחצי העליון של טווח 100%-110% (בדוח השנתי במרץ 2027 או בדוח רבעוני)",
+   "תחזית רווח תפעולי מתואם ל-FY28 של 39.3% ומטה, או ביטול יעד ה-41% ל-FY29",
+   "עוד רכישה במימון חוב מעל 2 מיליארד $ לפני שהחוב נטו חוזר מתחת לפי 1 מהרווח התפעולי לפני פחת"
+  ]
+ },
+ "next_report": {
+  "date": "~25.2.2027 (Q4 FY27 with the first FY28 guide; not announced)",
+  "confirmed": false,
+  "check": "תחזית FY28, צמיחה בלי MaintainX, AutoCAD, שימור לקוחות, הזמנות לשנה הקרובה (cRPO)"
+ },
+ "thesis_link": "research/companies/ADSK/thesis_he.md",
+ "notes_he": [
+  "רבעון 3 FY27 (דווח 24.11.2026): הכנסות 2.16 מיליארד $ (‎+17%‎, ‏+14% בנטרול מטבע, כ-12% בלי הרכישה), תזרים חופשי 505 מיליון $ (‎+17%‎), רווח למניה מתואם 3.20$; התחזית לשנה הועלתה ל-8.36-8.375 מיליארד $",
+  "סימנים מוקדמים מאטים: צמיחת ההזמנות לשנה הקרובה (cRPO) ירדה ב-4 רבעונים מ-23% ל-10%, והתחזית לרבעון 4 מגלמת צמיחה של 6.6%-8.3% בגבייה",
+  "המניה ירדה בגלל ירידת מכפיל בכל ענף התוכנה (חשש ש-AI יקטין משתמשים), רכישת MaintainX ב-3.54 מיליארד $ במימון חוב, וצמיחה איטית בהזמנות; ארבעה מנהלים ודירקטורים קנו מניות ב-189-231$ במאי-יוני 2026",
+  "הסתברויות (שיקול דעת, 27.11.2026): דובי 33% / בסיסי 52% / שורי 15%, אחרי בדיקת כיול: תקדימים היסטוריים, שוק האופציות, תחזיות התעשייה והטעויות הקבועות של המודל",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-260$, טווח של חצי מהמקרים 205-315$, טווח של 80% מהמקרים 165-390$; בעוד שנתיים חציון כ-285$, 210-370$, 160-480$; בעוד 5 שנים חציון כ-400$, 270-575$, 190-770$",
+  "סיכון בדרך: כ-40% סיכוי שהמניה תרד ל-185$ או מתחת בתוך שנה, וכ-35%-40% שתיגע בכ-165$ בתוך שנתיים, גם אם העסק יתפתח לפי הבסיס",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ],
+ "schema_version": 2,
+ "v2": {
+  "currency": "USD",
+  "share_basis": null,
+  "known_split": null,
+  "model_kind": "lean",
+  "record": {
+   "path": "research/companies/ADSK/2026-11-26/valuation.json"
+  },
+  "buy_test": {
+   "price_all_legs": 271.3,
+   "stated_price": 271.3,
+   "rerun_price": 282.81,
+   "base_12_price": 282.81,
+   "binding_leg": "base_calibrated",
+   "pass_at_price": true,
+   "rerun_used": false,
+   "legs": {
+    "base_ours": {
+     "return_pct": 15.0,
+     "threshold_pct": 12.0,
+     "pass": true,
+     "max_price": 282.81
+    },
+    "base_calibrated": {
+     "return_pct": 14.1,
+     "threshold_pct": 12.0,
+     "pass": true,
+     "max_price": 271.3
+    },
+    "bull": {
+     "return_pct": 23.2,
+     "threshold_pct": 17.0,
+     "pass": true,
+     "max_price": 322.33
+    },
+    "bear": {
+     "return_pct": 0.3,
+     "threshold_pct": -10.0,
+     "pass": true,
+     "max_price": 431.79
+    }
+   },
+   "note": null,
+   "margin_of_safety": {
+    "price_all_legs": 259.09,
+    "stated_price": 259.09,
+    "rerun_price": 269.94,
+    "rerun_used": false,
+    "binding_leg": "base_calibrated",
+    "base_13_price": 270.08,
+    "rule": "the buy test with the base at 13% a year in both lenses (bull >= 17%, bear >= -10%): the highest price at which all four legs pass; the rerun price when a rerun at that price holds a lower multiple"
+   }
+  },
+  "price_ladder": {
+   "horizon_date": "2032-01-31",
+   "years_to_horizon": 5.18,
+   "rungs": [
+    {
+     "id": "margin_of_safety_13",
+     "return_pct": 13.0,
+     "price": 270.08,
+     "price_second_lens": 259.09
+    },
+    {
+     "id": "buy_test",
+     "return_pct": 12.0,
+     "price": 282.81,
+     "price_second_lens": 271.3
+    },
+    {
+     "id": "company_hurdle",
+     "return_pct": 12.0,
+     "price": 282.81,
+     "price_second_lens": 271.3
+    },
+    {
+     "id": "index",
+     "return_pct": 9.14,
+     "price": 323.36,
+     "price_second_lens": 310.2
+    },
+    {
+     "id": "hold_floor",
+     "return_pct": 6.0,
+     "price": 376.15,
+     "price_second_lens": 360.84
+    },
+    {
+     "id": "sell_line",
+     "return_pct": 3.0,
+     "price": 436.46,
+     "price_second_lens": 418.7
+    }
+   ]
+  },
+  "entry_price": {
+   "value": 259.09,
+   "rung": "buy_test.margin_of_safety_price",
+   "note": null
+  },
+  "index_parity_price": 323.36,
+  "hold_floor_price": 376.15,
+  "sell_line_price": 436.46,
+  "values_dated": {
+   "today": {
+    "bear": 165.38,
+    "base": 335.13,
+    "bull": 478.36,
+    "date": "2026-11-26",
+    "base_calibrated": 321.6
+   },
+   "year_ends": [
+    {
+     "bear": 182.37,
+     "base": 369.14,
+     "bull": 526.72,
+     "fiscal_year": 2028,
+     "date": "2028-01-31",
+     "base_calibrated": 354.25
+    },
+    {
+     "bear": 197.85,
+     "base": 400.45,
+     "bull": 571.38,
+     "fiscal_year": 2029,
+     "date": "2029-01-31",
+     "base_calibrated": 384.3
+    },
+    {
+     "bear": 214.29,
+     "base": 434.06,
+     "bull": 619.51,
+     "fiscal_year": 2030,
+     "date": "2030-01-31",
+     "base_calibrated": 416.53
+    },
+    {
+     "bear": 231.72,
+     "base": 470.1,
+     "bull": 671.31,
+     "fiscal_year": 2031,
+     "date": "2031-01-31",
+     "base_calibrated": 451.05
+    },
+    {
+     "bear": 250.18,
+     "base": 508.68,
+     "bull": 726.95,
+     "fiscal_year": 2032,
+     "date": "2032-01-31",
+     "base_calibrated": 487.98
+    }
+   ],
+   "at": {
+    "one_year": {
+     "bear": 179.65,
+     "base": 363.71,
+     "bull": 519.0,
+     "date": "2027-11-26",
+     "base_calibrated": 349.03
+    },
+    "two_year": {
+     "bear": 194.96,
+     "base": 394.61,
+     "bull": 563.06,
+     "date": "2028-11-26",
+     "base_calibrated": 378.7
+    },
+    "five_year": {
+     "bear": 246.74,
+     "base": 501.48,
+     "bull": 716.56,
+     "date": "2031-11-26",
+     "base_calibrated": 481.09
+    }
+   },
+   "published": {
+    "one_year": {
+     "date": "2028-01-31",
+     "source": "fiscal_year_end",
+     "bear": 182.37,
+     "base": 369.14,
+     "bull": 526.72,
+     "second_lens": 354.25
+    },
+    "five_year": {
+     "date": "2032-01-31",
+     "source": "horizon_year_end",
+     "bear": 250.18,
+     "base": 508.68,
+     "bull": 726.95,
+     "second_lens": 487.98
+    }
+   }
+  },
+  "wiped": {
+   "bear": false,
+   "base": false,
+   "bull": false
+  },
+  "second_lens": {
+   "value_today": 321.6,
+   "annual_return_pct": 14.1,
+   "band": "buy",
+   "band_ours": "buy",
+   "agree": true,
+   "inflated_multiple_warning": false,
+   "note": "the margin floor does not bind: the two lenses differ only by the exit multiple"
+  },
+  "historical_multiple": {
+   "value": 405.41,
+   "low": 374.63,
+   "high": 438.33,
+   "basis": "forward_pe",
+   "company_type": "grower_growth_changed",
+   "note": "the 5-year median belonged to 10-15% guided growth before the AI seat question; at today's regime: own last-12-month median 18.75x = 267, direct-peer median 20.4x = 291, with Trimble 19.1x = 272, with Trimble and Adobe 17.3x = 247: fair to slightly cheap"
+  },
+  "conditions_typed": [
+   {
+    "id": "c1",
+    "kind": "add",
+    "metric": "price",
+    "op": "<",
+    "threshold": 271.3,
+    "by_date": null,
+    "text_he": "המחיר מתחת לכ-271$ (מבחן הקנייה עובר)",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   },
+   {
+    "id": "c2",
+    "kind": "add",
+    "metric": "fy28_revenue_guide_b",
+    "op": ">=",
+    "threshold": 9.2,
+    "by_date": "2027-03-05",
+    "text_he": "תחזית ראשונה ל-FY28 של 9.2 מיליארד $ ומעלה (דוח רבעון 4, סוף פברואר 2027): החלק השני של הקנייה",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   },
+   {
+    "id": "c3",
+    "kind": "trim",
+    "metric": "price",
+    "op": ">",
+    "threshold": 310.2,
+    "by_date": null,
+    "text_he": "המחיר מעל כ-310$ (בעדשה השנייה התשואה הצפויה יורדת לרמת המדד, 9.1%)",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   }
+  ],
+  "falsifiers": [
+   {
+    "id": "f1",
+    "kind": "exit",
+    "metric": "fy28_revenue_guide_b",
+    "op": "<",
+    "threshold": 9.0,
+    "by_date": "2027-03-05",
+    "text_he": "תחזית ראשונה ל-FY28 מתחת ל-9.0 מיליארד $ (‎+7.5%‎; הקונצנזוס 9.26)",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   },
+   {
+    "id": "f2",
+    "kind": "exit",
+    "metric": "organic_cc_growth_pct",
+    "op": "<",
+    "threshold": 8,
+    "by_date": null,
+    "text_he": "צמיחה בנטרול מטבע ובלי MaintainX מתחת ל-8% בשני רבעונים ברצף (כ-12% ברבעון 3)",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   },
+   {
+    "id": "f3",
+    "kind": "exit",
+    "metric": "autocad_cc_growth_pct",
+    "op": "<",
+    "threshold": 4,
+    "by_date": null,
+    "text_he": "צמיחת AutoCAD ו-AutoCAD LT בנטרול מטבע מתחת ל-4% בשני רבעונים ברצף (‎+9%‎ ברבעון 3): המקום הראשון שבו תיראה ירידה במשתמשים",
+    "state": "open",
+    "note": "typed 29.11.2026"
+   },
+   {
+    "id": "f4",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "שימור ההכנסות מלקוחות קיימים יורד מתחת לחצי העליון של טווח 100%-110% (בדוח השנתי במרץ 2027 או בדוח רבעוני)",
+    "state": "open",
+    "note": "text only"
+   },
+   {
+    "id": "f5",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "תחזית רווח תפעולי מתואם ל-FY28 של 39.3% ומטה, או ביטול יעד ה-41% ל-FY29",
+    "state": "open",
+    "note": "text only"
+   },
+   {
+    "id": "f6",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "עוד רכישה במימון חוב מעל 2 מיליארד $ לפני שהחוב נטו חוזר מתחת לפי 1 מהרווח התפעולי לפני פחת",
+    "state": "open",
+    "note": "text only"
+   }
+  ],
+  "last_fresh_pull": {
+   "date": "2026-11-27",
+   "note": "8-K exhibit 99.1 of 24.11.2026, 10-Q for 31.10.2026, Form 4s; call read in a third-party transcript (company remarks returned HTTP 403)"
+  },
+  "verdict": {
+   "code": null,
+   "text_he": "קנייה בגודל קטן ובשלבים: שתי העדשות כ-14%-15% בשנה, אבל המרווח לא רחב (צמיחה נמוכה ב-2 נקודות בשנה מפילה את מבחן הקנייה), הסימנים המוקדמים מאטים, ולפי המכפילים של היום המניה במחיר הוגן עד זול מעט",
+   "draft": false
+  },
+  "next_report": {
+   "date": null,
+   "window": {
+    "from": "2027-02-24",
+    "to": "2027-03-03"
+   },
+   "confirmed": false
+  }
+ }
+}
