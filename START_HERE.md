@@ -88,6 +88,10 @@ pipeline further down this file is a cross-check that runs only when the owner a
     - Open: the screen saves each run's consensus under `runs/screens/_estimates_history/`, which is lost with the
       container, so the revision is measured over one month. If that folder is ever kept, rows would be measured over
       30 to 100 days against the same -1% bar: decide then (gate on the month, show the longer change as information).
+  - 26-30.11.2026: ADSK published as "buy, small and staged" (`research/companies/ADSK/`); fresh checks on UBER and NU
+    (dated sections in their theses). 30.11: a news sweep of every checked stock added dated sections to NVDA, META,
+    WSM, AVGO, LLY, NU and APH. Open: NVDA's three worlds all assume Huang left (he was reinstated 22.11); rerun the
+    worlds with the 10-Q, keeping the 20.11 no-add rule until the SEC and California probes are clearer.
   - The current book is `research/THESES_he.md`, `research/FORECAST_TRACKER_he.md`, `docs/LEAN_PATH.md` and the "lean
     path" section of `docs/MODULE_CONTRACTS.md`.
   - The heavy engine's state up to 02.11.2026 is listed under "Heavy pipeline" below.
