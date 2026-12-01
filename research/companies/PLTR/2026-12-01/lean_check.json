@@ -1,0 +1,709 @@
+{
+ "check_version": 1,
+ "ticker": "PLTR",
+ "as_of": "2026-12-01",
+ "price": 180.29,
+ "base_value_today": 149.75,
+ "base_return_pct": 7.6,
+ "buy_test_pass": false,
+ "buy_test_pass_at_quote": null,
+ "buy_test_price": 125.12,
+ "counts": {
+  "pass": 25,
+  "fail": 1,
+  "open": 0,
+  "not_applicable": 7
+ },
+ "blocking": [],
+ "would_block_a_buy": [],
+ "exit_code": 0,
+ "verdict": "not a buy at this price: nothing blocks",
+ "model_warnings": [
+  "base: the two methods land in different bands: DCF alone 5.6% a year (lagging), exit multiple alone 9.5% a year (hold), averaged 7.6% a year (hold); the exit P/E 40 against 32.6 implied by the DCF (1.23x). Say which side is believed and why",
+  "base_calibrated: the two methods land in different bands: DCF alone 5.6% a year (lagging), exit multiple alone 14% a year (buy), averaged 10.1% a year (hold); the exit P/E 50 against 32.6 implied by the DCF (1.54x). Say which side is believed and why"
+ ],
+ "answers_given": [
+  "L11",
+  "L12",
+  "L15",
+  "L16",
+  "L19",
+  "L25",
+  "L27",
+  "P06",
+  "S04"
+ ],
+ "inputs_supplied": {
+  "previous_params": true,
+  "facts": true,
+  "price": 180.29,
+  "today": "2026-12-01",
+  "market_file": true
+ },
+ "items": [
+  {
+   "id": "inputs",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "the input checks raise nothing",
+   "lessons": [
+    "P01"
+   ],
+   "function": "check_inputs"
+  },
+  {
+   "id": "lenses_agree",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "ours hold (7.6% a year), calibrated hold (10.1%)",
+   "lessons": [
+    "L08"
+   ],
+   "function": "check_lenses_agree"
+  },
+  {
+   "id": "calibrated_lens",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "the margin floor does not bind: the two lenses differ only by the exit multiple (held 50 against the base exit 40)",
+   "lessons": [
+    "L03"
+   ],
+   "function": "check_calibrated_lens"
+  },
+  {
+   "id": "funding",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "the net-cash path stays funded in every scenario",
+   "lessons": [
+    "L02"
+   ],
+   "function": "check_funding"
+  },
+  {
+   "id": "equity_wiped",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "no scenario wipes the equity",
+   "lessons": [
+    "L05"
+   ],
+   "function": "check_equity_wiped"
+  },
+  {
+   "id": "method_gap",
+   "group": "model",
+   "status": "fail",
+   "blocks_buy": false,
+   "detail": "base: the two methods land in different bands: DCF alone 5.6% a year (lagging), exit multiple alone 9.5% a year (hold), averaged 7.6% a year (hold); the exit P/E 40 against 32.6 implied by the DCF (1.23x). Say which side is believed and why",
+   "lessons": [
+    "P05"
+   ],
+   "function": "check_method_gap"
+  },
+  {
+   "id": "on_the_line",
+   "group": "model",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "the buy test does not pass",
+   "lessons": [
+    "P08"
+   ],
+   "function": "check_on_the_line"
+  },
+  {
+   "id": "rerun_price",
+   "group": "model",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "no rerun price (calibrated.pe is set, a leg is wiped or has no value)",
+   "lessons": [
+    "L04"
+   ],
+   "function": "check_rerun_price"
+  },
+  {
+   "id": "reverse_reading",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "growth the price needs: [52.0, 44.0, 34.8, 29.0, 24.3, 20.9] on the base margin path, [52.0, 46.7, 36.9, 30.8, 25.8, 22.1] at a flat margin",
+   "lessons": [
+    "L07"
+   ],
+   "function": "check_reverse_reading"
+  },
+  {
+   "id": "distributions_band",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "the base stays in its band with distributions reinvested",
+   "lessons": [
+    "P03"
+   ],
+   "function": "check_distributions_band"
+  },
+  {
+   "id": "probabilities_label",
+   "group": "model",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "labelled subjective",
+   "lessons": [
+    "S03"
+   ],
+   "function": "check_probabilities_label"
+  },
+  {
+   "id": "reconcile_revenue",
+   "group": "inputs",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "rev0 8,532 against 8,578 (year to date (9M to 2026-09-30) plus the rest of last year at the year-to-date growth (+91.7%); filed 2026-11-03): -0.5%",
+   "lessons": [
+    "P02"
+   ],
+   "gap_pct": -0.5,
+   "function": "check_reconciliation"
+  },
+  {
+   "id": "reconcile_shares",
+   "group": "inputs",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "model 2,597.0M against latest diluted count 2,573.9M (2026-09-30): +0.9%",
+   "lessons": [
+    "P02"
+   ],
+   "gaps_pct": {
+    "latest diluted count": 0.9
+   },
+   "function": "check_reconciliation"
+  },
+  {
+   "id": "reconcile_net_cash",
+   "group": "inputs",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "no cash tag together with a debt tag in the facts",
+   "lessons": [
+    "P02"
+   ],
+   "function": "check_reconciliation"
+  },
+  {
+   "id": "guidance",
+   "group": "path",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "2026 revenue 8,532 against the guide 8530-8534",
+   "lessons": [
+    "L14"
+   ],
+   "function": "check_guidance"
+  },
+  {
+   "id": "digestion_year",
+   "group": "path",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "not tagged as a capex-cycle supplier or cyclical",
+   "lessons": [
+    "L21"
+   ],
+   "function": "check_digestion_year"
+  },
+  {
+   "id": "price",
+   "group": "price",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "the price is of 2026-12-01, 0 trading day(s) before as_of; as_of is 0 trading day(s) before 2026-12-01; the quote 180.29 is +0.0% from the params price 180.29",
+   "lessons": [
+    "L22"
+   ],
+   "move_pct": 0.0,
+   "function": "check_price"
+  },
+  {
+   "id": "judgement",
+   "group": "rules",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "the judgement block follows the locked rules or states why",
+   "lessons": [
+    "L17"
+   ],
+   "rule": {
+    "beta": 1.8948,
+    "exit_pe": 96.1,
+    "hist_multiple": {
+     "value": 188.4,
+     "low": 143.32,
+     "high": 273.99
+    },
+    "rf": 0.0494,
+    "erp": 0.042
+   },
+   "function": "check_judgement"
+  },
+  {
+   "id": "market_rates",
+   "group": "rules",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "rf 0.0494 and ERP 0.042 are the entry in force on 2026-12-01",
+   "lessons": [
+    "P04"
+   ],
+   "function": "check_market_rates"
+  },
+  {
+   "id": "prev_inputs",
+   "group": "previous",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "14 changed input(s); base value 149.21 -> 149.75 (+0.54), weighted -7.28; largest alone: roic_terminal +4.12, scenarios.base.g -2.79, beta -0.98, as_of +0.39; the odds alone move the weighted value -11.07: state each in the answer",
+   "lessons": [
+    "L26"
+   ],
+   "diff": {
+    "base_value_before": 149.21,
+    "base_value_after": 149.75,
+    "base_value_change": 0.54,
+    "weighted_value_before": 148.04,
+    "weighted_value_after": 140.76,
+    "weighted_value_change": -7.28,
+    "sum_of_single_effects": 0.63,
+    "changes": [
+     {
+      "input": "as_of",
+      "before": "2026-11-23",
+      "after": "2026-12-01",
+      "base_value_effect": 0.39,
+      "weighted_value_effect": 0.39
+     },
+     {
+      "input": "beta",
+      "before": 1.85,
+      "after": 1.89,
+      "base_value_effect": -0.98,
+      "weighted_value_effect": -0.97
+     },
+     {
+      "input": "calibrated.why",
+      "before": "today's forward P/E on FY2027 after-SBC operating EPS is 81.6x (price 160 / 1.96): 2.04x the base exit and the model flags it as not credible for a business growing ~18% in 2032. Held-premium lens instead: 50x (the bull exit, about 42x adjusted EPS at the horizon), the multiple a high-margin 20%-grower could keep. The default lens (81.6x held) gave 413.50 at end-2031, 20.5% a year: shown in notes only, not used.",
+      "after": "Today's forward P/E on the model's FY2027 after-SBC operating EPS (~1.90) is ~95x at 180.29: not credible as a held multiple for a business growing ~18% in 2032. Held-premium lens instead: 50x (the bull exit). It is a bull-leaning lens, not an independent second opinion.",
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.0
+     },
+     {
+      "input": "days_to_base_year_end",
+      "before": 38,
+      "after": 30,
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.0
+     },
+     {
+      "input": "price",
+      "before": 160.0,
+      "after": 180.29,
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.0
+     },
+     {
+      "input": "probabilities.bear",
+      "before": 0.25,
+      "after": 0.3,
+      "base_value_effect": null,
+      "weighted_value_effect": null,
+      "note": "not runnable alone: invalid lean_model params (1 problem(s)): the probabilities of bear, base, bu..."
+     },
+     {
+      "input": "probabilities.bull",
+      "before": 0.25,
+      "after": 0.2,
+      "base_value_effect": null,
+      "weighted_value_effect": null,
+      "note": "not runnable alone: invalid lean_model params (1 problem(s)): the probabilities of bear, base, bu..."
+     },
+     {
+      "input": "roic_terminal",
+      "before": 0.5,
+      "after": 1.0,
+      "base_value_effect": 4.12,
+      "weighted_value_effect": 4.1
+     },
+     {
+      "input": "scenarios.base.g",
+      "before": [
+       0.55,
+       0.38,
+       0.3,
+       0.25,
+       0.21,
+       0.18
+      ],
+      "after": [
+       0.52,
+       0.38,
+       0.3,
+       0.25,
+       0.21,
+       0.18
+      ],
+      "base_value_effect": -2.79,
+      "weighted_value_effect": -1.39
+     },
+     {
+      "input": "scenarios.bear.g",
+      "before": [
+       0.3,
+       0.15,
+       0.1,
+       0.08,
+       0.07,
+       0.06
+      ],
+      "after": [
+       0.3,
+       0.17,
+       0.13,
+       0.11,
+       0.09,
+       0.08
+      ],
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.99
+     },
+     {
+      "input": "scenarios.bear.m",
+      "before": [
+       0.45,
+       0.42,
+       0.4,
+       0.4,
+       0.4,
+       0.4
+      ],
+      "after": [
+       0.45,
+       0.43,
+       0.42,
+       0.42,
+       0.42,
+       0.42
+      ],
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.37
+     },
+     {
+      "input": "scenarios.bear.pe",
+      "before": 22,
+      "after": 24,
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.29
+     },
+     {
+      "input": "shares_m",
+      "before": 2595.0,
+      "after": 2597.0,
+      "base_value_effect": -0.11,
+      "weighted_value_effect": -0.1
+     },
+     {
+      "input": "years_to_horizon",
+      "before": 5.1,
+      "after": 5.08,
+      "base_value_effect": 0.0,
+      "weighted_value_effect": 0.0
+     },
+     {
+      "input": "probabilities (all)",
+      "before": null,
+      "after": null,
+      "group_of": [
+       "probabilities.bear",
+       "probabilities.bull"
+      ],
+      "base_value_effect": 0.0,
+      "weighted_value_effect": -11.07
+     },
+     {
+      "input": "dates (as_of, days_to_base_year_end, years_to_horizon, base_year_end)",
+      "before": null,
+      "after": null,
+      "group_of": [
+       "as_of",
+       "days_to_base_year_end",
+       "years_to_horizon"
+      ],
+      "base_value_effect": 0.39,
+      "weighted_value_effect": 0.39
+     }
+    ]
+   },
+   "function": "check_prev_inputs"
+  },
+  {
+   "id": "prev_levels",
+   "group": "previous",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "revenue and operating profit within 3% of the previous path in every year",
+   "lessons": [
+    "L23"
+   ],
+   "levels": {
+    "rebased": false,
+    "base_year_before": 2026,
+    "base_year_after": 2026,
+    "years": [
+     {
+      "year": 2026,
+      "revenue_before_m": 8532,
+      "revenue_after_m": 8532,
+      "revenue_change_pct": 0.0,
+      "operating_profit_before_m": null,
+      "operating_profit_after_m": null,
+      "operating_profit_change_pct": null,
+      "growth_before": null,
+      "growth_after": null,
+      "growth_unchanged": false
+     },
+     {
+      "year": 2027,
+      "revenue_before_m": 13225,
+      "revenue_after_m": 12969,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 6414,
+      "operating_profit_after_m": 6290,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.55,
+      "growth_after": 0.52,
+      "growth_unchanged": false
+     },
+     {
+      "year": 2028,
+      "revenue_before_m": 18250,
+      "revenue_after_m": 17897,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 9125,
+      "operating_profit_after_m": 8948,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.38,
+      "growth_after": 0.38,
+      "growth_unchanged": true
+     },
+     {
+      "year": 2029,
+      "revenue_before_m": 23725,
+      "revenue_after_m": 23266,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 12100,
+      "operating_profit_after_m": 11866,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.3,
+      "growth_after": 0.3,
+      "growth_unchanged": true
+     },
+     {
+      "year": 2030,
+      "revenue_before_m": 29656,
+      "revenue_after_m": 29082,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 15421,
+      "operating_profit_after_m": 15123,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.25,
+      "growth_after": 0.25,
+      "growth_unchanged": true
+     },
+     {
+      "year": 2031,
+      "revenue_before_m": 35884,
+      "revenue_after_m": 35189,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 18839,
+      "operating_profit_after_m": 18474,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.21,
+      "growth_after": 0.21,
+      "growth_unchanged": true
+     },
+     {
+      "year": 2032,
+      "revenue_before_m": 42343,
+      "revenue_after_m": 41524,
+      "revenue_change_pct": -1.9,
+      "operating_profit_before_m": 22442,
+      "operating_profit_after_m": 22008,
+      "operating_profit_change_pct": -1.9,
+      "growth_before": 0.18,
+      "growth_after": 0.18,
+      "growth_unchanged": true
+     }
+    ],
+    "hidden_level_change_years": [],
+    "largest_revenue_change_pct": 1.9,
+    "largest_operating_profit_change_pct": 1.9
+   },
+   "function": "check_prev_levels"
+  },
+  {
+   "id": "ask.L11",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "confirmed: No one-off revenue: revenue from strategic commercial contracts was about $0.4M in Q3, guided below $0.5M for Q4 and zero after (Q3 call); rev0 = the FY2026 guide midpoint 8,532 with nothing taken out. Receivables read against deferred revenue: AR 1,042.1 -> 1,883.5 (+81% in 9M) against contract liabilities 0.81B -> 1.21B (+0.40B); DSO 68 -> 74 days, so receivables are running ahead of billing: a cash-conversion watch item, already inside the reported net cash. (evidence: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm; https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)",
+   "lessons": [
+    "L11"
+   ],
+   "question": "Is one-off revenue taken out of the base year, and are receivables read against deferred revenue? Name the amount or say there is none.",
+   "category": "inputs"
+  },
+  {
+   "id": "ask.L12",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "confirmed: No converts, puts, warrants or debt (the $500M revolver is undrawn, matures 31.3.2027). Options 146.8M (strike $10.16) are in the 2,597M share count with their $1,492M strike proceeds in net cash; RSUs 35.5M and the SARs' capped dilutive fraction (~4.7M at 180) are in the shares; operating leases (~$230-280M) sit in operating costs; the $5.6B cloud commitment to 2036 is an operating cost. Legal: the Cupat securities class action was dismissed with prejudice (4.4.2025) and is on appeal; the company expects no material impact; no judgment to charge. (evidence: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)",
+   "lessons": [
+    "L12"
+   ],
+   "question": "Are converts (and their caps), puts, warrants, leases and legal judgments from the notes in net cash, shares or a charge? Name each or say there is none.",
+   "category": "capital structure"
+  },
+  {
+   "id": "ask.L13",
+   "group": "manual",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "not tagged asset_heavy",
+   "lessons": [
+    "L13"
+   ],
+   "question": "For an asset-heavy business: is the margin after depreciation consistent with D&A as a share of revenue, the useful life and assets not yet in use?"
+  },
+  {
+   "id": "ask.L15",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "answered: Yes: the bull (+68% in 2027, then 48/38/30/25/22, margin to 58%, 50x) carries the record: revenue beat the guide midpoint in 8 of 8 quarters (Q4-24..Q3-26: +7.6/+2.8/+7.2/+8.9/+5.9/+6.4/+7.6/+7.0%, average +6.7%) and the initial annual guide was beaten by 7.7% (FY2024), 19.4% (FY2025) and ~19-21% (FY2026).",
+   "lessons": [
+    "L15"
+   ],
+   "question": "Does the bull reflect the guidance-beat record? State the record (beats of the last quarters) in one line.",
+   "category": "growth path"
+  },
+  {
+   "id": "ask.L16",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "confirmed: Yes: the bear is the company-specific stall: bookings already cooled (TCV +6% y/y, RPO flat at 4.9B for three quarters, US commercial RDV +4% q/q) and most contracts are cancelable for convenience, so 2027 grows only +30% (about flat quarters from the Q4 run rate), then 17/13/11/9/8%; the cost base built for 90% growth plus rising cloud minimums ($268-979M a year) take the GAAP margin from 45% to 42%; exit 24x (the decelerated-analog median). Dilution is inside the expensed SBC. Bear: -16.2% a year. (evidence: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm; https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm; research/companies/PLTR/2026-12-01/review_findings.json)",
+   "lessons": [
+    "L16"
+   ],
+   "question": "Does the bear carry the company-specific hit (inventory and commitments, puts, patent cliff, dilution, customer loss, credit cycle)? Name it.",
+   "category": "growth path"
+  },
+  {
+   "id": "ask.L18",
+   "group": "manual",
+   "status": "not_applicable",
+   "blocks_buy": true,
+   "detail": "the buy test does not pass",
+   "lessons": [
+    "L18"
+   ],
+   "question": "For a buy: is every number and event in the answer checked against a primary source, with nothing \"from memory\"? Name the verification files."
+  },
+  {
+   "id": "ask.L19",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "answered: No: the own 5-year forward P/E median 74.2x (p25 56.5, p75 107.9; 12.2021-11.2026) was formed while growth accelerated from 17% to 96%; the base grows 18% in 2032. Direct peers at lower growth sit far lower (NOW ~21x, MSFT ~20x, NET ~55x with thin margins), and decelerated analogs ended at a median ~24x GAAP P/E. Base exit 40x (1.23x the DCF-implied 32.6x); historical-multiple report: FY2027 consensus adjusted EPS 2.54 x 74.2 = ~188 (143-274), labelled as belonging to a different growth rate.",
+   "lessons": [
+    "L19"
+   ],
+   "question": "Does the own-history multiple belong to today's growth rate? If growth changed, say so and show direct peers at today's growth.",
+   "category": "multiple"
+  },
+  {
+   "id": "ask.L24",
+   "group": "manual",
+   "status": "not_applicable",
+   "blocks_buy": false,
+   "detail": "not tagged asset_heavy",
+   "lessons": [
+    "L24"
+   ],
+   "question": "For an asset-heavy or fast-growing business: does stock-based pay scale with revenue, and does capex after the surge follow commitments and the pre-surge share?"
+  },
+  {
+   "id": "ask.L25",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "answered: Falsifiers, measurable and dated: (1) Q4-26 report (about early February 2027): an initial FY2027 revenue guide below $11.1B (+30%) or a US commercial guide below +40%; (2) a GAAP operating margin below 45% in Q4-26 or Q1-27 (Q3 46.9%); (3) gross margin below 82% (Q3 83.4%); (4) total RDV under +5% q/q and TCV down y/y again in Q4-26. Sell line (3% a year) 225.43 ours / 253.51 calibrated; hold floor (6%) 194.83 / 219.10, as of 1.12.2026 at 180.29.",
+   "lessons": [
+    "L25"
+   ],
+   "question": "Is every falsifier measurable and dated, and is the sell line quoted with its date?",
+   "category": "dates and hurdles"
+  },
+  {
+   "id": "ask.L27",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "confirmed: Yes: IBKR search_contracts 'PLTR' -> contract 444857009, symbol PLTR, NASDAQ, 'PALANTIR TECHNOLOGIES INC-A' (the Class A shares the params value), US; get_price_snapshot on 1.12.2026, REALTIME, last 180.29, bid/ask 180.26/180.32, +7.07% on the day; 52-week 106.37-212.94. (evidence: runs/tickers/PLTR_2026-12-01/prefetch.json)",
+   "lessons": [
+    "L27"
+   ],
+   "question": "Does the contract of the price snapshot belong to the params ticker and exchange (state the symbol and exchange the quote came from)?",
+   "category": "data source"
+  },
+  {
+   "id": "ask.S04",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": true,
+   "detail": "confirmed: No capex plan to add: capex was $30M in 9M-2026 (8-K 2.11.2026) inside conversion; the cloud commitment ($5.6B to 2036, minimums $268-979M a year) is an operating cost already in margins; no acquisition or capacity programme announced; funding is internal (9M CFO $3.32B, net cash ~$10.6B at 30.9). (evidence: https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm; https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm)",
+   "lessons": [
+    "S04"
+   ],
+   "question": "Is every announced capex plan in the model (conversion, charges), and is its funding in shares or net debt? Name the plan or say there is none.",
+   "category": "funding"
+  },
+  {
+   "id": "ask.P06",
+   "group": "manual",
+   "status": "pass",
+   "blocks_buy": false,
+   "detail": "answered: No pre-set condition existed: the 23.11.2026 check was a rejection without typed conditions (research/rejected.jsonl). Nothing fired; no threshold changed.",
+   "lessons": [
+    "P06"
+   ],
+   "question": "Did a pre-set condition fire in this report? If yes, is the hit recorded before any threshold is changed?",
+   "category": "process"
+  }
+ ],
+ "files": {
+  "params": "research/companies/PLTR/2026-12-01/lean_params.json",
+  "previous": "runs/tickers/PLTR_2026-11-23/lean_params_redteam.json",
+  "facts": "sec__companyfacts.json",
+  "answers": "/home/user/fundamental-engine/research/companies/PLTR/2026-12-01/lean_check_answers.json"
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "ticker": "PLTR",
+ "as_of": "2026-12-01",
+ "price": 180.29,
+ "price_time_utc": "2026-12-01 ~17:56 UTC, intraday",
+ "verdict_he": "לא לקנות במחיר הזה: עסק מצוין, אבל המחיר כבר מגלם את התרחיש הבסיסי (כ-7.6% בשנה). מבחן הקנייה עובר רק מתחת לכ-125$, והתרחיש הבסיסי לבדו נותן 12% בשנה בכ-147$",
+ "buy_test_price": 125.12,
+ "margin_of_safety_price": 125.12,
+ "values": {
+  "today": {
+   "bear": 43.79,
+   "base": 149.75,
+   "bull": 263.76
+  },
+  "end_2027": {
+   "bear": 49.39,
+   "base": 170.19,
+   "bull": 300.17
+  },
+  "end_2028": {
+   "bear": 54.88,
+   "base": 190.75,
+   "bull": 336.96
+  },
+  "end_2029": {
+   "bear": 60.69,
+   "base": 212.92,
+   "bull": 376.78
+  },
+  "end_2030": {
+   "bear": 66.82,
+   "base": 236.67,
+   "bull": 419.59
+  },
+  "end_2031": {
+   "bear": 73.26,
+   "base": 261.95,
+   "bull": 465.34
+  },
+  "weighted_today_30_50_20": 140.76,
+  "calibrated_today": 167.97
+ },
+ "scenarios": {
+  "bear": {
+   "prob": 0.3,
+   "he": "עצירה כמו ב-2022: צמיחה של 30% ב-2027 ואחר כך 17% עד 8%, הרווח אחרי תגמול במניות יורד ל-42%, מכפיל 24"
+  },
+  "base": {
+   "prob": 0.5,
+   "he": "‎+52%‎ ב-2027 ואחר כך האטה הדרגתית ל-18% ב-2032 (הכנסות של כ-35 מיליארד $ ב-2031), רווח אחרי תגמול במניות עולה מ-48.5% ל-53%, מכפיל 40"
+  },
+  "bull": {
+   "prob": 0.2,
+   "he": "ממשיכה לעקוף את התחזיות: ‎+68%‎ ב-2027 ואחר כך 48% עד 22% (כ-47.6 מיליארד $ ב-2031), רווח 58%, מכפיל 50"
+  },
+  "label": "subjective"
+ },
+ "annual_return_pct": {
+  "bear": -16.2,
+  "base": 7.6,
+  "bull": 20.5,
+  "calibrated": 10.1,
+  "weighted": 6.3,
+  "index": 9.1
+ },
+ "conditions": {
+  "add": [
+   "המחיר מתחת לכ-125$ (מבחן הקנייה עובר)",
+   "תחזית ראשונה ל-2027 של 12.4 מיליארד $ ומעלה (‎+45%‎), עם US commercial של ‎+50%‎ ומעלה: מאשרת את התרחיש הבסיסי"
+  ],
+  "proposed_trim": [],
+  "proposed_exit": [
+   "תחזית ראשונה ל-2027 מתחת ל-11.1 מיליארד $ (‎+30%‎), או US commercial מתחת ל-‎+40%‎: מעבר לתרחיש הדובי",
+   "רווח תפעולי חשבונאי (אחרי תגמול במניות) מתחת ל-45% ברבעון 4 2026 או ברבעון 1 2027 (ברבעון 3: ‏46.9%)",
+   "שיעור הרווח הגולמי מתחת ל-82% (ברבעון 3: ‏83.4%, ירידה מ-86.8%): עלויות הענן של AI אוכלות את הרווח",
+   "ברבעון 4 2026 שוב: שווי החוזים שנחתמו (TCV) יורד לעומת שנה קודמת, והיתרה שנותרה בחוזים (RDV) גדלה בפחות מ-5% ברבעון"
+  ]
+ },
+ "next_report": {
+  "date": "~early February 2027 (Q4 2026 with the first FY2027 guide; last year 2.2.2026; not announced)",
+  "confirmed": false,
+  "check": "התחזית הראשונה ל-2027, US commercial, חוזים חדשים (TCV, RDV, RPO), שיעור רווח גולמי ותפעולי, תגמול במניות"
+ },
+ "thesis_link": "research/companies/PLTR/thesis_he.md",
+ "notes_he": [
+  "רבעון 3 2026 (דווח 2.11.2026): הכנסות 2.31 מיליארד $ (‎+96%‎), US commercial ‏984 מיליון $ (‎+148%‎), רווח תפעולי חשבונאי 46.9%, מתואם 61.7%, ומזומן נטו של כ-10.6 מיליארד $ בלי חוב",
+  "סימנים מוקדמים מתקררים: שווי החוזים שנחתמו ברבעון (TCV) עלה רק 6%, ההתחייבויות המחייבות (RPO) עומדות על 4.9 מיליארד $ שלושה רבעונים, ומספר הלקוחות צומח לאט יותר (‎+20%‎). שימור ההכנסות מלקוחות קיימים בשיא, 165%",
+  "המניה עלתה 7% ב-1.12 כששני בתי השקעות התחילו לסקר אותה בהמלצת קנייה (Bernstein ‏274$, Stifel ‏205$; מקור משני). אין עובדה חדשה מהחברה מאז 2.11",
+  "הסתברויות (שיקול דעת, 1.12.2026): דובי 30% / בסיסי 50% / שורי 20%, אחרי בדיקת כיול: תקדימים היסטוריים, שוק האופציות, תחזיות התעשייה והטעויות הקבועות של המודל",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-170$, טווח של חצי מהמקרים 125-230$, טווח של 80% מהמקרים 90-300$; בעוד שנתיים חציון כ-175$, 115-255$, 75-360$; בעוד 5 שנים חציון כ-200$, 115-320$, 60-480$",
+  "סיכון בדרך: כ-55% סיכוי שהמניה תיגע בכ-106$ (השפל של השנה) בתוך שנתיים, וכ-35%-40% שתרד לחצי (כ-90$), גם אם העסק יתפתח לפי הבסיס",
+  "הימורים נפרדים, לא בבסיס: Golden Dome, ShipOS ו-AI ריבוני מחוץ לארה\"ב שווים יחד כ-2-5$ למניה לפי ההסתברויות. תרחיש 'מערכת ההפעלה של ה-AI' (צמיחה 72% ואז 24%, רווח 60%, מכפיל 55) שווה כ-335$ היום, בסיכוי של כ-5%",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ],
+ "schema_version": 2,
+ "v2": {
+  "currency": "USD",
+  "share_basis": null,
+  "known_split": null,
+  "model_kind": "lean",
+  "record": {
+   "path": "research/companies/PLTR/2026-12-01/valuation.json"
+  },
+  "buy_test": {
+   "price_all_legs": 125.12,
+   "stated_price": 125.12,
+   "rerun_price": null,
+   "base_12_price": 147.3,
+   "binding_leg": "bear",
+   "pass_at_price": false,
+   "rerun_used": false,
+   "legs": {
+    "base_ours": {
+     "return_pct": 7.6,
+     "threshold_pct": 12.0,
+     "pass": false,
+     "max_price": 147.3
+    },
+    "base_calibrated": {
+     "return_pct": 10.1,
+     "threshold_pct": 12.0,
+     "pass": false,
+     "max_price": 165.64
+    },
+    "bull": {
+     "return_pct": 20.5,
+     "threshold_pct": 17.0,
+     "pass": true,
+     "max_price": 209.6
+    },
+    "bear": {
+     "return_pct": -16.2,
+     "threshold_pct": -10.0,
+     "pass": false,
+     "max_price": 125.12
+    }
+   },
+   "note": null,
+   "margin_of_safety": {
+    "price_all_legs": 125.12,
+    "stated_price": 125.12,
+    "rerun_price": null,
+    "rerun_used": false,
+    "binding_leg": "bear",
+    "base_13_price": 140.79,
+    "rule": "the buy test with the base at 13% a year in both lenses (bull >= 17%, bear >= -10%): the highest price at which all four legs pass; the rerun price when a rerun at that price holds a lower multiple"
+   }
+  },
+  "price_ladder": {
+   "horizon_date": "2031-12-31",
+   "years_to_horizon": 5.08,
+   "rungs": [
+    {
+     "id": "margin_of_safety_13",
+     "return_pct": 13.0,
+     "price": 140.79,
+     "price_second_lens": 158.33
+    },
+    {
+     "id": "buy_test",
+     "return_pct": 12.0,
+     "price": 147.3,
+     "price_second_lens": 165.64
+    },
+    {
+     "id": "company_hurdle",
+     "return_pct": 12.0,
+     "price": 147.3,
+     "price_second_lens": 165.64
+    },
+    {
+     "id": "index",
+     "return_pct": 9.14,
+     "price": 167.98,
+     "price_second_lens": 188.91
+    },
+    {
+     "id": "hold_floor",
+     "return_pct": 6.0,
+     "price": 194.83,
+     "price_second_lens": 219.1
+    },
+    {
+     "id": "sell_line",
+     "return_pct": 3.0,
+     "price": 225.43,
+     "price_second_lens": 253.51
+    }
+   ]
+  },
+  "entry_price": {
+   "value": 125.12,
+   "rung": "buy_test.margin_of_safety_price",
+   "note": null
+  },
+  "index_parity_price": 167.98,
+  "hold_floor_price": 194.83,
+  "sell_line_price": 225.43,
+  "values_dated": {
+   "today": {
+    "bear": 43.79,
+    "base": 149.75,
+    "bull": 263.76,
+    "date": "2026-12-01",
+    "base_calibrated": 167.97
+   },
+   "year_ends": [
+    {
+     "bear": 49.39,
+     "base": 170.19,
+     "bull": 300.17,
+     "fiscal_year": 2027,
+     "date": "2027-12-31",
+     "base_calibrated": 190.97
+    },
+    {
+     "bear": 54.88,
+     "base": 190.75,
+     "bull": 336.96,
+     "fiscal_year": 2028,
+     "date": "2028-12-31",
+     "base_calibrated": 214.13
+    },
+    {
+     "bear": 60.69,
+     "base": 212.92,
+     "bull": 376.78,
+     "fiscal_year": 2029,
+     "date": "2029-12-31",
+     "base_calibrated": 239.13
+    },
+    {
+     "bear": 66.82,
+     "base": 236.67,
+     "bull": 419.59,
+     "fiscal_year": 2030,
+     "date": "2030-12-31",
+     "base_calibrated": 265.96
+    },
+    {
+     "bear": 73.26,
+     "base": 261.95,
+     "bull": 465.34,
+     "fiscal_year": 2031,
+     "date": "2031-12-31",
+     "base_calibrated": 294.58
+    }
+   ],
+   "at": {
+    "one_year": {
+     "bear": 48.94,
+     "base": 168.55,
+     "bull": 297.24,
+     "date": "2027-12-01",
+     "base_calibrated": 189.12
+    },
+    "two_year": {
+     "bear": 54.41,
+     "base": 188.98,
+     "bull": 333.78,
+     "date": "2028-12-01",
+     "base_calibrated": 212.13
+    },
+    "five_year": {
+     "bear": 72.71,
+     "base": 259.77,
+     "bull": 461.4,
+     "date": "2031-12-01",
+     "base_calibrated": 292.12
+    }
+   },
+   "published": {
+    "one_year": {
+     "date": "2027-12-31",
+     "source": "fiscal_year_end",
+     "bear": 49.39,
+     "base": 170.19,
+     "bull": 300.17,
+     "second_lens": 190.97
+    },
+    "five_year": {
+     "date": "2031-12-31",
+     "source": "horizon_year_end",
+     "bear": 73.26,
+     "base": 261.95,
+     "bull": 465.34,
+     "second_lens": 294.58
+    }
+   }
+  },
+  "wiped": {
+   "bear": false,
+   "base": false,
+   "bull": false
+  },
+  "second_lens": {
+   "value_today": 167.97,
+   "annual_return_pct": 10.1,
+   "band": "hold",
+   "band_ours": "hold",
+   "agree": true,
+   "inflated_multiple_warning": false,
+   "note": "the margin floor does not bind: the two lenses differ only by the exit multiple"
+  },
+  "historical_multiple": {
+   "value": 188.4,
+   "low": 143.32,
+   "high": 273.99,
+   "basis": "forward_pe",
+   "company_type": "grower_growth_changed",
+   "note": "the 5-year median was formed while growth accelerated from 17% to 96%; the base grows 18% in 2032; decelerated analogs ended at a median ~24x and the 2021 cohort lost ~4-6x of its sales multiple in 5 years, so this value is an upper reading, not a fair value"
+  },
+  "conditions_typed": [
+   {
+    "id": "c1",
+    "kind": "add",
+    "metric": "price",
+    "op": "<",
+    "threshold": 125.12,
+    "by_date": null,
+    "text_he": "המחיר מתחת לכ-125$ (מבחן הקנייה עובר)",
+    "state": "open",
+    "note": "typed 1.12.2026"
+   },
+   {
+    "id": "c2",
+    "kind": "add",
+    "metric": "fy27_revenue_guide_b",
+    "op": ">=",
+    "threshold": 12.4,
+    "by_date": "2027-02-15",
+    "text_he": "תחזית ראשונה ל-2027 של 12.4 מיליארד $ ומעלה (‎+45%‎), עם US commercial של ‎+50%‎ ומעלה: מאשרת את התרחיש הבסיסי",
+    "state": "open",
+    "note": "typed 1.12.2026"
+   }
+  ],
+  "falsifiers": [
+   {
+    "id": "f1",
+    "kind": "exit",
+    "metric": "fy27_revenue_guide_b",
+    "op": "<",
+    "threshold": 11.1,
+    "by_date": "2027-02-15",
+    "text_he": "תחזית ראשונה ל-2027 מתחת ל-11.1 מיליארד $ (‎+30%‎), או US commercial מתחת ל-‎+40%‎: מעבר לתרחיש הדובי",
+    "state": "open",
+    "note": "typed 1.12.2026"
+   },
+   {
+    "id": "f2",
+    "kind": "exit",
+    "metric": "gaap_operating_margin_pct",
+    "op": "<",
+    "threshold": 45,
+    "by_date": null,
+    "text_he": "רווח תפעולי חשבונאי (אחרי תגמול במניות) מתחת ל-45% ברבעון 4 2026 או ברבעון 1 2027 (ברבעון 3: ‏46.9%)",
+    "state": "open",
+    "note": "typed 1.12.2026"
+   },
+   {
+    "id": "f3",
+    "kind": "exit",
+    "metric": "gross_margin_pct",
+    "op": "<",
+    "threshold": 82,
+    "by_date": null,
+    "text_he": "שיעור הרווח הגולמי מתחת ל-82% (ברבעון 3: ‏83.4%, ירידה מ-86.8%): עלויות הענן של AI אוכלות את הרווח",
+    "state": "open",
+    "note": "typed 1.12.2026"
+   },
+   {
+    "id": "f4",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "ברבעון 4 2026 שוב: שווי החוזים שנחתמו (TCV) יורד לעומת שנה קודמת, והיתרה שנותרה בחוזים (RDV) גדלה בפחות מ-5% ברבעון",
+    "state": "open",
+    "note": "text only"
+   }
+  ],
+  "last_fresh_pull": {
+   "date": "2026-12-01",
+   "note": "8-K exhibit 99.1 of 2.11.2026, 10-Q for 30.9.2026, FY2025 10-K, releases since Q4 2024 (EDGAR); Q3 call through a third-party transcript; IBKR price and options; analyst initiations of 1.12 through a secondary source"
+  },
+  "verdict": {
+   "code": null,
+   "text_he": "לא לקנות במחיר הזה: עסק מצוין, אבל המחיר כבר מגלם את התרחיש הבסיסי (כ-7.6% בשנה). מבחן הקנייה עובר רק מתחת לכ-125$, והתרחיש הבסיסי לבדו נותן 12% בשנה בכ-147$",
+   "draft": false
+  },
+  "next_report": {
+   "date": null,
+   "window": {
+    "from": "2027-02-01",
+    "to": "2027-02-12"
+   },
+   "confirmed": false
+  }
+ }
+}

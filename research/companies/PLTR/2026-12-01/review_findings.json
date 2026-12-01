@@ -1,0 +1,105 @@
+{
+ "ticker": "PLTR",
+ "valuation_date": "2026-12-01",
+ "built_on": "2026-12-01",
+ "note": "Two opposite red-team reviewers ran on the pre-review params (one arguing too generous, one too harsh), each testing its fixes on the model; Claude reconciled them. Titles and effects only; the full reviewer output stays in the private run folder.",
+ "pre_review": {
+  "base_today": 148.51,
+  "price": 180.29,
+  "file": "lean_params_pre_review.json",
+  "note": "the 23.11.2026 red-team params repriced to 1.12.2026, beta 1.85 -> 1.89 (locked rule), shares 2,595 -> 2,597M, odds 25/50/25 -> 30/50/20 after the calibration lanes"
+ },
+ "final": {
+  "base_today": 149.75,
+  "file": "lean_params.json"
+ },
+ "base_changed_by_review": true,
+ "bridge": "base FY2027 +55% -> +52% (-3.7), terminal ROIC 0.5 -> 1.0 (+4.1), net +1.2; the bear moved from 36.03 to 43.79 (path, margin and exit corrected)",
+ "critical_findings": 0,
+ "reviews": [
+  {
+   "lane": "red team: too generous",
+   "verdict": "too generous, moderately; 'not a buy' holds",
+   "findings": [
+    {
+     "n": 1,
+     "severity": "medium",
+     "title": "Base FY2027 +55% sits above the notes' own segment build (+51.4%).",
+     "outcome": "applied: +52%"
+    },
+    {
+     "n": 2,
+     "severity": "medium",
+     "title": "Base exit 40x is 1.32x the DCF-implied 30.4x, outside the model band; asked 35x.",
+     "outcome": "not applied: with terminal ROIC 1.0 the DCF implies 32.6x and 40x sits inside the band (1.23x)"
+    },
+    {
+     "n": 3,
+     "severity": "medium",
+     "title": "The calibrated lens at 50x is the bull exit, not an independent second opinion.",
+     "outcome": "kept, labelled bull-leaning; decisions rest on our lens"
+    },
+    {
+     "n": 4,
+     "severity": "small",
+     "title": "Base margin path to 53% against flat 2026 margins, falling gross margin and rising SBC (asked 48 -> 52%).",
+     "outcome": "not applied: kept between the lanes (48 -> 52% and 49 -> 56%); sensitivity -0.3 points a year"
+    },
+    {
+     "n": 5,
+     "severity": "small",
+     "title": "Odds 30/50/20 -> 30/55/15.",
+     "outcome": "not applied: odds kept at 30/50/20"
+    },
+    {
+     "n": 6,
+     "severity": "small",
+     "title": "Stale labels in the notes (calibrated why, bull 2031 revenue).",
+     "outcome": "applied (text)"
+    }
+   ]
+  },
+  {
+   "lane": "red team: too harsh",
+   "verdict": "too harsh on the bear and the DCF fade; base about right; 'not a buy' holds",
+   "findings": [
+    {
+     "n": 1,
+     "severity": "medium",
+     "title": "Bear path 30/15/10/8/7/6 compounds below every analog that entered at 40%+ growth and below PLTR's own 2022 stall.",
+     "outcome": "applied: 30/17/13/11/9/8"
+    },
+    {
+     "n": 2,
+     "severity": "small",
+     "title": "Bear margin cut of 7 points is harsher than PLTR's 2022 stall (ex-SBC margin -2.6 points).",
+     "outcome": "applied: 45 -> 42%"
+    },
+    {
+     "n": 3,
+     "severity": "small",
+     "title": "Bear exit 22x fits a 6% grower; decelerated analogs ended at a median ~24x.",
+     "outcome": "applied: 24x"
+    },
+    {
+     "n": 4,
+     "severity": "medium",
+     "title": "Terminal ROIC 0.5 makes the first fade year cut FCF to 0.67x NOPAT; actual ROIC ex-cash is above 300%.",
+     "outcome": "applied: 1.0"
+    },
+    {
+     "n": 5,
+     "severity": "small",
+     "title": "Odds 30/50/20 -> 25/50/20 plus a 5% bull-plus.",
+     "outcome": "not applied to the model (the bull-plus is shown as a separate bet)"
+    },
+    {
+     "n": 6,
+     "severity": "small",
+     "title": "Base margin to 56%, 2028 at +45%, exit 45x.",
+     "outcome": "not applied (judgement only; waits for the February 2027 guide)"
+    }
+   ]
+  }
+ ]
+}

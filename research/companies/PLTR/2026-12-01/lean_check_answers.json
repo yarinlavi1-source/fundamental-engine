@@ -1,0 +1,45 @@
+{
+ "L11": {
+  "answer": "No one-off revenue: revenue from strategic commercial contracts was about $0.4M in Q3, guided below $0.5M for Q4 and zero after (Q3 call); rev0 = the FY2026 guide midpoint 8,532 with nothing taken out. Receivables read against deferred revenue: AR 1,042.1 -> 1,883.5 (+81% in 9M) against contract liabilities 0.81B -> 1.21B (+0.40B); DSO 68 -> 74 days, so receivables are running ahead of billing: a cash-conversion watch item, already inside the reported net cash.",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+  ]
+ },
+ "L12": {
+  "answer": "No converts, puts, warrants or debt (the $500M revolver is undrawn, matures 31.3.2027). Options 146.8M (strike $10.16) are in the 2,597M share count with their $1,492M strike proceeds in net cash; RSUs 35.5M and the SARs' capped dilutive fraction (~4.7M at 180) are in the shares; operating leases (~$230-280M) sit in operating costs; the $5.6B cloud commitment to 2036 is an operating cost. Legal: the Cupat securities class action was dismissed with prejudice (4.4.2025) and is on appeal; the company expects no material impact; no judgment to charge.",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+  ]
+ },
+ "L15": "Yes: the bull (+68% in 2027, then 48/38/30/25/22, margin to 58%, 50x) carries the record: revenue beat the guide midpoint in 8 of 8 quarters (Q4-24..Q3-26: +7.6/+2.8/+7.2/+8.9/+5.9/+6.4/+7.6/+7.0%, average +6.7%) and the initial annual guide was beaten by 7.7% (FY2024), 19.4% (FY2025) and ~19-21% (FY2026).",
+ "L16": {
+  "answer": "Yes: the bear is the company-specific stall: bookings already cooled (TCV +6% y/y, RPO flat at 4.9B for three quarters, US commercial RDV +4% q/q) and most contracts are cancelable for convenience, so 2027 grows only +30% (about flat quarters from the Q4 run rate), then 17/13/11/9/8%; the cost base built for 90% growth plus rising cloud minimums ($268-979M a year) take the GAAP margin from 45% to 42%; exit 24x (the decelerated-analog median). Dilution is inside the expensed SBC. Bear: -16.2% a year.",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm",
+   "research/companies/PLTR/2026-12-01/review_findings.json"
+  ]
+ },
+ "L19": "No: the own 5-year forward P/E median 74.2x (p25 56.5, p75 107.9; 12.2021-11.2026) was formed while growth accelerated from 17% to 96%; the base grows 18% in 2032. Direct peers at lower growth sit far lower (NOW ~21x, MSFT ~20x, NET ~55x with thin margins), and decelerated analogs ended at a median ~24x GAAP P/E. Base exit 40x (1.23x the DCF-implied 32.6x); historical-multiple report: FY2027 consensus adjusted EPS 2.54 x 74.2 = ~188 (143-274), labelled as belonging to a different growth rate.",
+ "L25": "Falsifiers, measurable and dated: (1) Q4-26 report (about early February 2027): an initial FY2027 revenue guide below $11.1B (+30%) or a US commercial guide below +40%; (2) a GAAP operating margin below 45% in Q4-26 or Q1-27 (Q3 46.9%); (3) gross margin below 82% (Q3 83.4%); (4) total RDV under +5% q/q and TCV down y/y again in Q4-26. Sell line (3% a year) 225.43 ours / 253.51 calibrated; hold floor (6%) 194.83 / 219.10, as of 1.12.2026 at 180.29.",
+ "L27": {
+  "answer": "Yes: IBKR search_contracts 'PLTR' -> contract 444857009, symbol PLTR, NASDAQ, 'PALANTIR TECHNOLOGIES INC-A' (the Class A shares the params value), US; get_price_snapshot on 1.12.2026, REALTIME, last 180.29, bid/ask 180.26/180.32, +7.07% on the day; 52-week 106.37-212.94.",
+  "confirmed": true,
+  "evidence": [
+   "runs/tickers/PLTR_2026-12-01/prefetch.json"
+  ]
+ },
+ "S04": {
+  "answer": "No capex plan to add: capex was $30M in 9M-2026 (8-K 2.11.2026) inside conversion; the cloud commitment ($5.6B to 2036, minimums $268-979M a year) is an operating cost already in margins; no acquisition or capacity programme announced; funding is internal (9M CFO $3.32B, net cash ~$10.6B at 30.9).",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000045/a2026q3ex991pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/pltr-20260930.htm"
+  ]
+ },
+ "P06": "No pre-set condition existed: the 23.11.2026 check was a rejection without typed conditions (research/rejected.jsonl). Nothing fired; no threshold changed."
+}

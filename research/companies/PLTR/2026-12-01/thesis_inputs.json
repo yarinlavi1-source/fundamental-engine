@@ -1,0 +1,131 @@
+{
+ "company": "Palantir Technologies",
+ "price_time_utc": "2026-12-01 ~17:56 UTC, intraday",
+ "price_source": "IBKR realtime snapshot (NASDAQ PLTR, Class A, contract 444857009)",
+ "currency": "USD",
+ "share_basis": null,
+ "known_split": null,
+ "scenarios": {
+  "bear": "עצירה כמו ב-2022: צמיחה של 30% ב-2027 ואחר כך 17% עד 8%, הרווח אחרי תגמול במניות יורד ל-42%, מכפיל 24",
+  "base": "‎+52%‎ ב-2027 ואחר כך האטה הדרגתית ל-18% ב-2032 (הכנסות של כ-35 מיליארד $ ב-2031), רווח אחרי תגמול במניות עולה מ-48.5% ל-53%, מכפיל 40",
+  "bull": "ממשיכה לעקוף את התחזיות: ‎+68%‎ ב-2027 ואחר כך 48% עד 22% (כ-47.6 מיליארד $ ב-2031), רווח 58%, מכפיל 50"
+ },
+ "verdict": {
+  "code": null,
+  "draft": false,
+  "text_he": "לא לקנות במחיר הזה: עסק מצוין, אבל המחיר כבר מגלם את התרחיש הבסיסי (כ-7.6% בשנה). מבחן הקנייה עובר רק מתחת לכ-125$, והתרחיש הבסיסי לבדו נותן 12% בשנה בכ-147$"
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "kind": "add",
+   "metric": "price",
+   "op": "<",
+   "threshold": 125.12,
+   "by_date": null,
+   "text_he": "המחיר מתחת לכ-125$ (מבחן הקנייה עובר)",
+   "state": "open",
+   "note": "typed 1.12.2026"
+  },
+  {
+   "id": "c2",
+   "kind": "add",
+   "metric": "fy27_revenue_guide_b",
+   "op": ">=",
+   "threshold": 12.4,
+   "by_date": "2027-02-15",
+   "text_he": "תחזית ראשונה ל-2027 של 12.4 מיליארד $ ומעלה (‎+45%‎), עם US commercial של ‎+50%‎ ומעלה: מאשרת את התרחיש הבסיסי",
+   "state": "open",
+   "note": "typed 1.12.2026"
+  }
+ ],
+ "falsifiers": [
+  {
+   "id": "f1",
+   "kind": "exit",
+   "metric": "fy27_revenue_guide_b",
+   "op": "<",
+   "threshold": 11.1,
+   "by_date": "2027-02-15",
+   "text_he": "תחזית ראשונה ל-2027 מתחת ל-11.1 מיליארד $ (‎+30%‎), או US commercial מתחת ל-‎+40%‎: מעבר לתרחיש הדובי",
+   "state": "open",
+   "note": "typed 1.12.2026"
+  },
+  {
+   "id": "f2",
+   "kind": "exit",
+   "metric": "gaap_operating_margin_pct",
+   "op": "<",
+   "threshold": 45,
+   "by_date": null,
+   "text_he": "רווח תפעולי חשבונאי (אחרי תגמול במניות) מתחת ל-45% ברבעון 4 2026 או ברבעון 1 2027 (ברבעון 3: ‏46.9%)",
+   "state": "open",
+   "note": "typed 1.12.2026"
+  },
+  {
+   "id": "f3",
+   "kind": "exit",
+   "metric": "gross_margin_pct",
+   "op": "<",
+   "threshold": 82,
+   "by_date": null,
+   "text_he": "שיעור הרווח הגולמי מתחת ל-82% (ברבעון 3: ‏83.4%, ירידה מ-86.8%): עלויות הענן של AI אוכלות את הרווח",
+   "state": "open",
+   "note": "typed 1.12.2026"
+  },
+  {
+   "id": "f4",
+   "kind": "exit",
+   "metric": null,
+   "op": null,
+   "threshold": null,
+   "by_date": null,
+   "text_he": "ברבעון 4 2026 שוב: שווי החוזים שנחתמו (TCV) יורד לעומת שנה קודמת, והיתרה שנותרה בחוזים (RDV) גדלה בפחות מ-5% ברבעון",
+   "state": "open",
+   "note": "text only"
+  }
+ ],
+ "next_report": {
+  "date": null,
+  "window": {
+   "from": "2027-02-01",
+   "to": "2027-02-12"
+  },
+  "confirmed": false,
+  "text": "~early February 2027 (Q4 2026 with the first FY2027 guide; last year 2.2.2026; not announced)",
+  "check_he": "התחזית הראשונה ל-2027, US commercial, חוזים חדשים (TCV, RDV, RPO), שיעור רווח גולמי ותפעולי, תגמול במניות"
+ },
+ "last_fresh_pull": {
+  "date": "2026-12-01",
+  "note": "8-K exhibit 99.1 of 2.11.2026, 10-Q for 30.9.2026, FY2025 10-K, releases since Q4 2024 (EDGAR); Q3 call through a third-party transcript; IBKR price and options; analyst initiations of 1.12 through a secondary source"
+ },
+ "notes_he": [
+  "רבעון 3 2026 (דווח 2.11.2026): הכנסות 2.31 מיליארד $ (‎+96%‎), US commercial ‏984 מיליון $ (‎+148%‎), רווח תפעולי חשבונאי 46.9%, מתואם 61.7%, ומזומן נטו של כ-10.6 מיליארד $ בלי חוב",
+  "סימנים מוקדמים מתקררים: שווי החוזים שנחתמו ברבעון (TCV) עלה רק 6%, ההתחייבויות המחייבות (RPO) עומדות על 4.9 מיליארד $ שלושה רבעונים, ומספר הלקוחות צומח לאט יותר (‎+20%‎). שימור ההכנסות מלקוחות קיימים בשיא, 165%",
+  "המניה עלתה 7% ב-1.12 כששני בתי השקעות התחילו לסקר אותה בהמלצת קנייה (Bernstein ‏274$, Stifel ‏205$; מקור משני). אין עובדה חדשה מהחברה מאז 2.11",
+  "הסתברויות (שיקול דעת, 1.12.2026): דובי 30% / בסיסי 50% / שורי 20%, אחרי בדיקת כיול: תקדימים היסטוריים, שוק האופציות, תחזיות התעשייה והטעויות הקבועות של המודל",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-170$, טווח של חצי מהמקרים 125-230$, טווח של 80% מהמקרים 90-300$; בעוד שנתיים חציון כ-175$, 115-255$, 75-360$; בעוד 5 שנים חציון כ-200$, 115-320$, 60-480$",
+  "סיכון בדרך: כ-55% סיכוי שהמניה תיגע בכ-106$ (השפל של השנה) בתוך שנתיים, וכ-35%-40% שתרד לחצי (כ-90$), גם אם העסק יתפתח לפי הבסיס",
+  "הימורים נפרדים, לא בבסיס: Golden Dome, ShipOS ו-AI ריבוני מחוץ לארה\"ב שווים יחד כ-2-5$ למניה לפי ההסתברויות. תרחיש 'מערכת ההפעלה של ה-AI' (צמיחה 72% ואז 24%, רווח 60%, מכפיל 55) שווה כ-335$ היום, בסיכוי של כ-5%",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ],
+ "historical_multiple": {
+  "label_he": "שווי לפי המכפיל ההיסטורי",
+  "company_type": "grower_growth_changed",
+  "basis": "forward P/E on next-year adjusted EPS (FY2027 consensus 2.5388, Alpha Vantage, 31 analysts)",
+  "next_year_figure": 2.5388,
+  "median": 74.21,
+  "p25": 56.45,
+  "p75": 107.92,
+  "months": 60,
+  "value": 188.4,
+  "low": 143.3,
+  "high": 274.0,
+  "source": "research/companies/PLTR/2026-12-01/lean_params.json judgement.hist_multiple (own 5-year history: Yahoo closes / next-4-quarter Alpha Vantage consensus)",
+  "note": "the 5-year median was formed while growth accelerated from 17% to 96%; the base grows 18% in 2032; decelerated analogs ended at a median ~24x and the 2021 cohort lost ~4-6x of its sales multiple in 5 years, so this value is an upper reading, not a fair value"
+ },
+ "entry_price": null,
+ "index": {
+  "next_check_he": "דוח רבעון 4 2026 והתחזית הראשונה ל-2027 (תחילת פברואר 2027, לא אושר)"
+ }
+}

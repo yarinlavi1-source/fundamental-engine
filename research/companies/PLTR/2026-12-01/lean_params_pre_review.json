@@ -1,0 +1,261 @@
+{
+ "ticker": "PLTR",
+ "as_of": "2026-12-01",
+ "price": 180.29,
+ "price_time_utc": "2026-12-01 ~17:56 UTC (IBKR realtime last 180.29, NASDAQ PLTR contract 444857009; bid 180.26 / ask 180.32; +7.1% on the day; 52-week 106.37-212.94)",
+ "base_year_end": "2026-12-31",
+ "rf": 0.0494,
+ "erp": 0.042,
+ "beta": 1.89,
+ "beta_mature": 1.0,
+ "shares_m": 2597.0,
+ "net_cash_m": 13700.0,
+ "rev0_m": 8532.0,
+ "base_year": 2026,
+ "tax": 0.23,
+ "cash_yield": 0.036,
+ "debt_rate": 0.05,
+ "roic_terminal": 0.5,
+ "days_to_base_year_end": 30,
+ "years_to_horizon": 5.08,
+ "buy_return": 0.12,
+ "bands": {
+  "buy": 12.0,
+  "hold": 6.0,
+  "lagging": 3.0
+ },
+ "probabilities": {
+  "bear": 0.3,
+  "base": 0.5,
+  "bull": 0.2,
+  "label": "subjective (Claude judgement)"
+ },
+ "guidance": [
+  {
+   "year": 2026,
+   "revenue_low": 8530,
+   "revenue_high": 8534,
+   "source": "8-K EX-99.1 2.11.2026: FY2026 revenue 8,530-8,534; Q4 2,649-2,653; US commercial >3,559; adjusted operating income 5,245-5,249 (excludes SBC, so no after-SBC margin guide); adjusted FCF 4.8-5.0B"
+  }
+ ],
+ "one_off_revenue_m": 0,
+ "scenarios": {
+  "bear": {
+   "g": [
+    0.3,
+    0.15,
+    0.1,
+    0.08,
+    0.07,
+    0.06
+   ],
+   "m": [
+    0.45,
+    0.42,
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "conv": [
+    1.1,
+    1.08,
+    1.05,
+    1.03,
+    1.01,
+    1.0
+   ],
+   "pe": 22
+  },
+  "base": {
+   "g": [
+    0.55,
+    0.38,
+    0.3,
+    0.25,
+    0.21,
+    0.18
+   ],
+   "m": [
+    0.485,
+    0.5,
+    0.51,
+    0.52,
+    0.525,
+    0.53
+   ],
+   "conv": [
+    1.06,
+    1.05,
+    1.03,
+    1.01,
+    0.99,
+    0.98
+   ],
+   "pe": 40
+  },
+  "bull": {
+   "g": [
+    0.68,
+    0.48,
+    0.38,
+    0.3,
+    0.25,
+    0.22
+   ],
+   "m": [
+    0.505,
+    0.53,
+    0.55,
+    0.565,
+    0.575,
+    0.58
+   ],
+   "conv": [
+    1.04,
+    1.03,
+    1.02,
+    1.0,
+    0.99,
+    0.98
+   ],
+   "pe": 50
+  }
+ },
+ "calibrated": {
+  "pe": 50,
+  "why": "today's forward P/E on FY2027 after-SBC operating EPS is 81.6x (price 160 / 1.96): 2.04x the base exit and the model flags it as not credible for a business growing ~18% in 2032. Held-premium lens instead: 50x (the bull exit, about 42x adjusted EPS at the horizon), the multiple a high-margin 20%-grower could keep. The default lens (81.6x held) gave 413.50 at end-2031, 20.5% a year: shown in notes only, not used."
+ },
+ "judgement": {
+  "beta": {
+   "raw": 2.3355,
+   "adjusted": 1.8948,
+   "weeks": 104,
+   "window": {
+    "from": "2024-11-25",
+    "to": "2026-11-23"
+   },
+   "used": 1.89,
+   "reason_if_different": ""
+  },
+  "exit_pe": {
+   "own_median": 74.21,
+   "p25": 56.45,
+   "p75": 107.92,
+   "months": 60,
+   "basis": "forward_pe",
+   "ratio_to_model_eps": 1.295,
+   "used": 40,
+   "reason_if_different": "Rule = 74.21 x 1.295 = ~96x on after-SBC operating EPS. Stated facts for the departure: (1) the median was formed in 12.2021-11.2026 while revenue growth ran 17% -> 96% and accelerated, and EPS grew 50-100% a year; at the horizon the base grows 18% (FY2032); (2) the model's own DCF implies 30.4x at the horizon; (3) the book's high-quality software at lower growth: NOW 21x (g5 11%), MSFT 20x (7%), NET 55x (17%, thin margins); (4) PLTR's own history bottomed at 29.8x adjusted forward EPS (2022 stall). 40x = 1.3x the DCF, below the rule by more than half."
+  },
+  "hist_multiple": {
+   "company_type": "grower_growth_changed",
+   "basis": "forward_pe",
+   "next_year_figure": 2.5388,
+   "source": "Alpha Vantage FY2027 adjusted EPS consensus, 31 analysts, pulled 23.11.2026 (no company EPS guide for 2027; the usual beat, ~+10% on the last 7 quarters, gives 2.79 -> 207.25)",
+   "median": 74.21,
+   "p25": 56.45,
+   "p75": 107.92,
+   "months": 60,
+   "net_cash_per_share": 0,
+   "value": 188.4,
+   "low": 143.32,
+   "high": 273.99
+  },
+  "beta_mature": {
+   "value": 1.0,
+   "source": "convention"
+  },
+  "roic_terminal": {
+   "value": 0.5,
+   "source": "judgement: invested capital ex-cash is under $1B against NOPAT ~3.1B (FY2026); 50% is a conservative long-run software return for the fade"
+  },
+  "market": {
+   "rf": 0.0494,
+   "erp": 0.042,
+   "source": "research/market.json",
+   "reason_if_different": ""
+  }
+ },
+ "notes": {
+  "price": "IBKR realtime last 180.29 on 1.12.2026 (NASDAQ PLTR, contract 444857009), +7.1% on the day; 52-week 106.37-212.94 (IBKR misc statistics). +12.7% since the 23.11 check at 160 with no company filing in between (no 8-K after the Q3 8-K of 2.11.2026).",
+  "base_year": "FY2026 = calendar 2026. Revenue 8,532 = FY guide midpoint 8,530-8,534 (8-K 2.11.2026), held at the guide; 9M actual 5,881.5 + Q4 guide 2,649-2,653. Consensus 8,551 (Alpha Vantage, 30 analysts). With the usual Q4 beat (+6-7%) FY2026 would land ~8,700: that sits in the bull's first year, not in rev0. No one-off revenue found in the 10-Q (no partnership or license catch-up line); one_off_revenue_m 0.",
+  "segments": "Q3 2026 (release): US commercial 984 (+148% y/y, +29% q/q), US government 953 (+96%, +18% q/q), rest of world ~376 (+26%); 10-Q segments Q3: government 1,145.5 (+81%), commercial 1,167.9 (+113%); contribution margins 70% / 77%. FY2026 split (estimate from guide): US commercial >=3,559 (+143%), US government ~3,520, RoW ~1,470. US = 84% of Q3 revenue.",
+  "growth": "Base FY2027 +55% -> 13,225 (consensus 13,140, range 12,000-14,667, 32 analysts; built from segments: US commercial +75% to ~6.2B = ~10%/quarter sequential after 18-29% in each of the last 7 quarters; US government +40% to ~4.9B; RoW +20%). Then 38/30/25/21/18: a fade from 91% (2026) to 18% (2032); revenue 2031 ~35.9B (4.2x 2026). Bull = the beat record: quarterly revenue beat the guide midpoint 7 of 7 times (Q1-25..Q3-26: +2.8, +7.3, +8.9, +5.9, +6.5, +7.6, +7.0%, avg +6.6%), the initial annual guide was beaten by ~19% in FY2025 (3,749 -> 4,475) and FY2026 (7,190 -> ~8,600), and the Q3-26 consensus by 6.1% (2,313 vs 2,180): 68/48/38/30/25/22 -> 2031 ~59B. Bear = the bookings slowdown becomes a revenue stall like 2022 (growth 41% -> 24% -> 17%): 30/15/10/8/7/6; FY2027 +30% is almost no sequential growth from the Q4-26 run rate (2,651 x 4 = 10.6B = +24%).",
+  "bookings": "Leading indicators cooled: TCV 2,918 in Q3-26, +6% y/y (Q4-25 +138%, Q1-26 +61%, Q2-26 +49%); US commercial TCV 1,463 (+11% y/y); US commercial RDV 6,517 (+79% y/y but +4% q/q, after +12% and +27%); RPO 4.9B flat q/q (4.1 Dec-25, 4.5 Mar-26, 4.9 Jun-26), 44% within 12 months = ~2.2B, i.e. non-cancelable backlog covers only ~17% of FY2027 base revenue: most revenue rests on cancelable (termination-for-convenience) contracts. Management (as reported by TIKR, not read in a transcript): Sovereign AI customers sign shorter deals. 1.12.2026 additions (Q3 call via a secondary transcript): net dollar retention 165% (+800 bp q/q), total RDV 13.4B (+55% y/y, +2% q/q), commercial TCV 1.652B (+17%), 686 US commercial customers (+29% y/y, +5% q/q); TTM book-to-bill 1.78x vs 2.13x a year earlier. Q4-26 TCV faces the 4.262B record comparison.",
+  "margin": "Operating margin after SBC = GAAP operating margin (it carries SBC 13% of revenue and employer payroll taxes on SBC). FY2025 31.6% (838.6 9M + Q4 575), 9M-2026 46.8% (2,750.8 / 5,881.5), Q3-26 46.9%, Q4-26 implied ~48% (adj. OI guide 1,642 - SBC ~340 - payroll tax ~30); FY2026 ~47.2%; adjusted 61.5% (5,247 / 8,532). Incremental GAAP margin 2026 ~64%. Base 50% (FY2027 consensus EPS 2.54 implies adjusted ~61.5% flat, minus SBC ~11-12%) rising to 55% by 2032 as SBC falls toward ~7% of revenue. Bull to 60%. Bear 45% -> 40% (growth stall with a cost base built for 90% growth; cloud minimums 268-979M a year to 2036 become fixed cost).",
+  "conv": "FCF after SBC (ex interest) / NOPAT: 9M-2026 CFO 3,319.9 - capex 30.0 - SBC 785.7 - interest ~232.8 = 2,271 vs NOPAT 2,750.8 x 0.77 = 2,118 -> 1.07. Cash taxes are near zero (provision 41.1 on pre-tax 3,117.9): federal NOLs 9.0B at end-2025 (8.3B indefinite) and ~22B of future deductions in the 146.8M in-the-money options (strike 10.16) plus RSUs vesting at market; working capital drags (receivables +843 in 9M, DSO ~74 days, contract liabilities +397). Base 1.06 fading to 0.98 as the shield is used up; bear higher (slower working-capital build, shield lasts longer).",
+  "net_cash": "30.9.2026 cash 3,619.4 + marketable securities 6,942.1 (US Treasuries 6,756.7 + listed equities 185.4, partly restricted short-term) = 10,561.5; no debt (500M revolver undrawn, matures 3.2027). + Q4-26 FCF ~1,500 (adj. FCF guide 4.8-5.0B - 9M 3,361 = ~1,540, less the payroll-tax add-back) + private stakes 217 at 80% = 174 + option strike proceeds 146.8M x 10.16 = 1,492 (the options are all in the share count) -> ~13,700 at 31.12.2026. Operating leases (~250) not deducted: rent is in operating costs. Cloud commitment 5.6B to 2036 (10-Q note 7) is an operating cost, not debt.",
+  "shares": "Fully diluted 2,597M at 180.29: basic 2,409.5M on 26.10.2026 (Class A 2,306.7 + B 101.8 + F 1.0, 10-Q cover) + options 146.8M + RSUs 35.5M + P-RSUs 0.1M + the SARs' dilutive fraction at 180 ~4.7M (18.5M SARs, avg strike 134.77, capped). Flat in every scenario: SBC is expensed in the margin (the cost of new grants), so a share drift on top would double count. Buybacks: $1.5M in 9M-2026 (10-Q equity statement; the 75M in the 23.11 note was FY2025). Diluted weighted average +0.1% y/y; basic +5.7% a year since the 2020 listing.",
+  "beta": "2-year weekly vs SPY (104 returns, 2024-11-25 to 2026-11-23): raw 2.3355 -> adjusted 1.8948, used 1.89 (scripts/locked_rules.py, runs/tickers/PLTR_2026-12-01/beta.json). Was 1.85 on 23.11.",
+  "rf_erp": "research/market.json entry in force from 4.11.2026: rf 4.94%, ERP 4.20%; index 9.14%.",
+  "pe": "Exit P/E on FY2032 after-SBC operating EPS, cash added at face. Base 40, bull 50, bear 22 (2032 growth 6%, margin 40%: a mature software multiple; below the 2022 trough of 29.8x adjusted forward). Own 5-year forward P/E (60 month-ends 12.2021-11.2026, Yahoo closes / next-4-quarter Alpha Vantage adjusted-EPS consensus, final pre-report averages, look-ahead caveat; pe_history.json): median 74.2x, p25 56.5x, p75 107.9x, last 24 months 101.3x, today 66.8x NTM adjusted. Ratio adjusted EPS / model EPS FY2027 = 2.54 / 1.96 = 1.295 -> rule ~96x; departure reasons in judgement.exit_pe.",
+  "calibrated_default": "Default second lens (today's 81.6x held, margin floor 50%): value today 235.25, end-2031 413.50, 20.5% a year; flagged by the model as inflated. Replaced by calibrated.pe 50.",
+  "probabilities": "subjective (Claude judgement), 1.12.2026 calibration pass: bear 30 / base 50 / bull 20 (was 25/50/25 on 23.11). Reasons: (1) historical analogs at this multiple (21 completed 5-year windows, CSCO/MSFT/ORCL 2000 to SNOW/SHOP/DDOG/NET/CRWD 2021): 19-35% beat the S&P 500, and in ~70% of the cases where revenue still compounded 20%+ a year the stock lagged because the multiple fell ~4-6x; (2) the leading indicators cooled (TCV +6% y/y, RPO flat q/q at 4.9B, US commercial RDV +4% q/q, customers +20% and decelerating) while net dollar retention peaked at 165%; (3) gross margin is falling (86.8 -> 83.4%) with AI hosting costs; (4) options imply ~55% a year volatility and a risk-neutral ~35% chance of ending 2031 below the bear value; (5) for the bull: 8 of 8 quarterly beats (+6.7% on average), initial annual guides beaten by 7.7/19.4/~19%, Gartner AI software +42% in 2027. The odds do not change the buy test.",
+  "not_modelled": "Valuation-allowance release (3.5B, non-cash, book only); Karp control via Class F (governance, no cash); FX (contracts mostly USD). AIP pricing / competition from model labs and hyperscaler agent platforms sits in the bear only.",
+  "separate_bets": "Never in the base (judgement, future lane 1.12.2026): Golden Dome software (~40%, $3-6B if it works), ShipOS / Warp Speed beyond phase 1 (~30%, $6-11B), non-US sovereign AI with Nvidia (~25%, $11-22B): probability-weighted about $2-5 a share in total, 1-3% of the price.",
+  "sensitivity_lanes": "Shown, not used (stability rule: no report since the 23.11 baseline): the forward lane's slower path 52/35/27/22/19/16 (2031 revenue ~32.3B vs 35.9B) and the quality lane's margin path 48 -> 52% (vs 48.5 -> 53%) would each lower the base value by a few percent; the consensus path (FY27 +54%, FY28 +47%) would raise 2028 revenue ~9 points above the base."
+ },
+ "tags": [
+  "software",
+  "not_capex_cycle",
+  "not_asset_heavy"
+ ],
+ "redteam": {
+  "as_of": "2026-11-23",
+  "changed": {
+   "scenarios.base.m": {
+    "from": [
+     0.5,
+     0.515,
+     0.53,
+     0.54,
+     0.545,
+     0.55
+    ],
+    "to": [
+     0.485,
+     0.5,
+     0.51,
+     0.52,
+     0.525,
+     0.53
+    ]
+   },
+   "scenarios.bull.m": {
+    "from": [
+     0.52,
+     0.55,
+     0.57,
+     0.585,
+     0.595,
+     0.6
+    ],
+    "to": [
+     0.505,
+     0.53,
+     0.55,
+     0.565,
+     0.575,
+     0.58
+    ]
+   }
+  },
+  "why_margin": "GAAP (after-SBC) operating margin was flat for three quarters: Q1-26 46.2% (754.0/1,633), Q2-26 47.1% (912.0/1,935), Q3-26 46.9% (1,084.8/2,313); incremental GAAP margin Q1->Q2 52%, Q2->Q3 46% (8-K EX-99.1 2.11.2026 and earlier releases). SBC rose 85% y/y in Q3-26 (318.9 vs 172.3) and unrecognized RSU expense jumped from $0.92B (30.6.2026) to $1.4B (30.9.2026), SARs from $136M to $252M (10-Q notes 9): the Q3 grant wave lifts SBC into 2027. SBC + employer payroll tax was 14.5% of 9M-2026 revenue. FY2027 consensus adjusted EPS 2.54 (Alpha Vantage, 23.11.2026) implies adjusted operating margin ~61% (2.54 x ~2.6B shares / 0.77 less ~0.55B interest), about flat on FY2026's 61.5%; with SBC + payroll tax ~13% of revenue in 2027 (SBC +~40% on revenue +55%), GAAP lands ~48-49%, not 50%. The base's rise to 55% needed SBC at ~7% of revenue by 2032 against a rising grant trend; 53% keeps adjusted ~62% with SBC ~8-9%. Bull trimmed by the same SBC evidence (first year 50.5%, cap 58%).",
+  "kept_but_flagged": [
+   "exit P/E 40 (1.31x the DCF-implied 30.4x, outside the model's 0.8-1.25 band; 35x shown as sensitivity)",
+   "calibrated.pe 50 (the second lens passes only because 50 > ~45; it differs from ours only by the multiple)",
+   "bear 30/15/10/8/7/6, margin 45->40, 22x (harsher than the 2022 analog in 2029-2032; alternative shown)"
+  ]
+ },
+ "repriced": {
+  "price_from": 160.0,
+  "as_of_from": "2026-11-23",
+  "price": 180.29,
+  "as_of_requested": "2026-12-01",
+  "as_of": "2026-12-01",
+  "dates_moved": true,
+  "note": "as_of moved from 2026-11-23 to 2026-12-01; days_to_base_year_end and years_to_horizon recomputed from base_year_end 2026-12-31",
+  "held": "every other input is the file's (net cash, shares, growth, margins, exit multiples); without calibrated.pe the calibrated lens holds the multiple of the new price"
+ }
+}
