@@ -1,0 +1,41 @@
+{
+ "L11": {
+  "answer": "No one-off revenue in the FY2026 base; Q3 early renewals affect cRPO timing, not recognized revenue; on-prem public-sector deals recognized upfront are a small timing item, not removed",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+  ]
+ },
+ "L12": {
+  "answer": "No converts, puts or warrants; senior notes 5.5B + commercial paper 2.1B in net debt; operating leases excluded consistently; no material legal judgment",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+  ]
+ },
+ "L15": "Bull keeps 2027 at 20% growth: NOW beat its subscription guide in each recent quarter by ~0.5-1.5 pts; no change made",
+ "L16": {
+  "answer": "Yes: bear is the seat-compression path seen at Adobe (ending ARR ~3%): growth 14/6/4/3/3/3, margin after SBC 12-14.5%, exit P/E 13",
+  "confirmed": true,
+  "evidence": [
+   "https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone"
+  ]
+ },
+ "L19": "No: the 5-year multiple (~51x) belongs to 25%+ growth; peers at today's growth shown in the historical-multiple note",
+ "L25": "Falsifiers are measurable and dated to the Q4 2026 report (late January 2027)",
+ "L27": {
+  "answer": "IBKR contract 109911821, NOW, NYSE, ServiceNow Inc, realtime last 77.35 on 14.12.2026",
+  "confirmed": true,
+  "evidence": [
+   "IBKR get_price_snapshot 109911821"
+  ]
+ },
+ "S04": {
+  "answer": "No announced capex plan beyond cloud hosting commitments, which are in the margin path; M&A cash $500M/yr charged; Armis paid in cash and in net debt",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+  ]
+ },
+ "P06": "Yes: the 08.12 price condition (weekly close < ~$80) was set for AFTER the January report; the price crossed it before the report without a company fact; recorded here, and the rule is replaced by report-based conditions (see thesis)"
+}

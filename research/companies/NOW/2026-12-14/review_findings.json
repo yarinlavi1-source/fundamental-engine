@@ -1,0 +1,48 @@
+{
+ "ticker": "NOW",
+ "valuation_date": "2026-12-14",
+ "note": "Red team of 14.12.2026 (one reviewer, default model). Pre-review file: lean_params_pre_review.json.",
+ "pre_review": {
+  "weighted_base_today": 88.23,
+  "buy_test_price": 80.63,
+  "price": 77.35
+ },
+ "final": {
+  "base_today": 80.21,
+  "buy_test_price": 73.16
+ },
+ "base_changed_by_review": true,
+ "critical_findings": 0,
+ "findings": [
+  {
+   "severity": "material",
+   "title": "2028 growth 16.5% is an organic re-acceleration while cRPO decelerates",
+   "adopted": "base growth 17/15.5/14/13/12/11"
+  },
+  {
+   "severity": "material",
+   "title": "margin after SBC 13.5%->20.5% assumes SBC falls 15%->11% of revenue",
+   "adopted": "SBC to ~12.5%: margin after SBC 13.5->19%"
+  },
+  {
+   "severity": "material",
+   "title": "bear not harsh enough for an Adobe-style seat world",
+   "adopted": "bear growth 14/6/4/3/3/3, margin 12->14.5%, P/E 13 (bear -7.3%/yr, passes the -10% leg)"
+  },
+  {
+   "severity": "minor",
+   "title": "exit P/E 21 is a swing factor (18x: max price ~76; 24x: ~85)",
+   "adopted": "not changed"
+  },
+  {
+   "severity": "minor",
+   "title": "calibrated lens holds 40x after-SBC EPS: not a second opinion",
+   "adopted": "disclosed; the verdict rests on our lens"
+  },
+  {
+   "severity": "minor",
+   "title": "stale notes text and repriced block",
+   "adopted": "repriced block removed; review_2026-12-14 note states the inputs in force"
+  }
+ ]
+}

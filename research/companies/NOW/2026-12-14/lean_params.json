@@ -1,0 +1,175 @@
+{
+ "ticker": "NOW",
+ "as_of": "2026-12-14",
+ "price": 77.35,
+ "rf": 0.0494,
+ "erp": 0.042,
+ "beta": 1.44,
+ "beta_mature": 1.1,
+ "shares_m": 1050,
+ "net_cash_m": 2561,
+ "rev0_m": 16240,
+ "base_year": 2026,
+ "tax": 0.21,
+ "cash_yield": 0.036,
+ "debt_rate": 0.05,
+ "roic_terminal": 0.3,
+ "days_to_base_year_end": 17,
+ "years_to_horizon": 5.05,
+ "buy_return": 0.1099,
+ "probabilities": {
+  "bear": 0.35,
+  "base": 0.5,
+  "bull": 0.15
+ },
+ "probabilities_note": "SUBJECTIVE (Claude's judgement, 14.12.2026): bear 35% (was 30%): the seat-compression fear is now in peer guidance (Adobe FY27 ending-ARR growth ~3%, Salesforce Q4 growth 8-10%) and NOW's 2027 EPS consensus fell ~4% (5.01->4.79) since late October; base 50% = NOW's own data unchanged (Q3 cRPO +20.5%, Q4 guide 18.5%, AI ACV target raised to $1.7B, 19 deals >$5M ACV +135%); bull 15% (was 20%).",
+ "scenarios": {
+  "bear": {
+   "g": [
+    0.14,
+    0.06,
+    0.04,
+    0.03,
+    0.03,
+    0.03
+   ],
+   "m": [
+    0.12,
+    0.125,
+    0.13,
+    0.135,
+    0.14,
+    0.145
+   ],
+   "conv": [
+    1.8,
+    1.5,
+    1.3,
+    1.2,
+    1.1,
+    1.05
+   ],
+   "pe": 13,
+   "charge": {
+    "0": 500,
+    "1": 400
+   }
+  },
+  "base": {
+   "g": [
+    0.17,
+    0.155,
+    0.14,
+    0.13,
+    0.12,
+    0.11
+   ],
+   "m": [
+    0.135,
+    0.145,
+    0.155,
+    0.165,
+    0.18,
+    0.19
+   ],
+   "conv": [
+    1.88,
+    1.67,
+    1.52,
+    1.36,
+    1.27,
+    1.18
+   ],
+   "pe": 21,
+   "charge": {
+    "0": 500,
+    "1": 500,
+    "2": 500,
+    "3": 500,
+    "4": 500,
+    "5": 500
+   }
+  },
+  "bull": {
+   "g": [
+    0.2,
+    0.19,
+    0.18,
+    0.17,
+    0.16,
+    0.15
+   ],
+   "m": [
+    0.145,
+    0.17,
+    0.195,
+    0.22,
+    0.24,
+    0.26
+   ],
+   "conv": [
+    2.0,
+    1.75,
+    1.55,
+    1.4,
+    1.3,
+    1.2
+   ],
+   "pe": 30,
+   "charge": {}
+  }
+ },
+ "notes": {
+  "basis": "All per-share figures POST 5-for-1 split (17.12.2025). Price $108.35 IBKR 04.11.2026 18:55 UTC. Q3'26 release and 10-Q are post-split; Q2'25/Q3'25 releases are pre-split (EPS /5).",
+  "rev0_m": "FY2026 total revenue = 9M actual 11,863 (Q1 3,770 + Q2 3,987 + Q3 4,106; releases/10-Q) + Q4 guide: subscription 4,245-4,255 (R3 lines 140-192, midpoint 4,250) + professional services ~125 (Q3 was 118) = ~4,375 -> 16,238; AV consensus FY26 revenue 16,234 (39 analysts). Used 16,240.",
+  "shares_m": "1,050M = Q4'26 guided diluted weighted shares (R3). Treatment of SBC: counted ONCE as a cash-equivalent cost (FCF after SBC = company FCF - gross SBC) and the share count is held flat, i.e. the ~1.4%/yr issuance (10.8M shares in 9M'26) is assumed offset by buybacks funded from that charge. Buybacks beyond that ($4.2B authorization) are NOT counted (upside not in the value). RSUs 41.8M + options 6.9M outstanding (4.7% of shares) are the stock of that future cost.",
+  "net_cash_m": "End-2026 estimate: cash+securities 6,961 (9/30/26, R3) + implied Q4 FCF 2,725 (FY guide 36% x 16,240 = 5,846 minus 9M 3,121) - Q4 net-share-settlement tax ~150 - pending Sweep deal ~400 (low confidence) = 9,136; + strategic investments 2,050 at a 50% haircut = 1,025; - debt principal 7,600 (senior notes 5,500 + commercial paper 2,100) - operating leases 891 (debt-like) = 1,670. No Q4 buyback assumed (GAP: none in Q2/Q3; authorization $4.2B). Sensitivity: each $1B = ~$0.95/share.",
+  "rf_erp_beta": "rf 4.94% (10y), ERP 4.2%, beta 1.44 (2-year weekly vs SPY, given by the main loop), mature beta 1.1 -> ke 10.99% fading to 9.56%. Index return rf+ERP = 9.1%.",
+  "tax": "20%: Q3 provision $93M on ~$370M pretax (~25%) includes discrete items; FY26 had a $51M California valuation-allowance release; 20% long-run with R&D credits/FDII. Cash taxes are lower today (GAP); not modelled.",
+  "g_base": "2027 18%: Q4 cRPO guide 18.5% (reported and cc) with ~75bp of explained noise (25bp early renewals pulled into Q3, ~50bp T4C provisions excluded from cRPO but in revenue; call, Mastantuono) minus 1-2 pts of inorganic contribution that anniversaries in Mar/Apr 2027 (Veza, Armis; acquired share 'not material' per 10-Q, so inference) and FX. AV consensus FY27 revenue 19,268 = +18.7% (46 analysts, cut from ~19.3B 7 days ago). Later years fade ~1.5 pts/yr (NOW's 2022-2025 organic path 23 -> 24 -> 22 -> 21; the law of large numbers at $20B+), 2032 11%.",
+  "g_bear": "2027 12%: seat compression (50% of net new business already non-seat, per management; seat-based renewals shrink as agents replace tickets/agents), federal budget cuts (one federal channel partner = 20% of receivables; federal signings concentrated in Q3), no AI consumption inflection; organic falls to mid single digits by 2029 as the acquisitions anniversary. Charges: restructuring cash $500M after tax in 2027 and $400M in 2028 (2026 severance already $167M in 9M; a bigger AI-driven programme). Goodwill/intangible write-downs ($10.0B goodwill, $3.6B intangibles after Armis/Veza/Moveworks) are non-cash and are expressed through the lower growth and margin, not as a cash charge.",
+  "g_bull": "2027 20%: management's claim that the 'true acceleration' from AI consumption arrives in 2027 (13x agentic consumption YTD, AI net new ACV +65% y/y in Q3, target $1.7B+), Moveworks $100M ACV in 3 quarters, Armis/Veza cross-sell. Capped at 20% (not 22%+) because the beat record has shrunk from ~1% to ~0.3% on subscription revenue and Q4 cRPO guided down to 18.5%.",
+  "m": "Operating margin AFTER SBC and after amortization of purchased intangibles (GAAP-like, excluding only business-combination costs and severance in later years). 2026 reference: non-GAAP 31.5% - SBC 15% - amortization 4% - severance 1% - deal costs 1% = GAAP ~10%. Base path: non-GAAP margin 32.5% (2027) -> 35% (2032); SBC 14.5% -> 11% (SBC was ~20% of revenue in 2021, 14.4% Q3'25, 15.3% Q3'26 with acquisition grants; unrecognized RSU cost $4.2B over ~3 yrs); amortization 3.5% -> ~1% (acquired tech ~6 yr life, customer relationships ~5 yr, so the 2026 intangibles are mostly amortized by 2031-32); severance/deal 1% -> 0.5%. => 13.5, 15.5, 17.5, 19.5, 21, 22.5%. Bear: 11-15% (price pressure, non-GAAP margin stuck ~30%, SBC stays 14-15%). Bull: 14.5 -> 26% (non-GAAP 37%, SBC 10%).",
+  "conv": "FCF/NOPAT where FCF = company FCF (OCF - capex) - gross SBC. Company FCF margin 36% guided for 2026 (capex 3% of revenue, D&A 9% incl. amortization, deferred-revenue growth ~4-5 pts at 20% growth, low cash taxes). 2027: 32.5 (non-GAAP op) + 2.5 (D&A ex-amortization 5.5 - capex 3) + 4.5 (working capital) - 4 (cash taxes) - 14.5 (SBC) = 21% of revenue; later 21.5, 22, 22, 22, 22% as the working-capital tailwind fades with growth and the hosting commitments ($432M FY27 -> $2.8B FY30) raise the cost base while margin expands. conv = fcf margin / (m x 0.8): 1.94, 1.73, 1.57, 1.41, 1.31, 1.22. conv > 1 is correct here because SBC and amortization are non-cash and are already charged in m; SBC is subtracted once (in m and in the FCF numerator the same gross amount), shares flat. Interest on net cash is added by the model separately.",
+  "pe": "Exit P/E on 2032 operating EPS after SBC (end-2031). Base 24x: justified value for ~10% growth fading to rf with ROIC 30% at a mature ke of 9.56% is (1 - g/ROIC)/(ke - g) = (1 - 0.07/0.30)/(0.0956 - 0.07) = 30x at g 7%, 22x at g 6%; 24x sits below the midpoint. Bear 17x (ex-growth software, Oracle 2014-19 traded 14-17x). Bull 30x.",
+  "roic_terminal": "30%: 2032 base NOPAT ~6.5B on invested capital ~16B (goodwill 10B + intangibles + PP&E - deferred revenue); software ROIC ex-goodwill is far higher, 30% is conservative.",
+  "horizon": "days_to_base_year_end 57 (04.11.2026 -> 31.12.2026); years_to_horizon 5.16 (to end-2031); buy_return 13% = owner's required return for the 'add' price.",
+  "update_2026-12-14": "Fresh pull 14.12.2026: price 77.35 (IBKR realtime, 14.12 intraday; 12.11 close 75.55, 52-week low 75.47). No new company filing since the Q3 10-Q used on 04.11; Q4 report expected late January 2027 (date not announced). Changed only what new facts touch: (1) dates moved to 14.12; (2) bear exit P/E 20->15: ex-growth software now trades lower (Salesforce ~11-12x and Adobe ~7.3x forward earnings after their December guides; TIKR 9-12.12.2026); (3) probabilities 30/50/20 -> 35/50/15. Base unchanged: no new NOW fact; its 2027 growth 17.5% already sits below consensus (~19%). Net cash and shares unchanged (Armis was in the Q3 balance sheet: acquisition outflow ~$9.2B YTD, goodwill 3.6->10.0B). Sources: Q3 8-K https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm ; TIKR 9.12 https://www.tikr.com/blog/servicenow-has-lost-54-in-a-year-wells-fargo-still-sees-175 ; TIKR 12.12 https://www.tikr.com/blog/servicenow-sinks-11-in-a-week-to-a-new-52-week-low-after-adobes-guide-is-the-selling-overdone",
+  "review_2026-12-14": "Red team 14.12.2026 (one reviewer), adopted: (1) base growth 17/15.5/14/13/12/11 (was 17.5/16.5/...): organic 2027 ~16-16.5% (cRPO 18.5% guide minus ~2.25 pts M&A level effect; Armis closed 20.04.2026 adds ~0.9 pt to 2027), and 2028 at 16.5% would be an organic re-acceleration while cRPO decelerates; (2) margin after SBC 13.5%->19% by 2032 (was 20.5%): SBC has held 15-17% of revenue for years, with AI talent and Armis retention grants, so it falls to ~12.5% not 11%; (3) bear made Adobe-like: growth 14/6/4/3/3/3, margin after SBC 12%->14.5%, exit P/E 13. Not changed: exit P/E 21 (~13x non-GAAP 2032 EPS, DCF implies 21.2), net cash and shares (debt 7.6B counted, Armis paid in cash, Moveworks shares in the 1,050M count). Older notes keys g_base/m/pe/basis describe the 04.11 history; the numbers in scenarios are the ones in force."
+ },
+ "review_changes": "reviewer 04.11: margin expansion trimmed (subscription gross margin 80%->74% on third-party cloud; cloud commitments step to $2.8B in FY30): non-GAAP ~33.5% by 2032; exit P/E 24->21 (consistent with the DCF leg at ROIC 30%); bear year 1 +15% (largely contracted: 46% of RPO in 12 months, 98% renewal), bear P/E 20, SBC cut; operating leases out of net debt; M&A cash $500M/yr after tax charged; tax 21% (non-GAAP long-term rate); FCF after SBC ~20-21% net of severance/deal costs; 2027 growth 17.5% (consensus 18.7%, inorganic anniversaries). buy_return = ke0 (the owner sets no required return).",
+ "guidance": [
+  {
+   "year": 2026,
+   "revenue_low": 16200,
+   "revenue_high": 16270,
+   "source": "Q3 2026 8-K (28.10.2026): 9M actual 11,863 + Q4 subscription guide 4,245-4,255 + professional services ~120-130; https://www.sec.gov/Archives/edgar/data/0001373715/000137371526000092/erq3fy26.htm"
+  }
+ ],
+ "judgement": {
+  "exit_pe": {
+   "own_median": 51,
+   "basis": "forward_pe (non-GAAP), 5-year average per TIKR 12.12.2026, not re-measured",
+   "used": 21,
+   "reason_if_different": "the own 5-year multiple (~51x non-GAAP) was paid for 25%+ growth; NOW now guides ~18.5% cRPO (organic ~16-17%) and direct peers at slower growth trade 7-12x forward (Adobe ~7.3x, Salesforce ~11-12x, December 2026); 21x on 2032 EPS after SBC is ~13x non-GAAP and matches the DCF-implied 21.2x",
+   "source": "lean_model method gap; TIKR 9-12.12.2026",
+   "months": 60
+  },
+  "beta": {
+   "used": 1.44,
+   "reason_if_different": "stable-valuation rule: beta kept from the saved 04.11 valuation; not re-measured in this update"
+  },
+  "beta_mature": {
+   "value": 1.1,
+   "used": 1.1,
+   "reason_if_different": "kept from the saved 04.11 valuation",
+   "source": "saved valuation research/companies/NOW/2026-11-04/lean_params.json"
+  },
+  "roic_terminal": {
+   "value": 0.3,
+   "used": 0.3,
+   "reason_if_different": "kept from the saved 04.11 valuation",
+   "source": "research/companies/NOW/2026-11-04/lean_params.json notes"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "company": "ServiceNow",
+ "price_time_utc": "2026-12-14 14:35 UTC, intraday",
+ "price_source": "IBKR realtime last (contract 109911821, NYSE)",
+ "currency": "USD",
+ "scenarios": {
+  "bear": "עולם של קיצוץ מושבים כמו באדובי: צמיחה 14% ב-2027 ואז 6%, 4% ו-3%, רווח אחרי תגמול במניות 12%-14.5%, מכפיל 13",
+  "base": "צמיחה 17% ב-2027 (אורגנית כ-16%) שדועכת ל-11%, רווח אחרי תגמול במניות עולה מ-13.5% ל-19%, מכפיל 21",
+  "bull": "סוכני ה-AI מאיצים את הצמיחה: 20% ב-2027 שדועכת ל-15%, רווח אחרי תגמול במניות 26%, מכפיל 30"
+ },
+ "verdict": {
+  "code": null,
+  "draft": false,
+  "text_he": "להחזיק, לא להוסיף ולא למכור לפני הדוח של סוף ינואר: התרחיש הבסיסי נותן כ-10.8% בשנה (תחום ההחזקה), והמחיר (77$) קרוב לשווי המשוקלל (כ-76$); מבחן הקנייה עובר רק מתחת לכ-73$"
+ },
+ "conditions": [
+  {
+   "id": "c1",
+   "kind": "add",
+   "metric": "price",
+   "op": "<",
+   "threshold": 73.16,
+   "by_date": null,
+   "text_he": "המחיר מתחת לכ-73$ (מבחן הקנייה עובר), ורצוי אחרי הדוח",
+   "state": "open",
+   "note": "typed 14.12.2026"
+  },
+  {
+   "id": "c2",
+   "kind": "add",
+   "metric": "fy2027_subscription_growth_guide_pct",
+   "op": ">=",
+   "threshold": 17,
+   "by_date": "2027-02-05",
+   "text_he": "תחזית הכנסות מנויים ל-2027 של 17% ומעלה (אורגנית 16% ומעלה) ו-cRPO של 17% ומעלה",
+   "state": "open",
+   "note": "typed 14.12.2026"
+  },
+  {
+   "id": "c3",
+   "kind": "trim",
+   "metric": "price",
+   "op": ">",
+   "threshold": 96.61,
+   "by_date": null,
+   "text_he": "המחיר מעל כ-97$ (התשואה הצפויה יורדת מתחת ל-6% בשנה)",
+   "state": "open",
+   "note": "typed 14.12.2026"
+  }
+ ],
+ "falsifiers": [
+  {
+   "id": "f1",
+   "kind": "exit",
+   "metric": "fy2027_subscription_growth_guide_pct",
+   "op": "<",
+   "threshold": 15,
+   "by_date": "2027-02-05",
+   "text_he": "תחזית מנויים ל-2027 מתחת ל-15% (אורגנית מתחת ל-14%) או cRPO מתחת ל-15%",
+   "state": "open",
+   "note": "typed 14.12.2026"
+  },
+  {
+   "id": "f2",
+   "kind": "exit",
+   "metric": null,
+   "op": null,
+   "threshold": null,
+   "by_date": null,
+   "text_he": "ראיה לקיצוץ מושבים אצל לקוחות NOW עצמה (ירידה בשיעור החידוש מתחת ל-97% או ירידה ב-ACV של מושבים)",
+   "state": "open",
+   "note": "text only"
+  }
+ ],
+ "next_report": {
+  "date": null,
+  "window": {
+   "from": "2027-01-26",
+   "to": "2027-01-29"
+  },
+  "confirmed": false,
+  "text": "Q4 2026 report, late January 2027 (estimated)",
+  "check_he": "תחזית מנויים ו-cRPO ל-2027 (אורגנית), שיעור חידוש, ACV של AI מול 1.7 מיליארד$, רווח אחרי תגמול במניות"
+ },
+ "last_fresh_pull": {
+  "date": "2026-12-14",
+  "note": "Q3 8-K (primary), analyst and peer news to 12.12 (secondary)"
+ },
+ "historical_multiple": {
+  "label_he": "שווי לפי המכפיל ההיסטורי",
+  "company_type": "grower_growth_changed",
+  "basis": "forward non-GAAP P/E on 2027 consensus EPS (4.79)",
+  "next_year_figure": 4.79,
+  "median": 51,
+  "p25": null,
+  "p75": null,
+  "months": 60,
+  "value": 244,
+  "low": null,
+  "high": null,
+  "source": "5-year average forward P/E per TIKR 12.12.2026, not re-measured",
+  "note": "the old multiple was paid for 25%+ growth; at a growth-adjusted ~20x (peers: Salesforce ~11-12x at 8-10% growth, Adobe ~7x at ~3%) the same EPS gives ~96 (range ~86-120)"
+ },
+ "notes_he": [
+  "הירידה מאז 4.11 (108$ -> 77$) הגיעה מהמתחרים (Salesforce, Adobe) ולא מעובדה חדשה של NOW; הקונצנזוס לרווח 2027 ירד כ-4%",
+  "הבודק הנגדי: הצמיחה האורגנית ב-2027 כ-16%-16.5%, ותגמול במניות לא יורד מהר: הבסיס ירד מ-88$ ל-80$",
+  "הסתברויות (שיקול דעת, 14.12.2026): דובי 35% / בסיסי 50% / שורי 15%; השווי המשוקלל כ-76$",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-88$, חצי מהמקרים 70-110$, 80% מהמקרים 55-135$; בעוד שנתיים חציון כ-95$, 70-125$, 50-160$; בעוד 5 שנים חציון כ-125$, 80-180$, 50-260$",
+  "סיכון בדרך: כ-25% סיכוי לגעת ב-60$ בשנתיים הקרובות",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ],
+ "index": {
+  "verdict_he": "להחזיק עד הדוח: בסיס 10.8% בשנה, מבחן הקנייה רק מתחת לכ-73$",
+  "next_check_he": "דוח רבעון 4, סוף ינואר 2027 (לא אושר)"
+ }
+}
