@@ -1,0 +1,53 @@
+{
+ "L11": {
+  "answer": "14th week (~9,286) stays out of rev0 (one_off_revenue_m); base FY28 is now ~640B on the 52-week base after the red team, not the guide; no partnership one-offs in Q3 (10-Q income statement, revenue by market platform)",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  ]
+ },
+ "L12": {
+  "answer": "No converts/puts/warrants issued by NVDA; long-term debt 32,371 and cash+marketable debt 53,512 in net cash; guarantees max 118.0B (SB Energy 105.0B, power/systems 9.5B, neocloud land/shell 3.5B) and equity investments 114B+20B commitments are not in net cash: they sit in charges (base 21/26/10B, bear 18/78/27/11/11B); export fines: no accrual, 'reasonably possible and potentially material' -> 5B base charge (Huang world), 10B (export world)",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  ]
+ },
+ "L15": "Yes: each world's bull FY2028 = its base x 1.052, the guidance-beat record: 9 of 9 guided quarters beaten (Q3 FY2025 to Q3 FY2027) by 2.5-7.9% above the midpoint, mean 5.2% (Q3 FY2027 115.8B vs 108.0B, +7.3%); the FY2028 frame itself rose from about 70% (August call) to 75% (17.11 call); orderly bull 780.0B (+88.2% on the 52-week base, +84.1% on reported FY2027)",
+ "L16": {
+  "answer": "Bear carries the company hits: FY28 +20%, FY29 -30%, FY30 -10% (Cisco FY01-02 / Nvidia FY23 pattern), margins to 30-32%, charges incl. +30B FY29 for inventory 39.7B and supply commitments 390B, guarantees phased FY29-32",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "research/companies/NVDA/2026-12-14/review_findings.json"
+  ]
+ },
+ "L19": "No: the own 5-year forward median 23.1 (p25 18.9, p75 32.9) was paid for 100%+ growth; the worlds' exit multiples 15/13/11 apply at FY2033 (base growth 4%) and are unchanged; FY2028 growth of 79% on the 52-week base is nearer the history, but the exit year is not; direct peers at today's growth not re-measured (gap)",
+ "L21": "The base slows from +78.9% (FY2028) to +15% (FY2029) and +6% (FY2030): a 64-point step-down, though not a down year; the down years (FY2029 -20%, FY2030 -8%) are the bear in every world; the call gave no digestion evidence (demand outpaces supply; FY2028 supply commitments 203B) and FY2029 growth is unchanged",
+ "L23": "Level change stated: FY2028 revenue 671.3B -> 741.4B (+10.4%) because the call raised FY2028 growth to 75% (reported FY2027 basis); FY2029-33 growth rates are unchanged, so the +10.4% level carries mechanically into every later year; FY2028 operating profit +17.7% (margin 61% -> 65% from the 72-73% gross-margin path and the opex trend); later margins unchanged",
+ "L25": "Falsifiers carried from the 17.11 record: f1 a finding against NVIDIA's licences or government contracts; f2 a guide clearly below 115B or a gross margin below 70%; added for the call (to type at publication): FY2028 growth cut below 60% by the company, or the Q4 gross margin under the 71% bottom; weighted sell line (3% a year) 270.39 as of 18.11.2026 (worlds 35/35/30)",
+ "L27": {
+  "answer": "Price 127.15 from IBKR get_price_snapshot, contract 4815747 = NVDA common on NASDAQ (SMART), REALTIME, 14.12.2026 13:30 UTC pre-market; 11.12 close 127.53",
+  "confirmed": true,
+  "evidence": [
+   "IBKR get_price_snapshot 4815747"
+  ]
+ },
+ "S04": {
+  "answer": "Capex in conversion (0.80-0.97); supply commitments 390B are purchase obligations for product sold (in COGS), the bear writes part of them down; lowest net cash 38B in every scenario: funded",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
+  ]
+ },
+ "P06": "Yes, read before any change (call_update.md section 5): c1 Q4 guide >= 122B PASS (130.0B); c2 Q4 gross-margin guide >= 72% FAIL as written (71-72%), but the call named Q4 the bottom and FY2028 at 72-73%; c3 FY2028 comments fitting about 60%+ PASS (75%); c4 internal successor and no senior exits NOT MET (external search firm Heidrick & Struggles, no successor named, no senior exit reported); c5 no DOJ/BIS action FAIL as written (the broad BIS remote-access rule 2026-23529, not an action against NVIDIA itself); no threshold changed",
+ "L18": {
+  "answer": "Numbers in the answer from primary sources: Q3 revenue, receivables, inventory, commitments, guarantees, debt, buybacks, contingencies (10-Q); Huang reinstatement (8-K 23.11.2026). Dated events from cited news: OpenAI shortfall and funding cut (WSJ/FT via SiliconANGLE), BI neocloud cut, analyst targets. The FY28 +75% guide is still secondary (call coverage) but the base no longer rests on it (base ~640B). Material-weakness wording from the 12b-25 summaries (Item 4 text not read): labelled.",
+  "confirmed": true,
+  "evidence": [
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+   "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+  ]
+ }
+}

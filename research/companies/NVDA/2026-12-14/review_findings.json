@@ -1,0 +1,69 @@
+{
+ "ticker": "NVDA",
+ "valuation_date": "2026-12-14",
+ "note": "Red team of 14.12.2026 (one reviewer, default model), full text kept in this session's thread; titles and effects below. Pre-review files: lean_params_pre_review.json, lean_params_C_export_hit_pre_review.json.",
+ "pre_review": {
+  "weighted_base_today": 181.86,
+  "buy_test_price": 175.24,
+  "price": 127.15
+ },
+ "final": {
+  "weighted_base_today": 143.13,
+  "buy_test_price": 131.37,
+  "file": "lean_params.json + worlds.json"
+ },
+ "base_changed_by_review": true,
+ "critical_findings": 1,
+ "findings": [
+  {
+   "severity": "critical",
+   "title": "FY28 +75% as the base needs the AI-cloud/enterprise segment to grow ~+138%, partly Nvidia-financed (~130B/yr of supported capital) while its financing weakens",
+   "adopted": "base FY28 ~640B (g0 0.545; export world 0.47), FY28 margin -2 pts",
+   "effect_alone": "weighted base 182 -> 147"
+  },
+  {
+   "severity": "material",
+   "title": "margin path high for peak-cycle hardware",
+   "adopted": "base margins 63/56/54/52/50/48 (export world -1 pt)",
+   "effect_alone": "182 -> 164"
+  },
+  {
+   "severity": "material",
+   "title": "exit P/E 15 on near-peak EPS",
+   "adopted": "15 -> 13 (export world 11 kept)",
+   "effect_alone": "182 -> 169"
+  },
+  {
+   "severity": "material",
+   "title": "calibrated lens is not a second opinion (keeps 65% margin through FY33)",
+   "adopted": "disclosed",
+   "effect_alone": "none"
+  },
+  {
+   "severity": "material",
+   "title": "bear not Cisco-like",
+   "adopted": "bear FY28 +20%, FY29 -30%, FY30 -10%, margins 55/32/30 then 36%, +30B FY29 charge",
+   "effect_alone": "bear leg binds at ~131"
+  },
+  {
+   "severity": "minor",
+   "title": "guarantees under-charged in base",
+   "adopted": "+10B base charge FY29",
+   "effect_alone": "-0.8/share"
+  },
+  {
+   "severity": "minor",
+   "title": "marketable equity counted at 0.85 has wrong-way risk",
+   "adopted": "not changed",
+   "effect_alone": "-0.6/share"
+  },
+  {
+   "severity": "minor",
+   "title": "guide read on the 53-week base",
+   "adopted": "superseded by finding 1",
+   "effect_alone": "~-2% FY28 revenue"
+  }
+ ],
+ "rejected_or_partial": "the all-fixes stack (buy test fails at ~116) was not adopted in full: the 40% haircut on marketable equity and the steepest margin fade together are judged too harsh on top of a Cisco-like bear; probabilities moved 35/45/20 -> 30/55/15 (reviewer's own odds of ending at or below the bear ~30%)",
+ "too_harsh": "beta 1.84 vs the locked-rule 1.53 (+9/share); owner decision still open, kept"
+}

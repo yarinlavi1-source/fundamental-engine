@@ -1,0 +1,495 @@
+{
+ "ticker": "NVDA",
+ "as_of": "2026-12-14",
+ "price": 127.15,
+ "price_time_utc": "2026-12-14 13:30 UTC, pre-market",
+ "verdict_he": "קנייה קטנה ובשלבים בלבד: עוברת את מבחן הקנייה עד כ-131$, כלומר ב-3% בלבד מעל המחיר, ורק אחרי תיקוני הבודק הנגדי. התרחיש הבסיסי 13.7% בשנה, אבל הדובי (‎-9.4%‎ בשנה) קרוב לגבול",
+ "buy_test_price": {
+  "huang_returns": 136.08,
+  "export_finding": 120.37
+ },
+ "margin_of_safety_price": {
+  "huang_returns": 136.08,
+  "export_finding": 117.26
+ },
+ "values": {
+  "today": {
+   "bear": 44.86,
+   "base": 143.13,
+   "bull": 298.61
+  },
+  "end_2028": {
+   "bear": 51.19,
+   "base": 163.67,
+   "bull": 341.61
+  },
+  "end_2029": {
+   "bear": 56.82,
+   "base": 182.89,
+   "bull": 382.58
+  },
+  "end_2030": {
+   "bear": 63.01,
+   "base": 203.12,
+   "bull": 426.07
+  },
+  "end_2031": {
+   "bear": 69.6,
+   "base": 224.23,
+   "bull": 471.99
+  },
+  "end_2032": {
+   "bear": 76.52,
+   "base": 246.18,
+   "bull": 520.24
+  },
+  "weighted_today_30_55_15": 136.97,
+  "calibrated_today": 167.47,
+  "today_base_by_world": {
+   "huang_returns_70pct": 149.66,
+   "export_finding_30pct": 127.91
+  },
+  "weighted_base_today": 143.13,
+  "today_note": "bear, base and bull = the weighted values over the worlds (weight x value, weights are judgement): see today_base_by_world and v2.worlds for each world"
+ },
+ "scenarios": {
+  "bear": {
+   "prob": 0.3,
+   "he": "מחזור ההשקעות ב-AI נשבר כמו סיסקו ב-2001: ‎+20%‎ ב-FY28 ואז ‎-30%‎ ו-‎-10%‎, רווח תפעולי יורד ל-30%, מחיקות מלאי וערבויות, מכפיל 12"
+  },
+  "base": {
+   "prob": 0.55,
+   "he": "FY28 כ-640 מיליארד $ (כ-14% מתחת לתחזית, כי חלק מהביקוש ממומן ע\"י אנבידיה ולקוחות הענן מתקשים במימון), אחר כך 8%, 6% ו-4%, רווח תפעולי יורד מ-63% ל-48%, מכפיל 13"
+  },
+  "bull": {
+   "prob": 0.15,
+   "he": "התחזית של ‎+75%‎ מתממשת ונעקפת (כ-780 מיליארד $), ‎+22%‎ ב-FY29, רווח תפעולי 66%, מכפיל 20"
+  },
+  "label": "subjective"
+ },
+ "annual_return_pct": {
+  "bear": -9.4,
+  "base": 13.7,
+  "bull": 31.6,
+  "calibrated": 17.4,
+  "weighted": null,
+  "index": 9.1,
+  "at_price": 127.15,
+  "weighted_base": 13.7,
+  "huang_returns": {
+   "bear": -8.8,
+   "base": 14.8,
+   "bull": 33.2,
+   "calibrated": 17.9
+  },
+  "export_finding": {
+   "bear": -11.0,
+   "base": 11.2,
+   "bull": 27.4,
+   "calibrated": 16.0
+  }
+ },
+ "conditions": {
+  "add": [
+   "המחיר מתחת לכ-131$ (מבחן הקנייה עובר)",
+   "דוח רבעון 4 של 130 מיליארד $ ומעלה, ותחזית FY28 שמאשרת צמיחה של 50% ומעלה"
+  ],
+  "proposed_trim": [
+   "המחיר מעל כ-157$ (התשואה הצפויה יורדת לרמת המדד, 9.1%, בממוצע המשוקלל של העולמות)"
+  ],
+  "proposed_exit": [
+   "רבעון 4 מתחת ל-126 מיליארד $ (תחתית טווח התחזית) או תחזית FY28 מתחת ל-‎+35%‎",
+   "אחת הערבויות (SB Energy, 105 מיליארד $) מופעלת, או מחיקה גדולה של השקעות בלקוחות",
+   "קנס ייצוא מעל 10 מיליארד $, או הגבלה שפוגעת בהכנסות, או הצגה מחדש של הדוחות"
+  ]
+ },
+ "next_report": {
+  "date": "Q4 FY2027 report, late February 2027 (estimated)",
+  "confirmed": false,
+  "check": "הכנסות רבעון 4 מול 130 מיליארד $, תחזית FY28, חובות לקוחות (81 מיליארד $), ערבויות, קנסות, ותקציבי 2027 של הענקיות בסוף ינואר"
+ },
+ "thesis_link": "research/companies/NVDA/thesis_he.md",
+ "notes_he": [
+  "10-Q של 9.12 (באיחור): חולשה מהותית בבקרות, חקירות SEC, משרד המשפטים ומשרד המסחר, קנסות ייצוא 'אפשריים ועלולים להיות מהותיים'; בלי הצגה מחדש",
+  "ערבויות עד 118 מיליארד $ (מתוכן 105 מיליארד $ ל-SB Energy, שקשורה ל-OpenAI), השקעות בלקוחות 114 מיליארד $, חובות לקוחות 81 מיליארד $",
+  "הבודק הנגדי: חלק מהצמיחה של 2028 ממומן על ידי אנבידיה עצמה; הבסיס הורד מהתחזית (741) לכ-640 מיליארד $",
+  "הסתברויות (שיקול דעת, 14.12.2026): דובי 30% / בסיסי 55% / שורי 15%",
+  "טווח מכויל (שיקול דעת): בעוד שנה חציון כ-150$, חצי מהמקרים 115-195$, 80% מהמקרים 85-245$; בעוד שנתיים חציון כ-165$, 115-225$, 75-300$; בעוד 5 שנים חציון כ-200$, 110-290$, 70-450$",
+  "סיכון בדרך: כ-30%-35% סיכוי לגעת ב-80$ או מתחת בשנתיים הקרובות",
+  "המספר לשנה-שנתיים הוא הכי רועש"
+ ],
+ "schema_version": 2,
+ "v2": {
+  "currency": "USD",
+  "share_basis": null,
+  "known_split": null,
+  "model_kind": "lean",
+  "record": {
+   "path": "research/companies/NVDA/2026-12-14/valuation.json"
+  },
+  "buy_test": {
+   "price_all_legs": 131.37,
+   "stated_price": 131.37,
+   "rerun_price": 131.37,
+   "base_12_price": 137.65,
+   "binding_leg": "bear",
+   "pass_at_price": true,
+   "rerun_used": false,
+   "legs": {
+    "base_ours": {
+     "return_pct": 13.7,
+     "threshold_pct": 12.0,
+     "pass": true,
+     "max_price": 137.65
+    },
+    "base_calibrated": {
+     "return_pct": 17.4,
+     "threshold_pct": 12.0,
+     "pass": true,
+     "max_price": 161.58
+    },
+    "bull": {
+     "return_pct": 31.6,
+     "threshold_pct": 17.0,
+     "pass": true,
+     "max_price": 232.49
+    },
+    "bear": {
+     "return_pct": -9.4,
+     "threshold_pct": -10.0,
+     "pass": true,
+     "max_price": 131.37
+    }
+   },
+   "note": null,
+   "margin_of_safety": {
+    "price_all_legs": 131.37,
+    "stated_price": 131.37,
+    "rerun_price": 131.37,
+    "rerun_used": false,
+    "binding_leg": "bear",
+    "base_13_price": 131.51,
+    "rule": "the buy test with the base at 13% a year in both lenses (bull >= 17%, bear >= -10%): the highest price at which all four legs pass; the rerun price when a rerun at that price holds a lower multiple"
+   }
+  },
+  "price_ladder": {
+   "horizon_date": "2032-01-31",
+   "years_to_horizon": 5.13,
+   "rungs": [
+    {
+     "id": "company_hurdle",
+     "return_pct": 13.0,
+     "price": 131.51,
+     "price_second_lens": 154.37
+    },
+    {
+     "id": "margin_of_safety_13",
+     "return_pct": 13.0,
+     "price": 131.51,
+     "price_second_lens": 154.37
+    },
+    {
+     "id": "buy_test",
+     "return_pct": 12.0,
+     "price": 137.65,
+     "price_second_lens": 161.58
+    },
+    {
+     "id": "index",
+     "return_pct": 9.14,
+     "price": 157.18,
+     "price_second_lens": 184.51
+    },
+    {
+     "id": "hold_floor",
+     "return_pct": 6.0,
+     "price": 182.57,
+     "price_second_lens": 214.31
+    },
+    {
+     "id": "sell_line",
+     "return_pct": 3.0,
+     "price": 211.54,
+     "price_second_lens": 248.32
+    }
+   ]
+  },
+  "entry_price": {
+   "value": 131.37,
+   "rung": "buy_test.margin_of_safety_price",
+   "note": null
+  },
+  "index_parity_price": 157.18,
+  "hold_floor_price": 182.57,
+  "sell_line_price": 211.54,
+  "values_dated": {
+   "today": {
+    "bear": 44.86,
+    "base": 143.13,
+    "bull": 298.61,
+    "date": "2026-12-14",
+    "base_calibrated": 167.47
+   },
+   "year_ends": [
+    {
+     "bear": 51.19,
+     "base": 163.67,
+     "bull": 341.61,
+     "fiscal_year": 2028,
+     "date": "2028-01-31",
+     "base_calibrated": 191.52
+    },
+    {
+     "bear": 56.82,
+     "base": 182.89,
+     "bull": 382.58,
+     "fiscal_year": 2029,
+     "date": "2029-01-31",
+     "base_calibrated": 214.2
+    },
+    {
+     "bear": 63.01,
+     "base": 203.12,
+     "bull": 426.07,
+     "fiscal_year": 2030,
+     "date": "2030-01-31",
+     "base_calibrated": 238.09
+    },
+    {
+     "bear": 69.6,
+     "base": 224.23,
+     "bull": 471.99,
+     "fiscal_year": 2031,
+     "date": "2031-01-31",
+     "base_calibrated": 263.06
+    },
+    {
+     "bear": 76.52,
+     "base": 246.18,
+     "bull": 520.24,
+     "fiscal_year": 2032,
+     "date": "2032-01-31",
+     "base_calibrated": 288.98
+    }
+   ],
+   "at": {
+    "one_year": {
+     "bear": 50.41,
+     "base": 161.15,
+     "bull": 336.32,
+     "date": "2027-12-14",
+     "base_calibrated": 188.56
+    },
+    "two_year": {
+     "bear": 56.05,
+     "base": 180.25,
+     "bull": 376.94,
+     "date": "2028-12-14",
+     "base_calibrated": 211.08
+    },
+    "five_year": {
+     "bear": 75.57,
+     "base": 243.18,
+     "bull": 513.62,
+     "date": "2031-12-14",
+     "base_calibrated": 285.43
+    }
+   },
+   "published": {
+    "one_year": {
+     "date": "2028-01-31",
+     "source": "fiscal_year_end",
+     "bear": 51.19,
+     "base": 163.67,
+     "bull": 341.61,
+     "second_lens": 191.52
+    },
+    "five_year": {
+     "date": "2032-01-31",
+     "source": "horizon_year_end",
+     "bear": 76.52,
+     "base": 246.18,
+     "bull": 520.24,
+     "second_lens": 288.98
+    }
+   }
+  },
+  "wiped": {
+   "bear": false,
+   "base": false,
+   "bull": false
+  },
+  "second_lens": {
+   "value_today": 167.47,
+   "annual_return_pct": 17.4,
+   "band": "buy",
+   "band_ours": "buy",
+   "agree": true,
+   "inflated_multiple_warning": null,
+   "note": "per world: the second lens of each world holds its own multiple"
+  },
+  "historical_multiple": {
+   "value": 376.07,
+   "low": 307.69,
+   "high": 535.61,
+   "basis": "forward_pe",
+   "company_type": "grower_growth_changed",
+   "note": "the 5-year median was paid for 100%+ growth; at a peak-cycle multiple of 13 the same EPS gives ~212, and at our base EPS (~13.5) ~175"
+  },
+  "conditions_typed": [
+   {
+    "id": "c1",
+    "kind": "add",
+    "metric": "price",
+    "op": "<",
+    "threshold": 131.37,
+    "by_date": null,
+    "text_he": "המחיר מתחת לכ-131$ (מבחן הקנייה עובר)",
+    "state": "open",
+    "note": "typed 14.12.2026"
+   },
+   {
+    "id": "c2",
+    "kind": "add",
+    "metric": "q4_fy27_revenue_b",
+    "op": ">=",
+    "threshold": 130,
+    "by_date": "2027-03-05",
+    "text_he": "דוח רבעון 4 של 130 מיליארד $ ומעלה, ותחזית FY28 שמאשרת צמיחה של 50% ומעלה",
+    "state": "open",
+    "note": "typed 14.12.2026"
+   },
+   {
+    "id": "c3",
+    "kind": "trim",
+    "metric": "price",
+    "op": ">",
+    "threshold": 157.18,
+    "by_date": null,
+    "text_he": "המחיר מעל כ-157$ (התשואה הצפויה יורדת לרמת המדד, 9.1%, בממוצע המשוקלל של העולמות)",
+    "state": "open",
+    "note": "typed 14.12.2026"
+   }
+  ],
+  "falsifiers": [
+   {
+    "id": "f1",
+    "kind": "exit",
+    "metric": "q4_fy27_revenue_b",
+    "op": "<",
+    "threshold": 126,
+    "by_date": "2027-03-05",
+    "text_he": "רבעון 4 מתחת ל-126 מיליארד $ (תחתית טווח התחזית) או תחזית FY28 מתחת ל-‎+35%‎",
+    "state": "open",
+    "note": "typed 14.12.2026"
+   },
+   {
+    "id": "f2",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "אחת הערבויות (SB Energy, 105 מיליארד $) מופעלת, או מחיקה גדולה של השקעות בלקוחות",
+    "state": "open",
+    "note": "text only"
+   },
+   {
+    "id": "f3",
+    "kind": "exit",
+    "metric": null,
+    "op": null,
+    "threshold": null,
+    "by_date": null,
+    "text_he": "קנס ייצוא מעל 10 מיליארד $, או הגבלה שפוגעת בהכנסות, או הצגה מחדש של הדוחות",
+    "state": "open",
+    "note": "text only"
+   }
+  ],
+  "last_fresh_pull": {
+   "date": "2026-12-14",
+   "note": "10-Q of 9.12.2026 (primary), 8-K 23.11.2026, news to 14.12"
+  },
+  "verdict": {
+   "code": null,
+   "text_he": "קנייה קטנה ובשלבים בלבד: עוברת את מבחן הקנייה עד כ-131$, כלומר ב-3% בלבד מעל המחיר, ורק אחרי תיקוני הבודק הנגדי. התרחיש הבסיסי 13.7% בשנה, אבל הדובי (‎-9.4%‎ בשנה) קרוב לגבול",
+   "draft": false
+  },
+  "next_report": {
+   "date": null,
+   "window": {
+    "from": "2027-02-22",
+    "to": "2027-02-28"
+   },
+   "confirmed": false
+  },
+  "worlds": {
+   "weights_label": "subjective (judgement, not engine odds)",
+   "source": null,
+   "weighted": {
+    "value_today": 143.13,
+    "annual_return_pct": 13.7,
+    "buy_test_price": 131.37,
+    "margin_of_safety_price": 131.37
+   },
+   "worlds": [
+    {
+     "name": "huang_returns",
+     "label_he": "הואנג חזר, החקירות נגמרות בקנס",
+     "weight": 0.7,
+     "params": {
+      "path": "lean_params.json",
+      "sha256": "9a94229d2501be14e406629452f3a294260094505789c333eb6329badece1f74"
+     },
+     "value_today": {
+      "bear": 46.45,
+      "base": 149.66,
+      "bull": 317.91,
+      "base_calibrated": 171.63
+     },
+     "annual_return_pct": {
+      "bear": -8.8,
+      "base": 14.8,
+      "bull": 33.2,
+      "base_calibrated": 17.9
+     },
+     "buy_test_price": 136.08,
+     "buy_test_pass": true,
+     "margin_of_safety_price": 136.08,
+     "base_13_price": 137.62,
+     "base_13_price_second_lens": 158.19,
+     "base_band": "buy",
+     "two_lens_agree": true
+    },
+    {
+     "name": "export_finding",
+     "label_he": "ממצא על ייצוא: קנס גדול וכללים קשוחים יותר",
+     "weight": 0.3,
+     "params": {
+      "path": "lean_params_C_export_hit.json",
+      "sha256": "33ed466bf67311af9c7d5d1667abe7d25b57903fcca7444e9191afb2ec4d6a99"
+     },
+     "value_today": {
+      "bear": 41.14,
+      "base": 127.91,
+      "bull": 253.58,
+      "base_calibrated": 157.77
+     },
+     "annual_return_pct": {
+      "bear": -11.0,
+      "base": 11.2,
+      "bull": 27.4,
+      "base_calibrated": 16.0
+     },
+     "buy_test_price": 120.37,
+     "buy_test_pass": false,
+     "margin_of_safety_price": 117.26,
+     "base_13_price": 117.26,
+     "base_13_price_second_lens": 145.46,
+     "base_band": "hold",
+     "two_lens_agree": false
+    }
+   ]
+  }
+ }
+}

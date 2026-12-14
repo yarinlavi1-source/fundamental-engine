@@ -1,0 +1,62 @@
+{
+ "ticker": "NVDA",
+ "as_of": "2026-12-14",
+ "kind": "lean_model worlds (run: python scripts/lean_model.py lean_params.json --worlds worlds.json [--price P])",
+ "note": "14.12.2026: Huang was reinstated on 23.11, so the succession worlds of 12-18.11 are replaced by two: Huang returns (lean_params.json, 70%) and an export finding with fines and tighter rules (lean_params_C_export_hit.json, 30%). Weights are Claude's subjective judgement: the probes and the Taiwan delivery review are open, fines are 'reasonably possible and potentially material' (10-Q), no estimate.",
+ "worlds": [
+  {
+   "name": "huang_returns",
+   "file": "lean_params.json",
+   "weight": 0.7,
+   "label_he": "הואנג חזר, החקירות נגמרות בקנס"
+  },
+  {
+   "name": "export_finding",
+   "file": "lean_params_C_export_hit.json",
+   "weight": 0.3,
+   "label_he": "ממצא על ייצוא: קנס גדול וכללים קשוחים יותר"
+  }
+ ],
+ "superseded": [
+  {
+   "date": "2026-11-18",
+   "weights": {
+    "orderly_succession": 0.35,
+    "messy_succession": 0.35,
+    "export_finding": 0.3
+   },
+   "note": "succession worlds; Huang returned 23.11"
+  },
+  {
+   "date": "2026-11-17, after the review pass (research/companies/NVDA/2026-11-17)",
+   "weights": {
+    "orderly_succession": 0.4,
+    "messy_succession": 0.3,
+    "export_finding": 0.3
+   },
+   "price": 155.46,
+   "note": "moved 5 points from orderly to messy after the call of 17.11 (note_call_2026-11-18)"
+  },
+  {
+   "date": "2026-11-17, before the review pass",
+   "weights": {
+    "orderly_succession": 0.45,
+    "messy_succession": 0.35,
+    "export_finding": 0.2
+   },
+   "price": 155.46,
+   "note": "the weights of the update before the review; moved to 40/30/30 when the BIS interim final rule 2026-23529 (filed 16.11.2026, effective on publication 19.11.2026) was read in the Federal Register public inspection copy"
+  },
+  {
+   "date": "2026-11-12, before the resignation 8-K of the evening",
+   "weights": {
+    "huang_stays (lean_params_A_huang_stays.json)": 0.3,
+    "orderly_succession": 0.35,
+    "messy_succession": 0.2,
+    "export_finding": 0.15
+   },
+   "price": 161.47,
+   "note": "the four-state weighting behind the published 'about 185' (thesis table and index row); dropped when Huang resigned. Kept as data only: lean_model reads the 'worlds' list above, never this block."
+  }
+ ]
+}
